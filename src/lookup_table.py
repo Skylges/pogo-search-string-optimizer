@@ -146,16 +146,18 @@ def _get_form_search_name(form):
 def _make_search_string(dex, form, shadow, form_groups):
     forms = form_groups.get(dex, set())
 
-    if len(forms) <= 1:
+    if form in REGIONAL_FORMS:
+        form_string = f"&{_get_form_search_name(form)}"
+    elif len(forms) <= 1:
         form_string = ""
     elif form == "Normal":
         # Base form: exclude every regional variant.
         alternatives = forms - {"Normal"}
         form_string = "".join(
-            f"&!{_get_form_search_name(f)}" for f in alternatives if f in REGIONAL_FORMS
+            f"&!{_get_form_search_name(f)}"
+            for f in alternatives
+            if f in REGIONAL_FORMS
         )
-    elif form in REGIONAL_FORMS:
-        form_string = f"&{_get_form_search_name(form)}"
     else:
         # Forms PvPoke distinguishes but Pokémon GO's search can't filter
         # on (e.g. Giratina Altered vs Origin, Kyurem Black vs White).

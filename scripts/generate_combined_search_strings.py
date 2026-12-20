@@ -100,7 +100,7 @@ def main():
             logger.warning("No cached rankings found for type %s", attacker_type)
             continue
 
-        names = type_df["Pokemon"].tolist()
+        names = type_df.to_dict("records")
 
         raid_search_strings.extend(
             lookup_search_strings(

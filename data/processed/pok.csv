@@ -123,8 +123,8 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 52,Meowth,Alola,True,Meowth (Alolan) (Shadow),[52],Shadow Meowth,52&alola&shadow
 52,Meowth,Galarian,False,Meowth (Galarian),[52],Meowth,52&galar&!shadow
 52,Meowth,Galarian,True,Meowth (Galarian) (Shadow),[52],Shadow Meowth,52&galar&shadow
-52,Meowth,Normal,False,Meowth,[52],Meowth,52&!galar&!alola&!shadow
-52,Meowth,Normal,True,Meowth (Shadow),[52],Shadow Meowth,52&!galar&!alola&shadow
+52,Meowth,Normal,False,Meowth,[52],Meowth,52&!alola&!galar&!shadow
+52,Meowth,Normal,True,Meowth (Shadow),[52],Shadow Meowth,52&!alola&!galar&shadow
 53,Persian,Alola,False,Persian (Alolan),"[52, 53]",Persian,"52,53&alola&!shadow"
 53,Persian,Alola,True,Persian (Alolan) (Shadow),"[52, 53]",Shadow Persian,"52,53&alola&shadow"
 53,Persian,Normal,False,Persian,"[52, 53]",Persian,"52,53&!alola&!shadow"
@@ -1247,8 +1247,8 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 554,Darumaka,Galarian,True,Darumaka (Galarian) (Shadow),[554],Shadow Darumaka,554&galar&shadow
 554,Darumaka,Normal,False,Darumaka,[554],Darumaka,554&!galar&!shadow
 554,Darumaka,Normal,True,Darumaka (Shadow),[554],Shadow Darumaka,554&!galar&shadow
-555,Darmanitan,Galarian_standard,False,Darmanitan (Galarian),"[554, 555]",Darmanitan,"554,555&!shadow"
-555,Darmanitan,Galarian_standard,True,Darmanitan (Galarian) (Shadow),"[554, 555]",Shadow Darmanitan,"554,555&shadow"
+555,Darmanitan,Galarian_standard,False,Darmanitan (Galarian),"[554, 555]",Darmanitan,"554,555&galar&!shadow"
+555,Darmanitan,Galarian_standard,True,Darmanitan (Galarian) (Shadow),"[554, 555]",Shadow Darmanitan,"554,555&galar&shadow"
 555,Darmanitan,Standard,False,Darmanitan (Standard),"[554, 555]",Darmanitan,"554,555&!shadow"
 555,Darmanitan,Standard,True,Darmanitan (Standard) (Shadow),"[554, 555]",Shadow Darmanitan,"554,555&shadow"
 555,Darmanitan,Zen,False,Darmanitan (Zen),"[554, 555]",Darmanitan,"554,555&!shadow"
@@ -1937,18 +1937,18 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 860,Morgrem,Normal,True,Morgrem (Shadow),"[859, 860]",Shadow Morgrem,"859,860&shadow"
 861,Grimmsnarl,Normal,False,Grimmsnarl,"[859, 860, 861]",Grimmsnarl,"859,860,861&!shadow"
 861,Grimmsnarl,Normal,True,Grimmsnarl (Shadow),"[859, 860, 861]",Shadow Grimmsnarl,"859,860,861&shadow"
-862,Obstagoon,Galarian,False,Obstagoon,"[263, 264, 862]",Obstagoon,"263,264,862&!shadow"
-862,Obstagoon,Galarian,True,Obstagoon (Shadow),"[263, 264, 862]",Shadow Obstagoon,"263,264,862&shadow"
-863,Perrserker,Galarian,False,Perrserker,"[52, 863]",Perrserker,"52,863&!shadow"
-863,Perrserker,Galarian,True,Perrserker (Shadow),"[52, 863]",Shadow Perrserker,"52,863&shadow"
+862,Obstagoon,Galarian,False,Obstagoon,"[263, 264, 862]",Obstagoon,"263,264,862&galar&!shadow"
+862,Obstagoon,Galarian,True,Obstagoon (Shadow),"[263, 264, 862]",Shadow Obstagoon,"263,264,862&galar&shadow"
+863,Perrserker,Galarian,False,Perrserker,"[52, 863]",Perrserker,"52,863&galar&!shadow"
+863,Perrserker,Galarian,True,Perrserker (Shadow),"[52, 863]",Shadow Perrserker,"52,863&galar&shadow"
 864,Cursola,Normal,False,Cursola,"[222, 864]",Cursola,"222,864&!shadow"
 864,Cursola,Normal,True,Cursola (Shadow),"[222, 864]",Shadow Cursola,"222,864&shadow"
-865,Sirfetch'd,Galarian,False,Sirfetch'd,"[83, 865]",Sirfetch'd,"83,865&!shadow"
-865,Sirfetch'd,Galarian,True,Sirfetch'd (Shadow),"[83, 865]",Shadow Sirfetch'd,"83,865&shadow"
-866,Mr. Rime,Galarian,False,Mr. Rime,"[122, 866]",Mr. Rime,"122,866&!shadow"
-866,Mr. Rime,Galarian,True,Mr. Rime (Shadow),"[122, 866]",Shadow Mr. Rime,"122,866&shadow"
-867,Runerigus,Galarian,False,Runerigus,"[562, 867]",Runerigus,"562,867&!shadow"
-867,Runerigus,Galarian,True,Runerigus (Shadow),"[562, 867]",Shadow Runerigus,"562,867&shadow"
+865,Sirfetch'd,Galarian,False,Sirfetch'd,"[83, 865]",Sirfetch'd,"83,865&galar&!shadow"
+865,Sirfetch'd,Galarian,True,Sirfetch'd (Shadow),"[83, 865]",Shadow Sirfetch'd,"83,865&galar&shadow"
+866,Mr. Rime,Galarian,False,Mr. Rime,"[122, 866]",Mr. Rime,"122,866&galar&!shadow"
+866,Mr. Rime,Galarian,True,Mr. Rime (Shadow),"[122, 866]",Shadow Mr. Rime,"122,866&galar&shadow"
+867,Runerigus,Galarian,False,Runerigus,"[562, 867]",Runerigus,"562,867&galar&!shadow"
+867,Runerigus,Galarian,True,Runerigus (Shadow),"[562, 867]",Shadow Runerigus,"562,867&galar&shadow"
 868,Milcery,Normal,False,Milcery,[868],Milcery,868&!shadow
 868,Milcery,Normal,True,Milcery (Shadow),[868],Shadow Milcery,868&shadow
 869,Alcremie,Normal,False,Alcremie,"[868, 869]",Alcremie,"868,869&!shadow"

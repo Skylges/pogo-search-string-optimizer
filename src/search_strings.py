@@ -3,38 +3,78 @@ import logging
 import sys
 from pathlib import Path
 import re
+from config.forms import DIALGADEX_FORM_MAP
+import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 logger = logging.getLogger(__name__)
 
 
-def lookup_search_strings(names, pok_df, mode="PVP"):
+def lookup_search_strings(items, pok_df, mode="PVP"):
     """
     Return a list of search strings for the given Pokémon names, matched
     against pok_df's pvpoke_name column (case-insensitive).
     """
     search_strings = []
  
-    for name in names:
+    for item in items:
         
+        # For PvP, the form is included in the pvpoke_name, so we can just match on that.
         if mode == "PVP":
+            name = item
             matches = pok_df.loc[
                 pok_df["pvpoke_name"].str.lower() == name.lower(), "search_string"
             ]
         
+        # For Raid, the form is a separate column in the Dialgadex data, so we need to match on both name and form.
         elif mode == "Raid":
+            
+            special_form = False
+            
+            name = item["Pokemon"]
+            form = item["Form"]
             name = re.sub(r"^Mega ", "", name)
             name = re.sub(r" [XY]$", "", name)
             name = re.sub(r"^Primal ", "", name)
             
             
+            if form in DIALGADEX_FORM_MAP:
+                lookup_form = DIALGADEX_FORM_MAP[form]
+            elif pd.isna(form) or not form:
+                lookup_form = "Normal"
+            else:
+                # Unique form: don't filter on form, just match based on name.
+                special_form = True
+                lookup_form = None
+            
             matches = pok_df.loc[
-                pok_df["dialgadex_name"].str.lower() == name.lower(), "search_string"
+                pok_df["dialgadex_name"].str.lower() == name.lower()
             ]
- 
+            
+            if lookup_form is not None:
+                matches = matches.loc[
+                    matches["form"].str.lower() == lookup_form.lower()
+                ]
+            
+            if not special_form and len(matches) > 1:
+                logger.warning("Multiple matches found for %s (form: %s): %s", name, form, matches)
+                        
+                          
+            matches = matches["search_string"]
+            
+            if special_form:
+                print(f"For Pokemon '{name}'. Use form: {form}. (Pokemon Go cannot filter by this form).")
+
+        # Forms with identical PvP stats (PVPOKE_FORM_EXCEPTIONS, e.g. Jellicent Normal/Female) share one search string.
+        matches = matches.drop_duplicates()
+
         if matches.empty:
             logger.warning("No match found for %s", name)
+            continue
+        
+        if len(matches) > 1:
+            logger.warning("Multiple matches found for %s: %s", name, matches)
             continue
  
         search_string = matches.iloc[0]

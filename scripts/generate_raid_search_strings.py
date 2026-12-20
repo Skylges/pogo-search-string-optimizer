@@ -51,7 +51,7 @@ def main():
     rankings_df = load_raid_rankings(args.data_dir)
 
     types = [args.type] if args.type else sorted(rankings_df["Type"].unique())
-    all_names = []
+    all_attackers = []
     
     for attacker_type in types:
         type_df = (
@@ -64,9 +64,9 @@ def main():
             logger.warning("No cached rankings found for type %s", attacker_type)
             continue
 
-        names = type_df["Pokemon"].tolist()
-        all_names.extend(names)
-        search_strings = lookup_search_strings(names, pok_df, mode="Raid")
+        attackers = type_df.to_dict("records")
+        all_attackers.extend(attackers)
+        search_strings = lookup_search_strings(attackers, pok_df, mode="Raid")
         optimized = optimize_pokemon_search(search_strings)
 
         print("=" * 40)
@@ -79,12 +79,11 @@ def main():
             print_raid_rankings(type_df, top_n=args.top)
             
     # All raid attackers combined
-    all_names = list(dict.fromkeys(all_names))
-    search_strings = lookup_search_strings(all_names, pok_df, mode="Raid")
+    search_strings = lookup_search_strings(all_attackers, pok_df, mode="Raid")
     optimized = optimize_pokemon_search(search_strings)
 
     print("=" * 40)
-    print(f" All Raid Attackers - {len(all_names)} Pokémon")
+    print(f" All Raid Attackers - {len(all_attackers)} Pokémon")
     print("=" * 40)
     print(optimized)
     print()

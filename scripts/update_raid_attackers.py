@@ -39,7 +39,7 @@ def parse_args():
         "--type", choices=RAID_TYPES, default=None, help="Only fetch this attacker type"
     )
     parser.add_argument(
-        "--top", type=int, default=75, help="Only keep the top N per type (default: 100)"
+        "--top", type=int, default=75, help="Only keep the top N per type (default: 75)"
     )
     parser.add_argument("--data-dir", default=str(DEFAULT_DATA_DIR))
     parser.add_argument(

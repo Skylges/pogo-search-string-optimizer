@@ -55,6 +55,7 @@ REGIONAL_FORMS = {
     "Galarian": "galar",  # Pogoapi: "Galarian" / Pokémon GO search: "galar"
     "Hisuian": "hisui",
     "Paldea": "paldea",
+    "Galarian_standard": "galar",  # For Darmanitan
 }
 
 # Pokémon whose pogoapi form should NOT get a form suffix in PvPoke naming,
@@ -62,11 +63,21 @@ REGIONAL_FORMS = {
 PVPOKE_FORM_EXCEPTIONS = {
     "Florges", "Floette", "Squawkabilly", "Mimikyu", "Frillish", "Jellicent",
     "Pyroar", "Runerigus", "Maushold", "Gastrodon", "Toxtricity",
-    "Dudunsparce", "Spinda", "Furfrou", "Perrserker", "Sirfetch'd",
-    "Obstagoon", "Sawsbuck", "Basculin", "Polteageist", "Shellos",
+    "Dudunsparce", "Spinda", "Furfrou", "Perrserker", "Sirfetch'd", "Obstagoon",
+    "Sawsbuck", "Basculin", "Polteageist", "Shellos",
     "Deerling", "Mr. Rime", "Vivillon", "Flabebe", "Unown", "Sinistcha",
     "Scatterbug",
 }
+
+# PVPOKE_FORM_EXCEPTIONS = {
+#     "Florges", "Floette", "Squawkabilly", "Mimikyu", "Frillish", "Jellicent",
+#     "Pyroar", "Runerigus", "Maushold", "Gastrodon", "Toxtricity",
+#     "Dudunsparce", "Spinda", "Furfrou", "Perrserker", "Sirfetch'd",
+#     "Obstagoon", "Sawsbuck", "Basculin", "Polteageist", "Shellos",
+#     "Deerling", "Mr. Rime", "Vivillon", "Flabebe", "Unown", "Sinistcha",
+#     "Scatterbug",
+# }
+
 
 # One-off name overrides where PvPoke's naming diverges from pogoapi's.
 PVPOKE_NAME_EXCEPTIONS = {
@@ -84,7 +95,10 @@ EVO_EXCEPTIONS = {
     (1000, "Normal"): [999, 1000], # Gholdengo CAN be from Gimmighoul
 }
 
-# Forms that are filterable in Pokemon Go search strings.
-DIALGADEX_RELEVANT_FORMS = {
-    "Galarian", "Hisuian", "Paldean", "Alolan"
+# Only forms that are relevant and filterable in Pokemon Go search strings.
+DIALGADEX_FORM_MAP = {
+    "Alolan": "Alola",
+    "Galarian": "Galarian",
+    "Hisuian": "Hisuian",
+    "Paldean": "Paldea",
 }

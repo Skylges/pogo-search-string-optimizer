@@ -1,0 +1,1411 @@
+pokemon_id,pokemon_name,form,evo_ids
+1,Bulbasaur,Normal,[1]
+2,Ivysaur,Normal,"[1, 2]"
+3,Venusaur,Normal,"[1, 2, 3]"
+4,Charmander,Normal,[4]
+5,Charmeleon,Normal,"[4, 5]"
+6,Charizard,Normal,"[4, 5, 6]"
+7,Squirtle,Normal,[7]
+8,Wartortle,Normal,"[7, 8]"
+9,Blastoise,Normal,"[7, 8, 9]"
+10,Caterpie,Normal,[10]
+11,Metapod,Normal,"[10, 11]"
+12,Butterfree,Normal,"[10, 11, 12]"
+13,Weedle,Normal,[13]
+14,Kakuna,Normal,"[13, 14]"
+15,Beedrill,Normal,"[13, 14, 15]"
+16,Pidgey,Normal,[16]
+17,Pidgeotto,Normal,"[16, 17]"
+18,Pidgeot,Normal,"[16, 17, 18]"
+19,Rattata,Normal,[19]
+19,Rattata,Alola,[19]
+20,Raticate,Normal,"[19, 20]"
+20,Raticate,Alola,"[19, 20]"
+21,Spearow,Normal,[21]
+22,Fearow,Normal,"[21, 22]"
+23,Ekans,Normal,[23]
+24,Arbok,Normal,"[23, 24]"
+25,Pikachu,Normal,"[25, 172]"
+26,Raichu,Normal,"[25, 26, 172]"
+26,Raichu,Alola,[26]
+27,Sandshrew,Normal,[27]
+27,Sandshrew,Alola,[27]
+28,Sandslash,Normal,"[27, 28]"
+28,Sandslash,Alola,"[27, 28]"
+29,Nidoran♀,Normal,[29]
+30,Nidorina,Normal,"[29, 30]"
+31,Nidoqueen,Normal,"[29, 30, 31]"
+32,Nidoran♂,Normal,[32]
+33,Nidorino,Normal,"[32, 33]"
+34,Nidoking,Normal,"[32, 33, 34]"
+35,Clefairy,Normal,"[35, 173]"
+36,Clefable,Normal,"[35, 36, 173]"
+37,Vulpix,Normal,[37]
+37,Vulpix,Alola,[37]
+38,Ninetales,Normal,"[37, 38]"
+38,Ninetales,Alola,"[37, 38]"
+39,Jigglypuff,Normal,"[39, 174]"
+40,Wigglytuff,Normal,"[39, 40, 174]"
+41,Zubat,Normal,[41]
+42,Golbat,Normal,"[41, 42]"
+43,Oddish,Normal,[43]
+44,Gloom,Normal,"[43, 44]"
+45,Vileplume,Normal,"[43, 44, 45]"
+46,Paras,Normal,[46]
+47,Parasect,Normal,"[46, 47]"
+48,Venonat,Normal,[48]
+49,Venomoth,Normal,"[48, 49]"
+50,Diglett,Normal,[50]
+50,Diglett,Alola,[50]
+51,Dugtrio,Normal,"[50, 51]"
+51,Dugtrio,Alola,"[50, 51]"
+52,Meowth,Normal,[52]
+52,Meowth,Alola,[52]
+52,Meowth,Galarian,[52]
+53,Persian,Normal,"[52, 53]"
+53,Persian,Alola,"[52, 53]"
+54,Psyduck,Normal,[54]
+55,Golduck,Normal,"[54, 55]"
+56,Mankey,Normal,[56]
+57,Primeape,Normal,"[56, 57]"
+58,Growlithe,Normal,[58]
+58,Growlithe,Hisuian,[58]
+59,Arcanine,Normal,"[58, 59]"
+59,Arcanine,Hisuian,"[58, 59]"
+60,Poliwag,Normal,[60]
+61,Poliwhirl,Normal,"[60, 61]"
+62,Poliwrath,Normal,"[60, 61, 62]"
+63,Abra,Normal,[63]
+64,Kadabra,Normal,"[63, 64]"
+65,Alakazam,Normal,"[63, 64, 65]"
+66,Machop,Normal,[66]
+67,Machoke,Normal,"[66, 67]"
+68,Machamp,Normal,"[66, 67, 68]"
+69,Bellsprout,Normal,[69]
+70,Weepinbell,Normal,"[69, 70]"
+71,Victreebel,Normal,"[69, 70, 71]"
+72,Tentacool,Normal,[72]
+73,Tentacruel,Normal,"[72, 73]"
+74,Geodude,Normal,[74]
+74,Geodude,Alola,[74]
+75,Graveler,Normal,"[74, 75]"
+75,Graveler,Alola,"[74, 75]"
+76,Golem,Normal,"[74, 75, 76]"
+76,Golem,Alola,"[74, 75, 76]"
+77,Ponyta,Normal,[77]
+77,Ponyta,Galarian,[77]
+78,Rapidash,Normal,"[77, 78]"
+78,Rapidash,Galarian,"[77, 78]"
+79,Slowpoke,Normal,[79]
+79,Slowpoke,Galarian,[79]
+80,Slowbro,Normal,"[79, 80]"
+80,Slowbro,Galarian,"[79, 80]"
+81,Magnemite,Normal,[81]
+82,Magneton,Normal,"[81, 82]"
+83,Farfetch'd,Normal,[83]
+83,Farfetch'd,Galarian,[83]
+84,Doduo,Normal,[84]
+85,Dodrio,Normal,"[84, 85]"
+86,Seel,Normal,[86]
+87,Dewgong,Normal,"[86, 87]"
+88,Grimer,Normal,[88]
+88,Grimer,Alola,[88]
+89,Muk,Normal,"[88, 89]"
+89,Muk,Alola,"[88, 89]"
+90,Shellder,Normal,[90]
+91,Cloyster,Normal,"[90, 91]"
+92,Gastly,Normal,[92]
+93,Haunter,Normal,"[92, 93]"
+94,Gengar,Normal,"[92, 93, 94]"
+95,Onix,Normal,[95]
+96,Drowzee,Normal,[96]
+97,Hypno,Normal,"[96, 97]"
+98,Krabby,Normal,[98]
+99,Kingler,Normal,"[98, 99]"
+100,Voltorb,Normal,[100]
+100,Voltorb,Hisuian,[100]
+101,Electrode,Normal,"[100, 101]"
+101,Electrode,Hisuian,"[100, 101]"
+102,Exeggcute,Normal,[102]
+103,Exeggutor,Normal,"[102, 103]"
+103,Exeggutor,Alola,[103]
+104,Cubone,Normal,[104]
+105,Marowak,Normal,"[104, 105]"
+105,Marowak,Alola,[105]
+106,Hitmonlee,Normal,"[106, 236]"
+107,Hitmonchan,Normal,"[107, 236]"
+108,Lickitung,Normal,[108]
+109,Koffing,Normal,[109]
+110,Weezing,Normal,"[109, 110]"
+110,Weezing,Galarian,[110]
+111,Rhyhorn,Normal,[111]
+112,Rhydon,Normal,"[111, 112]"
+113,Chansey,Normal,"[113, 440]"
+114,Tangela,Normal,[114]
+115,Kangaskhan,Normal,[115]
+116,Horsea,Normal,[116]
+117,Seadra,Normal,"[116, 117]"
+118,Goldeen,Normal,[118]
+119,Seaking,Normal,"[118, 119]"
+120,Staryu,Normal,[120]
+121,Starmie,Normal,"[120, 121]"
+122,Mr. Mime,Normal,"[122, 439]"
+122,Mr. Mime,Galarian,[122]
+123,Scyther,Normal,[123]
+124,Jynx,Normal,"[124, 238]"
+125,Electabuzz,Normal,"[125, 239]"
+126,Magmar,Normal,"[126, 240]"
+127,Pinsir,Normal,[127]
+128,Tauros,Normal,[128]
+128,Tauros,Paldea_aqua,[128]
+128,Tauros,Paldea_blaze,[128]
+128,Tauros,Paldea_combat,[128]
+129,Magikarp,Normal,[129]
+130,Gyarados,Normal,"[129, 130]"
+131,Lapras,Normal,[131]
+132,Ditto,Normal,[132]
+133,Eevee,Normal,[133]
+134,Vaporeon,Normal,"[133, 134]"
+135,Jolteon,Normal,"[133, 135]"
+136,Flareon,Normal,"[133, 136]"
+137,Porygon,Normal,[137]
+138,Omanyte,Normal,[138]
+139,Omastar,Normal,"[138, 139]"
+140,Kabuto,Normal,[140]
+141,Kabutops,Normal,"[140, 141]"
+142,Aerodactyl,Normal,[142]
+143,Snorlax,Normal,"[143, 446]"
+144,Articuno,Normal,[144]
+144,Articuno,Galarian,[144]
+145,Zapdos,Normal,[145]
+145,Zapdos,Galarian,[145]
+146,Moltres,Normal,[146]
+146,Moltres,Galarian,[146]
+147,Dratini,Normal,[147]
+148,Dragonair,Normal,"[147, 148]"
+149,Dragonite,Normal,"[147, 148, 149]"
+150,Mewtwo,Normal,[150]
+151,Mew,Normal,[151]
+152,Chikorita,Normal,[152]
+153,Bayleef,Normal,"[152, 153]"
+154,Meganium,Normal,"[152, 153, 154]"
+155,Cyndaquil,Normal,[155]
+156,Quilava,Normal,"[155, 156]"
+157,Typhlosion,Normal,"[155, 156, 157]"
+157,Typhlosion,Hisuian,[157]
+158,Totodile,Normal,[158]
+159,Croconaw,Normal,"[158, 159]"
+160,Feraligatr,Normal,"[158, 159, 160]"
+161,Sentret,Normal,[161]
+162,Furret,Normal,"[161, 162]"
+163,Hoothoot,Normal,[163]
+164,Noctowl,Normal,"[163, 164]"
+165,Ledyba,Normal,[165]
+166,Ledian,Normal,"[165, 166]"
+167,Spinarak,Normal,[167]
+168,Ariados,Normal,"[167, 168]"
+169,Crobat,Normal,"[41, 42, 169]"
+170,Chinchou,Normal,[170]
+171,Lanturn,Normal,"[170, 171]"
+172,Pichu,Normal,[172]
+173,Cleffa,Normal,[173]
+174,Igglybuff,Normal,[174]
+175,Togepi,Normal,[175]
+176,Togetic,Normal,"[175, 176]"
+177,Natu,Normal,[177]
+178,Xatu,Normal,"[177, 178]"
+179,Mareep,Normal,[179]
+180,Flaaffy,Normal,"[179, 180]"
+181,Ampharos,Normal,"[179, 180, 181]"
+182,Bellossom,Normal,"[43, 44, 182]"
+183,Marill,Normal,"[183, 298]"
+184,Azumarill,Normal,"[183, 184, 298]"
+185,Sudowoodo,Normal,"[185, 438]"
+186,Politoed,Normal,"[60, 61, 186]"
+187,Hoppip,Normal,[187]
+188,Skiploom,Normal,"[187, 188]"
+189,Jumpluff,Normal,"[187, 188, 189]"
+190,Aipom,Normal,[190]
+191,Sunkern,Normal,[191]
+192,Sunflora,Normal,"[191, 192]"
+193,Yanma,Normal,[193]
+194,Wooper,Normal,[194]
+194,Wooper,Paldea,[194]
+195,Quagsire,Normal,"[194, 195]"
+196,Espeon,Normal,"[133, 196]"
+197,Umbreon,Normal,"[133, 197]"
+198,Murkrow,Normal,[198]
+199,Slowking,Normal,"[79, 199]"
+199,Slowking,Galarian,"[79, 199]"
+200,Misdreavus,Normal,[200]
+201,Unown,Normal,[201]
+201,Unown,A,[201]
+201,Unown,B,[201]
+201,Unown,C,[201]
+201,Unown,D,[201]
+201,Unown,E,[201]
+201,Unown,Exclamation_point,[201]
+201,Unown,F,[201]
+201,Unown,G,[201]
+201,Unown,H,[201]
+201,Unown,I,[201]
+201,Unown,J,[201]
+201,Unown,K,[201]
+201,Unown,L,[201]
+201,Unown,M,[201]
+201,Unown,N,[201]
+201,Unown,O,[201]
+201,Unown,P,[201]
+201,Unown,Q,[201]
+201,Unown,Question_mark,[201]
+201,Unown,R,[201]
+201,Unown,S,[201]
+201,Unown,T,[201]
+201,Unown,U,[201]
+201,Unown,V,[201]
+201,Unown,W,[201]
+201,Unown,X,[201]
+201,Unown,Y,[201]
+201,Unown,Z,[201]
+202,Wobbuffet,Normal,"[202, 360]"
+203,Girafarig,Normal,[203]
+204,Pineco,Normal,[204]
+205,Forretress,Normal,"[204, 205]"
+206,Dunsparce,Normal,[206]
+207,Gligar,Normal,[207]
+208,Steelix,Normal,"[95, 208]"
+209,Snubbull,Normal,[209]
+210,Granbull,Normal,"[209, 210]"
+211,Qwilfish,Normal,[211]
+211,Qwilfish,Hisuian,[211]
+212,Scizor,Normal,"[123, 212]"
+213,Shuckle,Normal,[213]
+214,Heracross,Normal,[214]
+215,Sneasel,Normal,[215]
+215,Sneasel,Hisuian,[215]
+216,Teddiursa,Normal,[216]
+217,Ursaring,Normal,"[216, 217]"
+218,Slugma,Normal,[218]
+219,Magcargo,Normal,"[218, 219]"
+220,Swinub,Normal,[220]
+221,Piloswine,Normal,"[220, 221]"
+222,Corsola,Normal,[222]
+222,Corsola,Galarian,[222]
+223,Remoraid,Normal,[223]
+224,Octillery,Normal,"[223, 224]"
+225,Delibird,Normal,[225]
+226,Mantine,Normal,"[226, 458]"
+227,Skarmory,Normal,[227]
+228,Houndour,Normal,[228]
+229,Houndoom,Normal,"[228, 229]"
+230,Kingdra,Normal,"[116, 117, 230]"
+231,Phanpy,Normal,[231]
+232,Donphan,Normal,"[231, 232]"
+233,Porygon2,Normal,"[137, 233]"
+234,Stantler,Normal,[234]
+235,Smeargle,Normal,[235]
+236,Tyrogue,Normal,[236]
+237,Hitmontop,Normal,"[236, 237]"
+238,Smoochum,Normal,[238]
+239,Elekid,Normal,[239]
+240,Magby,Normal,[240]
+241,Miltank,Normal,[241]
+242,Blissey,Normal,"[113, 242, 440]"
+243,Raikou,Normal,[243]
+243,Raikou,S,[243]
+244,Entei,Normal,[244]
+244,Entei,S,[244]
+245,Suicune,Normal,[245]
+245,Suicune,S,[245]
+246,Larvitar,Normal,[246]
+247,Pupitar,Normal,"[246, 247]"
+248,Tyranitar,Normal,"[246, 247, 248]"
+249,Lugia,Normal,[249]
+249,Lugia,S,[249]
+250,Ho-Oh,Normal,[250]
+250,Ho-Oh,S,[250]
+251,Celebi,Normal,[251]
+252,Treecko,Normal,[252]
+253,Grovyle,Normal,"[252, 253]"
+254,Sceptile,Normal,"[252, 253, 254]"
+255,Torchic,Normal,[255]
+256,Combusken,Normal,"[255, 256]"
+257,Blaziken,Normal,"[255, 256, 257]"
+258,Mudkip,Normal,[258]
+259,Marshtomp,Normal,"[258, 259]"
+260,Swampert,Normal,"[258, 259, 260]"
+261,Poochyena,Normal,[261]
+262,Mightyena,Normal,"[261, 262]"
+263,Zigzagoon,Normal,[263]
+263,Zigzagoon,Galarian,[263]
+264,Linoone,Normal,"[263, 264]"
+264,Linoone,Galarian,"[263, 264]"
+265,Wurmple,Normal,[265]
+266,Silcoon,Normal,"[265, 266]"
+267,Beautifly,Normal,"[265, 266, 267]"
+268,Cascoon,Normal,"[265, 268]"
+269,Dustox,Normal,"[265, 268, 269]"
+270,Lotad,Normal,[270]
+271,Lombre,Normal,"[270, 271]"
+272,Ludicolo,Normal,"[270, 271, 272]"
+273,Seedot,Normal,[273]
+274,Nuzleaf,Normal,"[273, 274]"
+275,Shiftry,Normal,"[273, 274, 275]"
+276,Taillow,Normal,[276]
+277,Swellow,Normal,"[276, 277]"
+278,Wingull,Normal,[278]
+279,Pelipper,Normal,"[278, 279]"
+280,Ralts,Normal,[280]
+281,Kirlia,Normal,"[280, 281]"
+282,Gardevoir,Normal,"[280, 281, 282]"
+283,Surskit,Normal,[283]
+284,Masquerain,Normal,"[283, 284]"
+285,Shroomish,Normal,[285]
+286,Breloom,Normal,"[285, 286]"
+287,Slakoth,Normal,[287]
+288,Vigoroth,Normal,"[287, 288]"
+289,Slaking,Normal,"[287, 288, 289]"
+290,Nincada,Normal,[290]
+291,Ninjask,Normal,"[290, 291]"
+292,Shedinja,Normal,[292]
+293,Whismur,Normal,[293]
+294,Loudred,Normal,"[293, 294]"
+295,Exploud,Normal,"[293, 294, 295]"
+296,Makuhita,Normal,[296]
+297,Hariyama,Normal,"[296, 297]"
+298,Azurill,Normal,[298]
+299,Nosepass,Normal,[299]
+300,Skitty,Normal,[300]
+301,Delcatty,Normal,"[300, 301]"
+302,Sableye,Normal,[302]
+303,Mawile,Normal,[303]
+304,Aron,Normal,[304]
+305,Lairon,Normal,"[304, 305]"
+306,Aggron,Normal,"[304, 305, 306]"
+307,Meditite,Normal,[307]
+308,Medicham,Normal,"[307, 308]"
+309,Electrike,Normal,[309]
+310,Manectric,Normal,"[309, 310]"
+311,Plusle,Normal,[311]
+312,Minun,Normal,[312]
+313,Volbeat,Normal,[313]
+314,Illumise,Normal,[314]
+315,Roselia,Normal,"[315, 406]"
+316,Gulpin,Normal,[316]
+317,Swalot,Normal,"[316, 317]"
+318,Carvanha,Normal,[318]
+319,Sharpedo,Normal,"[318, 319]"
+320,Wailmer,Normal,[320]
+321,Wailord,Normal,"[320, 321]"
+322,Numel,Normal,[322]
+323,Camerupt,Normal,"[322, 323]"
+324,Torkoal,Normal,[324]
+325,Spoink,Normal,[325]
+326,Grumpig,Normal,"[325, 326]"
+327,Spinda,Normal,[327]
+327,Spinda,00,[327]
+327,Spinda,01,[327]
+327,Spinda,02,[327]
+327,Spinda,03,[327]
+327,Spinda,04,[327]
+327,Spinda,05,[327]
+327,Spinda,06,[327]
+327,Spinda,07,[327]
+327,Spinda,08,[327]
+327,Spinda,09,[327]
+327,Spinda,10,[327]
+327,Spinda,11,[327]
+327,Spinda,12,[327]
+327,Spinda,13,[327]
+327,Spinda,14,[327]
+327,Spinda,15,[327]
+327,Spinda,16,[327]
+327,Spinda,17,[327]
+327,Spinda,18,[327]
+327,Spinda,19,[327]
+328,Trapinch,Normal,[328]
+329,Vibrava,Normal,"[328, 329]"
+330,Flygon,Normal,"[328, 329, 330]"
+331,Cacnea,Normal,[331]
+332,Cacturne,Normal,"[331, 332]"
+333,Swablu,Normal,[333]
+334,Altaria,Normal,"[333, 334]"
+335,Zangoose,Normal,[335]
+336,Seviper,Normal,[336]
+337,Lunatone,Normal,[337]
+338,Solrock,Normal,[338]
+339,Barboach,Normal,[339]
+340,Whiscash,Normal,"[339, 340]"
+341,Corphish,Normal,[341]
+342,Crawdaunt,Normal,"[341, 342]"
+343,Baltoy,Normal,[343]
+344,Claydol,Normal,"[343, 344]"
+345,Lileep,Normal,[345]
+346,Cradily,Normal,"[345, 346]"
+347,Anorith,Normal,[347]
+348,Armaldo,Normal,"[347, 348]"
+349,Feebas,Normal,[349]
+350,Milotic,Normal,"[349, 350]"
+351,Castform,Normal,[351]
+351,Castform,Rainy,[351]
+351,Castform,Snowy,[351]
+351,Castform,Sunny,[351]
+352,Kecleon,Normal,[352]
+353,Shuppet,Normal,[353]
+354,Banette,Normal,"[353, 354]"
+355,Duskull,Normal,[355]
+356,Dusclops,Normal,"[355, 356]"
+357,Tropius,Normal,[357]
+358,Chimecho,Normal,"[358, 433]"
+359,Absol,Normal,[359]
+360,Wynaut,Normal,[360]
+361,Snorunt,Normal,[361]
+362,Glalie,Normal,"[361, 362]"
+363,Spheal,Normal,[363]
+364,Sealeo,Normal,"[363, 364]"
+365,Walrein,Normal,"[363, 364, 365]"
+366,Clamperl,Normal,[366]
+367,Huntail,Normal,"[366, 367]"
+368,Gorebyss,Normal,"[366, 368]"
+369,Relicanth,Normal,[369]
+370,Luvdisc,Normal,[370]
+371,Bagon,Normal,[371]
+372,Shelgon,Normal,"[371, 372]"
+373,Salamence,Normal,"[371, 372, 373]"
+374,Beldum,Normal,[374]
+375,Metang,Normal,"[374, 375]"
+376,Metagross,Normal,"[374, 375, 376]"
+377,Regirock,Normal,[377]
+378,Regice,Normal,[378]
+379,Registeel,Normal,[379]
+380,Latias,Normal,[380]
+380,Latias,S,[380]
+381,Latios,Normal,[381]
+381,Latios,S,[381]
+382,Kyogre,Normal,[382]
+383,Groudon,Normal,[383]
+384,Rayquaza,Normal,[384]
+385,Jirachi,Normal,[385]
+386,Deoxys,Normal,[386]
+386,Deoxys,Attack,[386]
+386,Deoxys,Defense,[386]
+386,Deoxys,Speed,[386]
+387,Turtwig,Normal,[387]
+388,Grotle,Normal,"[387, 388]"
+389,Torterra,Normal,"[387, 388, 389]"
+390,Chimchar,Normal,[390]
+391,Monferno,Normal,"[390, 391]"
+392,Infernape,Normal,"[390, 391, 392]"
+393,Piplup,Normal,[393]
+394,Prinplup,Normal,"[393, 394]"
+395,Empoleon,Normal,"[393, 394, 395]"
+396,Starly,Normal,[396]
+397,Staravia,Normal,"[396, 397]"
+398,Staraptor,Normal,"[396, 397, 398]"
+399,Bidoof,Normal,[399]
+400,Bibarel,Normal,"[399, 400]"
+401,Kricketot,Normal,[401]
+402,Kricketune,Normal,"[401, 402]"
+403,Shinx,Normal,[403]
+404,Luxio,Normal,"[403, 404]"
+405,Luxray,Normal,"[403, 404, 405]"
+406,Budew,Normal,[406]
+407,Roserade,Normal,"[315, 406, 407]"
+408,Cranidos,Normal,[408]
+409,Rampardos,Normal,"[408, 409]"
+410,Shieldon,Normal,[410]
+411,Bastiodon,Normal,"[410, 411]"
+412,Burmy,Normal,[412]
+412,Burmy,Plant,[412]
+412,Burmy,Sandy,[412]
+412,Burmy,Trash,[412]
+413,Wormadam,Normal,"[412, 413]"
+413,Wormadam,Plant,"[412, 413]"
+413,Wormadam,Sandy,"[412, 413]"
+413,Wormadam,Trash,"[412, 413]"
+414,Mothim,Normal,"[412, 414]"
+415,Combee,Normal,[415]
+416,Vespiquen,Normal,"[415, 416]"
+417,Pachirisu,Normal,[417]
+418,Buizel,Normal,[418]
+419,Floatzel,Normal,"[418, 419]"
+420,Cherubi,Normal,[420]
+421,Cherrim,Normal,"[420, 421]"
+421,Cherrim,Overcast,"[420, 421]"
+421,Cherrim,Sunshine,"[420, 421]"
+422,Shellos,Normal,[422]
+422,Shellos,East_sea,[422]
+422,Shellos,West_sea,[422]
+423,Gastrodon,Normal,"[422, 423]"
+423,Gastrodon,East_sea,"[422, 423]"
+423,Gastrodon,West_sea,"[422, 423]"
+424,Ambipom,Normal,"[190, 424]"
+425,Drifloon,Normal,[425]
+426,Drifblim,Normal,"[425, 426]"
+427,Buneary,Normal,[427]
+428,Lopunny,Normal,"[427, 428]"
+429,Mismagius,Normal,"[200, 429]"
+430,Honchkrow,Normal,"[198, 430]"
+431,Glameow,Normal,[431]
+432,Purugly,Normal,"[431, 432]"
+433,Chingling,Normal,[433]
+434,Stunky,Normal,[434]
+435,Skuntank,Normal,"[434, 435]"
+436,Bronzor,Normal,[436]
+437,Bronzong,Normal,"[436, 437]"
+438,Bonsly,Normal,[438]
+439,Mime Jr.,Normal,[439]
+440,Happiny,Normal,[440]
+441,Chatot,Normal,[441]
+442,Spiritomb,Normal,[442]
+443,Gible,Normal,[443]
+444,Gabite,Normal,"[443, 444]"
+445,Garchomp,Normal,"[443, 444, 445]"
+446,Munchlax,Normal,[446]
+447,Riolu,Normal,[447]
+448,Lucario,Normal,"[447, 448]"
+449,Hippopotas,Normal,[449]
+450,Hippowdon,Normal,"[449, 450]"
+451,Skorupi,Normal,[451]
+452,Drapion,Normal,"[451, 452]"
+453,Croagunk,Normal,[453]
+454,Toxicroak,Normal,"[453, 454]"
+455,Carnivine,Normal,[455]
+456,Finneon,Normal,[456]
+457,Lumineon,Normal,"[456, 457]"
+458,Mantyke,Normal,[458]
+459,Snover,Normal,[459]
+460,Abomasnow,Normal,"[459, 460]"
+461,Weavile,Normal,"[215, 461]"
+462,Magnezone,Normal,"[81, 82, 462]"
+463,Lickilicky,Normal,"[108, 463]"
+464,Rhyperior,Normal,"[111, 112, 464]"
+465,Tangrowth,Normal,"[114, 465]"
+466,Electivire,Normal,"[125, 239, 466]"
+467,Magmortar,Normal,"[126, 240, 467]"
+468,Togekiss,Normal,"[175, 176, 468]"
+469,Yanmega,Normal,"[193, 469]"
+470,Leafeon,Normal,"[133, 470]"
+471,Glaceon,Normal,"[133, 471]"
+472,Gliscor,Normal,"[207, 472]"
+473,Mamoswine,Normal,"[220, 221, 473]"
+474,Porygon-Z,Normal,"[137, 233, 474]"
+475,Gallade,Normal,"[280, 281, 475]"
+476,Probopass,Normal,"[299, 476]"
+477,Dusknoir,Normal,"[355, 356, 477]"
+478,Froslass,Normal,"[361, 478]"
+479,Rotom,Normal,[479]
+479,Rotom,Fan,[479]
+479,Rotom,Frost,[479]
+479,Rotom,Heat,[479]
+479,Rotom,Mow,[479]
+479,Rotom,Wash,[479]
+480,Uxie,Normal,[480]
+481,Mesprit,Normal,[481]
+482,Azelf,Normal,[482]
+483,Dialga,Normal,[483]
+483,Dialga,Origin,[483]
+484,Palkia,Normal,[484]
+484,Palkia,Origin,[484]
+485,Heatran,Normal,[485]
+486,Regigigas,Normal,[486]
+487,Giratina,Normal,[487]
+487,Giratina,Altered,[487]
+487,Giratina,Origin,[487]
+488,Cresselia,Normal,[488]
+489,Phione,Normal,[489]
+490,Manaphy,Normal,[490]
+491,Darkrai,Normal,[491]
+492,Shaymin,Normal,[492]
+492,Shaymin,Land,[492]
+492,Shaymin,Sky,[492]
+493,Arceus,Normal,[493]
+493,Arceus,Bug,[493]
+493,Arceus,Dark,[493]
+493,Arceus,Dragon,[493]
+493,Arceus,Electric,[493]
+493,Arceus,Fairy,[493]
+493,Arceus,Fighting,[493]
+493,Arceus,Fire,[493]
+493,Arceus,Flying,[493]
+493,Arceus,Ghost,[493]
+493,Arceus,Grass,[493]
+493,Arceus,Ground,[493]
+493,Arceus,Ice,[493]
+493,Arceus,Poison,[493]
+493,Arceus,Psychic,[493]
+493,Arceus,Rock,[493]
+493,Arceus,Steel,[493]
+493,Arceus,Water,[493]
+494,Victini,Normal,[494]
+495,Snivy,Normal,[495]
+496,Servine,Normal,"[495, 496]"
+497,Serperior,Normal,"[495, 496, 497]"
+498,Tepig,Normal,[498]
+499,Pignite,Normal,"[498, 499]"
+500,Emboar,Normal,"[498, 499, 500]"
+501,Oshawott,Normal,[501]
+502,Dewott,Normal,"[501, 502]"
+503,Samurott,Normal,"[501, 502, 503]"
+503,Samurott,Hisuian,[503]
+504,Patrat,Normal,[504]
+505,Watchog,Normal,"[504, 505]"
+506,Lillipup,Normal,[506]
+507,Herdier,Normal,"[506, 507]"
+508,Stoutland,Normal,"[506, 507, 508]"
+509,Purrloin,Normal,[509]
+510,Liepard,Normal,"[509, 510]"
+511,Pansage,Normal,[511]
+512,Simisage,Normal,"[511, 512]"
+513,Pansear,Normal,[513]
+514,Simisear,Normal,"[513, 514]"
+515,Panpour,Normal,[515]
+516,Simipour,Normal,"[515, 516]"
+517,Munna,Normal,[517]
+518,Musharna,Normal,"[517, 518]"
+519,Pidove,Normal,[519]
+520,Tranquill,Normal,"[519, 520]"
+521,Unfezant,Normal,"[519, 520, 521]"
+522,Blitzle,Normal,[522]
+523,Zebstrika,Normal,"[522, 523]"
+524,Roggenrola,Normal,[524]
+525,Boldore,Normal,"[524, 525]"
+526,Gigalith,Normal,"[524, 525, 526]"
+527,Woobat,Normal,[527]
+528,Swoobat,Normal,"[527, 528]"
+529,Drilbur,Normal,[529]
+530,Excadrill,Normal,"[529, 530]"
+531,Audino,Normal,[531]
+532,Timburr,Normal,[532]
+533,Gurdurr,Normal,"[532, 533]"
+534,Conkeldurr,Normal,"[532, 533, 534]"
+535,Tympole,Normal,[535]
+536,Palpitoad,Normal,"[535, 536]"
+537,Seismitoad,Normal,"[535, 536, 537]"
+538,Throh,Normal,[538]
+539,Sawk,Normal,[539]
+540,Sewaddle,Normal,[540]
+541,Swadloon,Normal,"[540, 541]"
+542,Leavanny,Normal,"[540, 541, 542]"
+543,Venipede,Normal,[543]
+544,Whirlipede,Normal,"[543, 544]"
+545,Scolipede,Normal,"[543, 544, 545]"
+546,Cottonee,Normal,[546]
+547,Whimsicott,Normal,"[546, 547]"
+548,Petilil,Normal,[548]
+549,Lilligant,Normal,"[548, 549]"
+549,Lilligant,Hisuian,[549]
+550,Basculin,Normal,[550]
+550,Basculin,Blue_striped,[550]
+550,Basculin,Red_striped,[550]
+550,Basculin,White_striped,[550]
+551,Sandile,Normal,[551]
+552,Krokorok,Normal,"[551, 552]"
+553,Krookodile,Normal,"[551, 552, 553]"
+554,Darumaka,Normal,[554]
+554,Darumaka,Galarian,[554]
+555,Darmanitan,Normal,"[554, 555]"
+555,Darmanitan,Galarian_standard,"[554, 555]"
+555,Darmanitan,Galarian_zen,"[554, 555]"
+555,Darmanitan,Standard,"[554, 555]"
+555,Darmanitan,Zen,"[554, 555]"
+556,Maractus,Normal,[556]
+557,Dwebble,Normal,[557]
+558,Crustle,Normal,"[557, 558]"
+559,Scraggy,Normal,[559]
+560,Scrafty,Normal,"[559, 560]"
+561,Sigilyph,Normal,[561]
+562,Yamask,Normal,[562]
+562,Yamask,Galarian,[562]
+563,Cofagrigus,Normal,"[562, 563]"
+564,Tirtouga,Normal,[564]
+565,Carracosta,Normal,"[564, 565]"
+566,Archen,Normal,[566]
+567,Archeops,Normal,"[566, 567]"
+568,Trubbish,Normal,[568]
+569,Garbodor,Normal,"[568, 569]"
+570,Zorua,Normal,[570]
+570,Zorua,Hisuian,[570]
+571,Zoroark,Normal,"[570, 571]"
+571,Zoroark,Hisuian,"[570, 571]"
+572,Minccino,Normal,[572]
+573,Cinccino,Normal,"[572, 573]"
+574,Gothita,Normal,[574]
+575,Gothorita,Normal,"[574, 575]"
+576,Gothitelle,Normal,"[574, 575, 576]"
+577,Solosis,Normal,[577]
+578,Duosion,Normal,"[577, 578]"
+579,Reuniclus,Normal,"[577, 578, 579]"
+580,Ducklett,Normal,[580]
+581,Swanna,Normal,"[580, 581]"
+582,Vanillite,Normal,[582]
+583,Vanillish,Normal,"[582, 583]"
+584,Vanilluxe,Normal,"[582, 583, 584]"
+585,Deerling,Normal,[585]
+585,Deerling,Autumn,[585]
+585,Deerling,Spring,[585]
+585,Deerling,Summer,[585]
+585,Deerling,Winter,[585]
+586,Sawsbuck,Normal,"[585, 586]"
+586,Sawsbuck,Autumn,"[585, 586]"
+586,Sawsbuck,Spring,"[585, 586]"
+586,Sawsbuck,Summer,"[585, 586]"
+586,Sawsbuck,Winter,"[585, 586]"
+587,Emolga,Normal,[587]
+588,Karrablast,Normal,[588]
+589,Escavalier,Normal,"[588, 589]"
+590,Foongus,Normal,[590]
+591,Amoonguss,Normal,"[590, 591]"
+592,Frillish,Normal,[592]
+592,Frillish,Female,[592]
+593,Jellicent,Normal,"[592, 593]"
+593,Jellicent,Female,"[592, 593]"
+594,Alomomola,Normal,[594]
+595,Joltik,Normal,[595]
+596,Galvantula,Normal,"[595, 596]"
+597,Ferroseed,Normal,[597]
+598,Ferrothorn,Normal,"[597, 598]"
+599,Klink,Normal,[599]
+600,Klang,Normal,"[599, 600]"
+601,Klinklang,Normal,"[599, 600, 601]"
+602,Tynamo,Normal,[602]
+603,Eelektrik,Normal,"[602, 603]"
+604,Eelektross,Normal,"[602, 603, 604]"
+605,Elgyem,Normal,[605]
+606,Beheeyem,Normal,"[605, 606]"
+607,Litwick,Normal,[607]
+608,Lampent,Normal,"[607, 608]"
+609,Chandelure,Normal,"[607, 608, 609]"
+610,Axew,Normal,[610]
+611,Fraxure,Normal,"[610, 611]"
+612,Haxorus,Normal,"[610, 611, 612]"
+613,Cubchoo,Normal,[613]
+614,Beartic,Normal,"[613, 614]"
+615,Cryogonal,Normal,[615]
+616,Shelmet,Normal,[616]
+617,Accelgor,Normal,"[616, 617]"
+618,Stunfisk,Normal,[618]
+618,Stunfisk,Galarian,[618]
+619,Mienfoo,Normal,[619]
+620,Mienshao,Normal,"[619, 620]"
+621,Druddigon,Normal,[621]
+622,Golett,Normal,[622]
+623,Golurk,Normal,"[622, 623]"
+624,Pawniard,Normal,[624]
+625,Bisharp,Normal,"[624, 625]"
+626,Bouffalant,Normal,[626]
+627,Rufflet,Normal,[627]
+628,Braviary,Normal,"[627, 628]"
+628,Braviary,Hisuian,[628]
+629,Vullaby,Normal,[629]
+630,Mandibuzz,Normal,"[629, 630]"
+631,Heatmor,Normal,[631]
+632,Durant,Normal,[632]
+633,Deino,Normal,[633]
+634,Zweilous,Normal,"[633, 634]"
+635,Hydreigon,Normal,"[633, 634, 635]"
+636,Larvesta,Normal,[636]
+637,Volcarona,Normal,"[636, 637]"
+638,Cobalion,Normal,[638]
+639,Terrakion,Normal,[639]
+640,Virizion,Normal,[640]
+641,Tornadus,Normal,[641]
+641,Tornadus,Incarnate,[641]
+641,Tornadus,Therian,[641]
+642,Thundurus,Normal,[642]
+642,Thundurus,Incarnate,[642]
+642,Thundurus,Therian,[642]
+643,Reshiram,Normal,[643]
+644,Zekrom,Normal,[644]
+645,Landorus,Normal,[645]
+645,Landorus,Incarnate,[645]
+645,Landorus,Therian,[645]
+646,Kyurem,Normal,[646]
+646,Kyurem,Black,[646]
+646,Kyurem,White,[646]
+647,Keldeo,Normal,[647]
+647,Keldeo,Ordinary,[647]
+647,Keldeo,Resolute,[647]
+648,Meloetta,Normal,[648]
+648,Meloetta,Aria,[648]
+648,Meloetta,Pirouette,[648]
+649,Genesect,Normal,[649]
+649,Genesect,Burn,[649]
+649,Genesect,Chill,[649]
+649,Genesect,Douse,[649]
+649,Genesect,Shock,[649]
+650,Chespin,Normal,[650]
+651,Quilladin,Normal,"[650, 651]"
+652,Chesnaught,Normal,"[650, 651, 652]"
+653,Fennekin,Normal,[653]
+654,Braixen,Normal,"[653, 654]"
+655,Delphox,Normal,"[653, 654, 655]"
+656,Froakie,Normal,[656]
+657,Frogadier,Normal,"[656, 657]"
+658,Greninja,Normal,"[656, 657, 658]"
+659,Bunnelby,Normal,[659]
+660,Diggersby,Normal,"[659, 660]"
+661,Fletchling,Normal,[661]
+662,Fletchinder,Normal,"[661, 662]"
+663,Talonflame,Normal,"[661, 662, 663]"
+664,Scatterbug,Normal,[664]
+664,Scatterbug,Archipelago,[664]
+664,Scatterbug,Continental,[664]
+664,Scatterbug,Elegant,[664]
+664,Scatterbug,Fancy,[664]
+664,Scatterbug,Garden,[664]
+664,Scatterbug,High_plains,[664]
+664,Scatterbug,Icy_snow,[664]
+664,Scatterbug,Jungle,[664]
+664,Scatterbug,Marine,[664]
+664,Scatterbug,Meadow,[664]
+664,Scatterbug,Modern,[664]
+664,Scatterbug,Monsoon,[664]
+664,Scatterbug,Ocean,[664]
+664,Scatterbug,Pokeball,[664]
+664,Scatterbug,Polar,[664]
+664,Scatterbug,River,[664]
+664,Scatterbug,Sandstorm,[664]
+664,Scatterbug,Savanna,[664]
+664,Scatterbug,Sun,[664]
+664,Scatterbug,Tundra,[664]
+665,Spewpa,Normal,"[664, 665]"
+665,Spewpa,Archipelago,"[664, 665]"
+665,Spewpa,Continental,"[664, 665]"
+665,Spewpa,Elegant,"[664, 665]"
+665,Spewpa,Fancy,"[664, 665]"
+665,Spewpa,Garden,"[664, 665]"
+665,Spewpa,High_plains,"[664, 665]"
+665,Spewpa,Icy_snow,"[664, 665]"
+665,Spewpa,Jungle,"[664, 665]"
+665,Spewpa,Marine,"[664, 665]"
+665,Spewpa,Meadow,"[664, 665]"
+665,Spewpa,Modern,"[664, 665]"
+665,Spewpa,Monsoon,"[664, 665]"
+665,Spewpa,Ocean,"[664, 665]"
+665,Spewpa,Pokeball,"[664, 665]"
+665,Spewpa,Polar,"[664, 665]"
+665,Spewpa,River,"[664, 665]"
+665,Spewpa,Sandstorm,"[664, 665]"
+665,Spewpa,Savanna,"[664, 665]"
+665,Spewpa,Sun,"[664, 665]"
+665,Spewpa,Tundra,"[664, 665]"
+666,Vivillon,Normal,"[664, 665, 666]"
+666,Vivillon,Archipelago,"[664, 665, 666]"
+666,Vivillon,Continental,"[664, 665, 666]"
+666,Vivillon,Elegant,"[664, 665, 666]"
+666,Vivillon,Fancy,"[664, 665, 666]"
+666,Vivillon,Garden,"[664, 665, 666]"
+666,Vivillon,High_plains,"[664, 665, 666]"
+666,Vivillon,Icy_snow,"[664, 665, 666]"
+666,Vivillon,Jungle,"[664, 665, 666]"
+666,Vivillon,Marine,"[664, 665, 666]"
+666,Vivillon,Meadow,"[664, 665, 666]"
+666,Vivillon,Modern,"[664, 665, 666]"
+666,Vivillon,Monsoon,"[664, 665, 666]"
+666,Vivillon,Ocean,"[664, 665, 666]"
+666,Vivillon,Pokeball,"[664, 665, 666]"
+666,Vivillon,Polar,"[664, 665, 666]"
+666,Vivillon,River,"[664, 665, 666]"
+666,Vivillon,Sandstorm,"[664, 665, 666]"
+666,Vivillon,Savanna,"[664, 665, 666]"
+666,Vivillon,Sun,"[664, 665, 666]"
+666,Vivillon,Tundra,"[664, 665, 666]"
+667,Litleo,Normal,[667]
+668,Pyroar,Normal,"[667, 668]"
+668,Pyroar,Female,"[667, 668]"
+669,Flabebe,Normal,[669]
+669,Flabebe,Blue,[669]
+669,Flabebe,Orange,[669]
+669,Flabebe,Red,[669]
+669,Flabebe,White,[669]
+669,Flabebe,Yellow,[669]
+670,Floette,Normal,"[669, 670]"
+670,Floette,Blue,"[669, 670]"
+670,Floette,Orange,"[669, 670]"
+670,Floette,Red,"[669, 670]"
+670,Floette,White,"[669, 670]"
+670,Floette,Yellow,"[669, 670]"
+671,Florges,Normal,"[669, 670, 671]"
+671,Florges,Blue,"[669, 670, 671]"
+671,Florges,Orange,"[669, 670, 671]"
+671,Florges,Red,"[669, 670, 671]"
+671,Florges,White,"[669, 670, 671]"
+671,Florges,Yellow,"[669, 670, 671]"
+672,Skiddo,Normal,[672]
+673,Gogoat,Normal,"[672, 673]"
+674,Pancham,Normal,[674]
+675,Pangoro,Normal,"[674, 675]"
+676,Furfrou,Normal,[676]
+676,Furfrou,Dandy,[676]
+676,Furfrou,Debutante,[676]
+676,Furfrou,Diamond,[676]
+676,Furfrou,Heart,[676]
+676,Furfrou,Kabuki,[676]
+676,Furfrou,La_reine,[676]
+676,Furfrou,Matron,[676]
+676,Furfrou,Natural,[676]
+676,Furfrou,Pharaoh,[676]
+676,Furfrou,Star,[676]
+677,Espurr,Normal,[677]
+678,Meowstic,Male,"[677, 678]"
+678,Meowstic,Female,"[677, 678]"
+679,Honedge,Normal,[679]
+680,Doublade,Normal,"[679, 680]"
+681,Aegislash,Normal,"[679, 680, 681]"
+681,Aegislash,Blade,"[679, 680, 681]"
+681,Aegislash,Shield,"[679, 680, 681]"
+682,Spritzee,Normal,[682]
+683,Aromatisse,Normal,"[682, 683]"
+684,Swirlix,Normal,[684]
+685,Slurpuff,Normal,"[684, 685]"
+686,Inkay,Normal,[686]
+687,Malamar,Normal,"[686, 687]"
+688,Binacle,Normal,[688]
+689,Barbaracle,Normal,"[688, 689]"
+690,Skrelp,Normal,[690]
+691,Dragalge,Normal,"[690, 691]"
+692,Clauncher,Normal,[692]
+693,Clawitzer,Normal,"[692, 693]"
+694,Helioptile,Normal,[694]
+695,Heliolisk,Normal,"[694, 695]"
+696,Tyrunt,Normal,[696]
+697,Tyrantrum,Normal,"[696, 697]"
+698,Amaura,Normal,[698]
+699,Aurorus,Normal,"[698, 699]"
+700,Sylveon,Normal,"[133, 700]"
+701,Hawlucha,Normal,[701]
+702,Dedenne,Normal,[702]
+703,Carbink,Normal,[703]
+704,Goomy,Normal,[704]
+705,Sliggoo,Normal,"[704, 705]"
+705,Sliggoo,Hisuian,[705]
+706,Goodra,Normal,"[704, 705, 706]"
+706,Goodra,Hisuian,"[705, 706]"
+707,Klefki,Normal,[707]
+708,Phantump,Normal,[708]
+709,Trevenant,Normal,"[708, 709]"
+710,Pumpkaboo,Normal,[710]
+710,Pumpkaboo,Average,[710]
+710,Pumpkaboo,Large,[710]
+710,Pumpkaboo,Small,[710]
+710,Pumpkaboo,Super,[710]
+711,Gourgeist,Normal,"[710, 711]"
+711,Gourgeist,Average,"[710, 711]"
+711,Gourgeist,Large,"[710, 711]"
+711,Gourgeist,Small,"[710, 711]"
+711,Gourgeist,Super,"[710, 711]"
+712,Bergmite,Normal,[712]
+713,Avalugg,Normal,"[712, 713]"
+713,Avalugg,Hisuian,[713]
+714,Noibat,Normal,[714]
+715,Noivern,Normal,"[714, 715]"
+716,Xerneas,Normal,[716]
+717,Yveltal,Normal,[717]
+718,Zygarde,Normal,[718]
+718,Zygarde,Complete,[718]
+718,Zygarde,Complete_fifty_percent,[718]
+718,Zygarde,Complete_ten_percent,[718]
+718,Zygarde,Fifty_percent,[718]
+718,Zygarde,Ten_percent,[718]
+719,Diancie,Normal,[719]
+720,Hoopa,Normal,[720]
+720,Hoopa,Confined,[720]
+720,Hoopa,Unbound,[720]
+721,Volcanion,Normal,[721]
+722,Rowlet,Normal,[722]
+723,Dartrix,Normal,"[722, 723]"
+724,Decidueye,Normal,"[722, 723, 724]"
+724,Decidueye,Hisuian,[724]
+725,Litten,Normal,[725]
+726,Torracat,Normal,"[725, 726]"
+727,Incineroar,Normal,"[725, 726, 727]"
+728,Popplio,Normal,[728]
+729,Brionne,Normal,"[728, 729]"
+730,Primarina,Normal,"[728, 729, 730]"
+731,Pikipek,Normal,[731]
+732,Trumbeak,Normal,"[731, 732]"
+733,Toucannon,Normal,"[731, 732, 733]"
+734,Yungoos,Normal,[734]
+735,Gumshoos,Normal,"[734, 735]"
+736,Grubbin,Normal,[736]
+737,Charjabug,Normal,"[736, 737]"
+738,Vikavolt,Normal,"[736, 737, 738]"
+739,Crabrawler,Normal,[739]
+740,Crabominable,Normal,"[739, 740]"
+741,Oricorio,Normal,[741]
+741,Oricorio,Baile,[741]
+741,Oricorio,Pau,[741]
+741,Oricorio,Pompom,[741]
+741,Oricorio,Sensu,[741]
+742,Cutiefly,Normal,[742]
+743,Ribombee,Normal,"[742, 743]"
+744,Rockruff,Normal,[744]
+744,Rockruff,Dusk,[744]
+745,Lycanroc,Normal,"[744, 745]"
+745,Lycanroc,Dusk,"[744, 745]"
+745,Lycanroc,Midday,"[744, 745]"
+745,Lycanroc,Midnight,"[744, 745]"
+746,Wishiwashi,Normal,[746]
+746,Wishiwashi,School,[746]
+746,Wishiwashi,Solo,[746]
+747,Mareanie,Normal,[747]
+748,Toxapex,Normal,"[747, 748]"
+749,Mudbray,Normal,[749]
+750,Mudsdale,Normal,"[749, 750]"
+751,Dewpider,Normal,[751]
+752,Araquanid,Normal,"[751, 752]"
+753,Fomantis,Normal,[753]
+754,Lurantis,Normal,"[753, 754]"
+755,Morelull,Normal,[755]
+756,Shiinotic,Normal,"[755, 756]"
+757,Salandit,Normal,[757]
+758,Salazzle,Normal,"[757, 758]"
+759,Stufful,Normal,[759]
+760,Bewear,Normal,"[759, 760]"
+761,Bounsweet,Normal,[761]
+762,Steenee,Normal,"[761, 762]"
+763,Tsareena,Normal,"[761, 762, 763]"
+764,Comfey,Normal,[764]
+765,Oranguru,Normal,[765]
+766,Passimian,Normal,[766]
+767,Wimpod,Normal,[767]
+768,Golisopod,Normal,"[767, 768]"
+769,Sandygast,Normal,[769]
+770,Palossand,Normal,"[769, 770]"
+771,Pyukumuku,Normal,[771]
+772,Type: Null,Normal,[772]
+773,Silvally,Normal,"[772, 773]"
+773,Silvally,Bug,"[772, 773]"
+773,Silvally,Dark,"[772, 773]"
+773,Silvally,Dragon,"[772, 773]"
+773,Silvally,Electric,"[772, 773]"
+773,Silvally,Fairy,"[772, 773]"
+773,Silvally,Fighting,"[772, 773]"
+773,Silvally,Fire,"[772, 773]"
+773,Silvally,Flying,"[772, 773]"
+773,Silvally,Ghost,"[772, 773]"
+773,Silvally,Grass,"[772, 773]"
+773,Silvally,Ground,"[772, 773]"
+773,Silvally,Ice,"[772, 773]"
+773,Silvally,Poison,"[772, 773]"
+773,Silvally,Psychic,"[772, 773]"
+773,Silvally,Rock,"[772, 773]"
+773,Silvally,Steel,"[772, 773]"
+773,Silvally,Water,"[772, 773]"
+774,Minior,Normal,[774]
+774,Minior,Blue,[774]
+774,Minior,Green,[774]
+774,Minior,Indigo,[774]
+774,Minior,Meteor,[774]
+774,Minior,Meteor_blue,[774]
+774,Minior,Meteor_green,[774]
+774,Minior,Meteor_indigo,[774]
+774,Minior,Meteor_orange,[774]
+774,Minior,Meteor_red,[774]
+774,Minior,Meteor_violet,[774]
+774,Minior,Meteor_yellow,[774]
+774,Minior,Orange,[774]
+774,Minior,Red,[774]
+774,Minior,Violet,[774]
+774,Minior,Yellow,[774]
+775,Komala,Normal,[775]
+776,Turtonator,Normal,[776]
+777,Togedemaru,Normal,[777]
+778,Mimikyu,Normal,[778]
+778,Mimikyu,Busted,[778]
+778,Mimikyu,Disguised,[778]
+779,Bruxish,Normal,[779]
+780,Drampa,Normal,[780]
+781,Dhelmise,Normal,[781]
+782,Jangmo-o,Normal,[782]
+783,Hakamo-o,Normal,"[782, 783]"
+784,Kommo-o,Normal,"[782, 783, 784]"
+785,Tapu Koko,Normal,[785]
+786,Tapu Lele,Normal,[786]
+787,Tapu Bulu,Normal,[787]
+788,Tapu Fini,Normal,[788]
+789,Cosmog,Normal,[789]
+790,Cosmoem,Normal,"[789, 790]"
+791,Solgaleo,Normal,"[789, 790, 791]"
+792,Lunala,Normal,"[789, 790, 792]"
+793,Nihilego,Normal,[793]
+794,Buzzwole,Normal,[794]
+795,Pheromosa,Normal,[795]
+796,Xurkitree,Normal,[796]
+797,Celesteela,Normal,[797]
+798,Kartana,Normal,[798]
+799,Guzzlord,Normal,[799]
+800,Necrozma,Normal,[800]
+800,Necrozma,Dawn_wings,[800]
+800,Necrozma,Dusk_mane,[800]
+800,Necrozma,Ultra,[800]
+801,Magearna,Normal,[801]
+801,Magearna,Original_color,[801]
+802,Marshadow,Normal,[802]
+803,Poipole,Normal,[803]
+804,Naganadel,Normal,"[803, 804]"
+805,Stakataka,Normal,[805]
+806,Blacephalon,Normal,[806]
+807,Zeraora,Normal,[807]
+808,Meltan,Normal,[808]
+809,Melmetal,Normal,"[808, 809]"
+810,Grookey,Normal,[810]
+811,Thwackey,Normal,"[810, 811]"
+812,Rillaboom,Normal,"[810, 811, 812]"
+813,Scorbunny,Normal,[813]
+814,Raboot,Normal,"[813, 814]"
+815,Cinderace,Normal,"[813, 814, 815]"
+816,Sobble,Normal,[816]
+817,Drizzile,Normal,"[816, 817]"
+818,Inteleon,Normal,"[816, 817, 818]"
+819,Skwovet,Normal,[819]
+820,Greedent,Normal,"[819, 820]"
+821,Rookidee,Normal,[821]
+822,Corvisquire,Normal,"[821, 822]"
+823,Corviknight,Normal,"[821, 822, 823]"
+824,Blipbug,Normal,[824]
+825,Dottler,Normal,"[824, 825]"
+826,Orbeetle,Normal,"[824, 825, 826]"
+827,Nickit,Normal,[827]
+828,Thievul,Normal,"[827, 828]"
+829,Gossifleur,Normal,[829]
+830,Eldegoss,Normal,"[829, 830]"
+831,Wooloo,Normal,[831]
+832,Dubwool,Normal,"[831, 832]"
+833,Chewtle,Normal,[833]
+834,Drednaw,Normal,"[833, 834]"
+835,Yamper,Normal,[835]
+836,Boltund,Normal,"[835, 836]"
+837,Rolycoly,Normal,[837]
+838,Carkol,Normal,"[837, 838]"
+839,Coalossal,Normal,"[837, 838, 839]"
+840,Applin,Normal,[840]
+841,Flapple,Normal,"[840, 841]"
+842,Appletun,Normal,"[840, 842]"
+843,Silicobra,Normal,[843]
+844,Sandaconda,Normal,"[843, 844]"
+845,Cramorant,Normal,[845]
+845,Cramorant,Gorging,[845]
+845,Cramorant,Gulping,[845]
+846,Arrokuda,Normal,[846]
+847,Barraskewda,Normal,"[846, 847]"
+848,Toxel,Normal,[848]
+849,Toxtricity,Normal,"[848, 849]"
+849,Toxtricity,Amped,"[848, 849]"
+849,Toxtricity,Low_key,"[848, 849]"
+850,Sizzlipede,Normal,[850]
+851,Centiskorch,Normal,"[850, 851]"
+852,Clobbopus,Normal,[852]
+853,Grapploct,Normal,"[852, 853]"
+854,Sinistea,Normal,[854]
+854,Sinistea,Antique,[854]
+854,Sinistea,Phony,[854]
+855,Polteageist,Normal,"[854, 855]"
+855,Polteageist,Antique,"[854, 855]"
+855,Polteageist,Phony,"[854, 855]"
+856,Hatenna,Normal,[856]
+857,Hattrem,Normal,"[856, 857]"
+858,Hatterene,Normal,"[856, 857, 858]"
+859,Impidimp,Normal,[859]
+860,Morgrem,Normal,"[859, 860]"
+861,Grimmsnarl,Normal,"[859, 860, 861]"
+862,Obstagoon,Normal,"[263, 264, 862]"
+863,Perrserker,Normal,"[52, 863]"
+864,Cursola,Normal,"[222, 864]"
+865,Sirfetch'd,Normal,"[83, 865]"
+866,Mr. Rime,Normal,"[122, 866]"
+867,Runerigus,Normal,"[562, 867]"
+868,Milcery,Normal,[868]
+869,Alcremie,Normal,"[868, 869]"
+870,Falinks,Normal,[870]
+871,Pincurchin,Normal,[871]
+872,Snom,Normal,[872]
+873,Frosmoth,Normal,"[872, 873]"
+874,Stonjourner,Normal,[874]
+875,Eiscue,Normal,[875]
+875,Eiscue,Ice,[875]
+875,Eiscue,Noice,[875]
+876,Indeedee,Normal,[876]
+876,Indeedee,Female,[876]
+876,Indeedee,Male,[876]
+877,Morpeko,Normal,[877]
+877,Morpeko,Full_belly,[877]
+877,Morpeko,Hangry,[877]
+878,Cufant,Normal,[878]
+879,Copperajah,Normal,"[878, 879]"
+880,Dracozolt,Normal,[880]
+881,Arctozolt,Normal,[881]
+882,Dracovish,Normal,[882]
+883,Arctovish,Normal,[883]
+884,Duraludon,Normal,[884]
+885,Dreepy,Normal,[885]
+886,Drakloak,Normal,"[885, 886]"
+887,Dragapult,Normal,"[885, 886, 887]"
+888,Zacian,Normal,[888]
+888,Zacian,Crowned_sword,[888]
+888,Zacian,Hero,[888]
+889,Zamazenta,Normal,[889]
+889,Zamazenta,Crowned_shield,[889]
+889,Zamazenta,Hero,[889]
+890,Eternatus,Normal,[890]
+890,Eternatus,Eternamax,[890]
+891,Kubfu,Normal,[891]
+892,Urshifu,Normal,"[891, 892]"
+892,Urshifu,Rapid_strike,"[891, 892]"
+892,Urshifu,Single_strike,"[891, 892]"
+893,Zarude,Normal,[893]
+894,Regieleki,Normal,[894]
+895,Regidrago,Normal,[895]
+896,Glastrier,Normal,[896]
+897,Spectrier,Normal,[897]
+898,Calyrex,Normal,[898]
+898,Calyrex,Ice_rider,[898]
+899,Wyrdeer,Normal,[899]
+900,Kleavor,Normal,[900]
+901,Ursaluna,Normal,"[216, 217, 901]"
+903,Sneasler,Normal,"[215, 903]"
+904,Overqwil,Normal,"[211, 904]"
+905,Enamorus,Normal,[905]
+905,Enamorus,Incarnate,[905]
+905,Enamorus,Therian,[905]
+906,Sprigatito,Normal,[906]
+907,Floragato,Normal,"[906, 907]"
+908,Meowscarada,Normal,"[906, 907, 908]"
+909,Fuecoco,Normal,[909]
+910,Crocalor,Normal,"[909, 910]"
+911,Skeledirge,Normal,"[909, 910, 911]"
+912,Quaxly,Normal,[912]
+913,Quaxwell,Normal,"[912, 913]"
+914,Quaquaval,Normal,"[912, 913, 914]"
+915,Lechonk,Normal,[915]
+916,Oinkologne,Normal,"[915, 916]"
+916,Oinkologne,Female,"[915, 916]"
+917,Tarountula,Normal,[917]
+918,Spidops,Normal,"[917, 918]"
+919,Nymble,Normal,[919]
+920,Lokix,Normal,"[919, 920]"
+921,Pawmi,Normal,[921]
+922,Pawmo,Normal,"[921, 922]"
+923,Pawmot,Normal,"[921, 922, 923]"
+924,Tandemaus,Normal,[924]
+925,Maushold,Normal,"[924, 925]"
+925,Maushold,Family_of_four,"[924, 925]"
+925,Maushold,Family_of_three,"[924, 925]"
+926,Fidough,Normal,[926]
+927,Dachsbun,Normal,"[926, 927]"
+928,Smoliv,Normal,[928]
+929,Dolliv,Normal,"[928, 929]"
+930,Arboliva,Normal,"[928, 929, 930]"
+931,Squawkabilly,Normal,[931]
+931,Squawkabilly,Blue,[931]
+931,Squawkabilly,Green,[931]
+931,Squawkabilly,White,[931]
+931,Squawkabilly,Yellow,[931]
+932,Nacli,Normal,[932]
+933,Naclstack,Normal,"[932, 933]"
+934,Garganacl,Normal,"[932, 933, 934]"
+935,Charcadet,Normal,[935]
+936,Armarouge,Normal,"[935, 936]"
+937,Ceruledge,Normal,"[935, 937]"
+938,Tadbulb,Normal,[938]
+939,Bellibolt,Normal,"[938, 939]"
+940,Wattrel,Normal,[940]
+941,Kilowattrel,Normal,"[940, 941]"
+942,Maschiff,Normal,[942]
+943,Mabosstiff,Normal,"[942, 943]"
+944,Shroodle,Normal,[944]
+945,Grafaiai,Normal,"[944, 945]"
+946,Bramblin,Normal,[946]
+947,Brambleghast,Normal,"[946, 947]"
+948,Toedscool,Normal,[948]
+949,Toedscruel,Normal,"[948, 949]"
+950,Klawf,Normal,[950]
+951,Capsakid,Normal,[951]
+952,Scovillain,Normal,"[951, 952]"
+953,Rellor,Normal,[953]
+954,Rabsca,Normal,"[953, 954]"
+955,Flittle,Normal,[955]
+956,Espathra,Normal,"[955, 956]"
+957,Tinkatink,Normal,[957]
+958,Tinkatuff,Normal,"[957, 958]"
+959,Tinkaton,Normal,"[957, 958, 959]"
+960,Wiglett,Normal,[960]
+961,Wugtrio,Normal,"[960, 961]"
+962,Bombirdier,Normal,[962]
+963,Finizen,Normal,[963]
+964,Palafin,Normal,"[963, 964]"
+964,Palafin,Hero,"[963, 964]"
+964,Palafin,Zero,"[963, 964]"
+965,Varoom,Normal,[965]
+966,Revavroom,Normal,"[965, 966]"
+967,Cyclizar,Normal,[967]
+968,Orthworm,Normal,[968]
+969,Glimmet,Normal,[969]
+970,Glimmora,Normal,"[969, 970]"
+971,Greavard,Normal,[971]
+972,Houndstone,Normal,"[971, 972]"
+973,Flamigo,Normal,[973]
+974,Cetoddle,Normal,[974]
+975,Cetitan,Normal,"[974, 975]"
+976,Veluza,Normal,[976]
+977,Dondozo,Normal,[977]
+978,Tatsugiri,Normal,[978]
+978,Tatsugiri,Curly,[978]
+978,Tatsugiri,Droopy,[978]
+978,Tatsugiri,Stretchy,[978]
+979,Annihilape,Normal,"[56, 57, 979]"
+980,Clodsire,Normal,"[194, 980]"
+981,Farigiraf,Normal,[981]
+982,Dudunsparce,Normal,"[206, 982]"
+982,Dudunsparce,Three,"[206, 982]"
+982,Dudunsparce,Two,"[206, 982]"
+983,Kingambit,Normal,"[624, 625, 983]"
+984,Great Tusk,Normal,[984]
+985,Scream Tail,Normal,[985]
+986,Brute Bonnet,Normal,[986]
+987,Flutter Mane,Normal,[987]
+988,Slither Wing,Normal,[988]
+989,Sandy Shocks,Normal,[989]
+990,Iron Treads,Normal,[990]
+991,Iron Bundle,Normal,[991]
+992,Iron Hands,Normal,[992]
+993,Iron Jugulis,Normal,[993]
+994,Iron Moth,Normal,[994]
+995,Iron Thorns,Normal,[995]
+996,Frigibax,Normal,[996]
+997,Arctibax,Normal,"[996, 997]"
+998,Baxcalibur,Normal,"[996, 997, 998]"
+999,Gimmighoul,Normal,[999]
+1000,Gholdengo,Normal,"[999, 1000]"
+1001,Wo-Chien,Normal,[1001]
+1002,Chien-Pao,Normal,[1002]
+1003,Ting-Lu,Normal,[1003]
+1004,Chi-Yu,Normal,[1004]
+1005,Roaring Moon,Normal,[1005]
+1006,Iron Valiant,Normal,[1006]
+1007,Koraidon,Normal,[1007]
+1007,Koraidon,Apex,[1007]
+1008,Miraidon,Normal,[1008]
+1008,Miraidon,Ultimate,[1008]
+1009,Walking Wake,Normal,[1009]
+1010,Iron Leaves,Normal,[1010]
+1011,Dipplin,Normal,"[840, 1011]"
+1012,Poltchageist,Normal,[1012]
+1012,Poltchageist,Artisan,[1012]
+1012,Poltchageist,Counterfeit,[1012]
+1013,Sinistcha,Normal,"[1012, 1013]"
+1013,Sinistcha,Masterpiece,"[1012, 1013]"
+1013,Sinistcha,Unremarkable,"[1012, 1013]"
+1014,Okidogi,Normal,[1014]
+1015,Munkidori,Normal,[1015]
+1016,Fezandipiti,Normal,[1016]
+1017,Ogerpon,Normal,[1017]
+1018,Archaludon,Normal,[1018]
+1019,Hydrapple,Normal,"[840, 1011, 1019]"
+1020,Gouging Fire,Normal,[1020]
+1021,Raging Bolt,Normal,[1021]
+1022,Iron Boulder,Normal,[1022]
+1023,Iron Crown,Normal,[1023]
+1024,Terapagos,Normal,[1024]
+1025,Pecharunt,Normal,[1025]

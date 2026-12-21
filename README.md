@@ -26,9 +26,9 @@ By using a CNF-based search string optimizer, these can be searched for and comb
 - **Every entry has a Shadow row, whether or not it's real.** `pok.csv`
   contains a `shadow=True` row for every single `(Pokémon, form)`
   combination, not just the ones that actually exist as Shadow in the
-  game. pogoapi's "which Pokémon can be Shadow" data is outdated, so
-  rather than risk missing real Shadow mons, every row gets a Shadow
-  variant generated. A `shadow=True` row means "here's the search
+  game. Neither forms source keeps reliable "which Pokémon can be
+  Shadow" data, so rather than risk missing real Shadow mons, every row
+  gets a Shadow variant generated. A `shadow=True` row means "here's the search
   string *if* this exists as a Shadow", not a guarantee it does.
 - **`evo_ids` is per-form, not per-species.** It lists only the dex
   numbers that can actually evolve into *that specific row's* PvPoke
@@ -78,12 +78,12 @@ python scripts/generate_PvP_search_strings.py --league GL
 ## Updating after a game update
 
 ```bash
-# Fetch a fresh forms list and rebuild pok.csv, only hitting PogoAPI
-# for evolution lines of newly-added Pokémon.
+# Fetch fresh forms + per-form evolution lines from pokemon-go-api
+# (built from the game master) and rebuild pok.csv.
 python scripts/update_lookup_table.py --fetch-forms
 
-# Force a full re-fetch of every evolution line (slow, rarely needed).
-python scripts/update_lookup_table.py --fetch-forms --fetch-evolutions
+# Fallback / comparison: the older pogoapi.net source.
+python scripts/update_lookup_table.py --source pogoapi --fetch-forms --fetch-evolutions
 ```
 
 The script prints any Pokémon in the current rankings that it couldn't
@@ -99,7 +99,8 @@ src/lookup_table.py             # Builds pok_df: naming + search strings
 src/PvP.py                      # Load PvP rankings and lookup search strings
 src/rankings.py                 # Loads PvPoke rankings CSVs
 src/data_files.py               # Shared "find latest dated file" helper
-src/pogoapi.py                  # One-time pogoapi.net form fetch
+src/pokemon_go_api.py           # Forms + evolution lines from pokemon-go-api (default source)
+src/pogoapi.py                  # Older pogoapi.net source (fallback)
 scripts/generate_PvP_search_strings.py   # Main entry point
 scripts/update_lookup_table.py  # Maintenance entry point
 tests/test_search_optimizer.py  # Unit tests for the optimizer
@@ -118,7 +119,7 @@ config:
 flowchart TD
     subgraph M["Maintenance — update_lookup_table.py
     (occasional, after new Pokemon are added to the game)"]
-        A1["fetch_pokemon_forms()\npogoapi.net"] --> A2["save_pokemon_forms()\ndata/raw/pokemon_forms_MM_YYYY.csv"]
+        A1["fetch_pokedex()\npokemon-go-api"] --> A2["pokedex_to_forms() / save_forms()\ndata/raw/PokemonGoApi/pokemon_forms_MM_YYYY.csv"]
         A2 --> A3["build_lookup_table()"]
         A3 --> A3a["build_base_table()\nbuild_pvpoke_names()"]
         A3a --> A3b["apply_evo_ids()\nbuild_evolution_cache()"]

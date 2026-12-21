@@ -1,11 +1,10 @@
 """
 Fetch species, forms and evolution lines from pokemon-go-api
 (https://github.com/pokemon-go-api/pokemon-go-api), which is generated
-from the game master and is usually more up to date than pogoapi.net.
+from the game master.
 
-Produces the same forms table as src/pogoapi.py (pokemon_id,
-pokemon_name, form) plus an evo_ids column, so the rest of the
-pipeline doesn't care which source was used.
+Produces the forms table (pokemon_id, pokemon_name, form) plus a
+per-form evo_ids column.
 """
 
 import json
@@ -51,7 +50,7 @@ def _form_name(entry, species):
 
 
 def _plain(name):
-    """Flabébé -> Flabebe (PvPoke and pogoapi spell names without accents)."""
+    """Flabébé -> Flabebe (PvPoke spells names without accents)."""
     return "".join(c for c in unicodedata.normalize("NFKD", name) if not unicodedata.combining(c))
 
 

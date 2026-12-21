@@ -43,7 +43,7 @@ def lookup_search_strings(items, pok_df, mode="PVP", exclude_shadow=False):
             ]
 
             # Pokémon GO search can only filter regional forms, so match on the regional keyword ("" = non-regional).
-            # An empty Dialgadex form is not always pogoapi's "Normal" (Darmanitan has Standard/Zen/Galarian_standard).
+            # An empty Dialgadex form is not always the source's "Normal" (Darmanitan has Standard/Zen/Galarian_standard).
             region = REGIONAL_FORMS.get(DIALGADEX_FORM_MAP.get(form), "")
             same_region = matches[matches["form"].map(REGIONAL_FORMS).fillna("") == region]
             # Regional-only species (Sirfetch'd, Mr. Rime) have no form in Dialgadex.

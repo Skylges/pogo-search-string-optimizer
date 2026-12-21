@@ -53,8 +53,8 @@ dex,name,form,evo_ids,shadow,pvpoke_name,dialgadex_name,search_string
 24,Arbok,Normal,"[23, 24]",True,Arbok (Shadow),Shadow Arbok,"23,24&shadow"
 25,Pikachu,Normal,"[25, 172]",False,Pikachu,Pikachu,"25,172&!shadow"
 25,Pikachu,Normal,"[25, 172]",True,Pikachu (Shadow),Shadow Pikachu,"25,172&shadow"
-26,Raichu,Alola,"[25, 26]",False,Raichu (Alolan),Raichu,"25,26&alola&!shadow"
-26,Raichu,Alola,"[25, 26]",True,Raichu (Alolan) (Shadow),Shadow Raichu,"25,26&alola&shadow"
+26,Raichu,Alola,[26],False,Raichu (Alolan),Raichu,26&alola&!shadow
+26,Raichu,Alola,[26],True,Raichu (Alolan) (Shadow),Shadow Raichu,26&alola&shadow
 26,Raichu,Normal,"[25, 26, 172]",False,Raichu,Raichu,"25,26,172&!alola&!shadow"
 26,Raichu,Normal,"[25, 26, 172]",True,Raichu (Shadow),Shadow Raichu,"25,26,172&!alola&shadow"
 27,Sandshrew,Alola,[27],False,Sandshrew (Alolan),Sandshrew,27&alola&!shadow

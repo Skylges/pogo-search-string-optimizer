@@ -7,7 +7,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from src.search_strings import lookup_search_strings
 
-# Darmanitan has no "Normal" form in pogoapi; Sirfetch'd only has "Galarian".
+# Darmanitan has no "Normal" form in the forms source; Sirfetch'd only has "Galarian".
 POK_DF = pd.DataFrame(
     [
         ("Shadow Darmanitan", "Galarian_standard", "554,555&galar&shadow"),

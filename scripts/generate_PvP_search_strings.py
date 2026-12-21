@@ -29,7 +29,6 @@ logger = logging.getLogger(__name__)
 # script behaves the same regardless of where it's launched from.
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_PVPOKE_DIR = PROJECT_ROOT / "data" / "raw" / "PvPoke"
-DEFAULT_FORMS_DIR = PROJECT_ROOT / "data" / "raw" / "PogoAPI"
 DEFAULT_LOOKUP_TABLE_PATH = PROJECT_ROOT / "data" / "processed" / "pok.csv"
 
 

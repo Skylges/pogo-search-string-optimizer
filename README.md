@@ -35,10 +35,8 @@ By using a CNF-based search string optimizer, these can be searched for and comb
   form — not every Pokémon the base species could ever become. This is
   what lets the search string also catch an un-evolved copy sitting in
   storage (e.g. Vulpix shows up when searching for Ninetales). Regional
-  forms narrow this further: Alolan Raichu's `evo_ids` is `[25, 26]`
-  (Pikachu, Raichu), not the full `[172, 25, 26]` chain, because a
-  regular Pichu can't evolve into the Alolan form. See
-  `EVO_EXCEPTIONS` in `config/forms.py` for these overrides.
+  forms only list their own line: Alolan Raichu's `evo_ids` is `[26]`,
+  not `[172, 25, 26]`, because there is no Alolan Pichu or Pikachu.
 
 ## Setup
 
@@ -81,9 +79,6 @@ python scripts/generate_PvP_search_strings.py --league GL
 # Fetch fresh forms + per-form evolution lines from pokemon-go-api
 # (built from the game master) and rebuild pok.csv.
 python scripts/update_lookup_table.py --fetch-forms
-
-# Fallback / comparison: the older pogoapi.net source.
-python scripts/update_lookup_table.py --source pogoapi --fetch-forms --fetch-evolutions
 ```
 
 The script prints any Pokémon in the current rankings that it couldn't
@@ -100,7 +95,6 @@ src/PvP.py                      # Load PvP rankings and lookup search strings
 src/rankings.py                 # Loads PvPoke rankings CSVs
 src/data_files.py               # Shared "find latest dated file" helper
 src/pokemon_go_api.py           # Forms + evolution lines from pokemon-go-api (default source)
-src/pogoapi.py                  # Older pogoapi.net source (fallback)
 scripts/generate_PvP_search_strings.py   # Main entry point
 scripts/update_lookup_table.py  # Maintenance entry point
 tests/test_search_optimizer.py  # Unit tests for the optimizer

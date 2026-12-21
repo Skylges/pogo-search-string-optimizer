@@ -15,8 +15,8 @@ Two columns are easy to misread, so worth calling out up front:
 - `evo_ids`: NOT every Pokémon that could ever evolve from this dex
   number. It's the specific pre-evolution chain that can become *this*
   particular PvPoke-ranked form — e.g. Alolan Raichu's evo_ids is
-  [25, 26] (Pikachu, Raichu), not [172, 25, 26], because a regular
-  Pichu can't evolve into the Alolan form. See apply_evo_ids().
+  [26], not [172, 25, 26], because there is no Alolan Pichu or Pikachu.
+  See apply_evo_ids().
 """
 
 import logging
@@ -25,7 +25,6 @@ import pandas as pd
 import numpy as np
 
 from config.forms import (
-    EVO_EXCEPTIONS,
     EXTRA_FORMS,
     FORM_SUFFIX,
     PVPOKE_FORM_EXCEPTIONS,
@@ -38,19 +37,19 @@ logger = logging.getLogger(__name__)
 
 def build_base_table(forms_df):
     """
-    Rename pogoapi columns to our schema and add shadow-variant rows.
+    Rename forms columns to our schema and add shadow-variant rows.
 
     IMPORTANT: every (dex, form) row is duplicated into a `shadow=True`
     and `shadow=False` version unconditionally. This does NOT mean every
-    Pokémon actually has a Shadow form obtainable in-game — pogoapi's
-    "which Pokémon can be Shadow" data is outdated/incomplete, so rather
+    Pokémon actually has a Shadow form obtainable in-game — the source's
+    "which Pokémon can be Shadow" data is not reliable, so rather
     than under-report and miss real Shadow mons, every row gets a Shadow
     variant. Treat the `shadow=True` rows as "if this exists as a
     Shadow, here's its search string", not as a claim that it exists.
     """
     pok_df = forms_df.rename(columns={"pokemon_id": "dex", "pokemon_name": "name"}).copy()
 
-    # Normalize apostrophes (pogoapi uses a curly quote; damn you Farfetch'd).
+    # Normalize apostrophes (the source may use a curly quote; damn you Farfetch'd).
     pok_df["name"] = pok_df["name"].str.replace("’", "'", regex=False)
 
     pok_df["shadow"] = False
@@ -73,7 +72,7 @@ def build_pvpoke_names(pok_df):
     # Base/no-suffix forms: just the species name.
     pok_df.loc[pok_df["form"].isin(["Normal", "Confined"]), "pvpoke_name"] = pok_df["name"]
 
-    # Species whose pogoapi form has no PvP-relevant stat difference.
+    # Species whose source form has no PvP-relevant stat difference.
     pok_df.loc[pok_df["name"].isin(PVPOKE_FORM_EXCEPTIONS), "pvpoke_name"] = pok_df["name"]
 
     # One-off name overrides.
@@ -105,38 +104,19 @@ def build_dialgadex_names(pok_df):
     return pok_df
 
 
-def apply_evo_ids(pok_df, evo_cache, evo_exceptions=EVO_EXCEPTIONS):
+def apply_evo_ids(pok_df):
     """
-    Add the `evo_ids` column from a {dex: [evo_ids...]} cache, applying
-    per-form overrides where the naive evolution walk is wrong.
-
-    IMPORTANT: `evo_ids` is not "every dex number this species can ever
-    become or come from" — it's the specific set of dex numbers that can
-    become *this exact row's* PvPoke-ranked form. This is what lets the
-    search string also catch an un-evolved copy sitting in storage (e.g.
-    Vulpix, dex 37, shows up when searching for Ninetales' string,
-    because 37 is a valid ancestor of 38).
-
-    Regional/form exceptions narrow this down further: Alolan Raichu's
-    evo_ids is [25, 26] (Pichu is excluded), not the full [172, 25, 26]
-    chain, because a normal Pichu/Pikachu cannot evolve into the Alolan
-    form. See EVO_EXCEPTIONS in config/forms.py for the full list of
-    these overrides.
+    Fill in `evo_ids`, the dex numbers that can become *this exact row's*
+    form (per-form lines come from pokemon-go-api). This is what lets the
+    search string also catch an un-evolved copy in storage (e.g. Vulpix,
+    37, shows up for Ninetales). Regional forms only list their own line:
+    Alolan Raichu is [26], since there is no Alolan Pichu or Pikachu.
+    Rows without a line (EXTRA_FORMS) borrow the species' Normal line.
     """
     pok_df = pok_df.copy()
-    if "evo_ids" in pok_df:
-        # Per-form lines from pokemon-go-api; rows without one (EXTRA_FORMS) borrow the species' Normal line.
-        has = pok_df["evo_ids"].apply(lambda v: isinstance(v, list))
-        normal = pok_df[has & (pok_df["form"] == "Normal")].groupby("dex")["evo_ids"].first()
-        pok_df.loc[~has, "evo_ids"] = pok_df.loc[~has, "dex"].map(lambda d: normal.get(d, [d]))
-    else:
-        pok_df["evo_ids"] = pok_df["dex"].map(evo_cache)
-
-    def resolve(row):
-        key = (row["dex"], row["form"])
-        return evo_exceptions.get(key, row["evo_ids"])
-
-    pok_df["evo_ids"] = pok_df.apply(resolve, axis=1)
+    has = pok_df["evo_ids"].apply(lambda v: isinstance(v, list))
+    normal = pok_df[has & (pok_df["form"] == "Normal")].groupby("dex")["evo_ids"].first()
+    pok_df.loc[~has, "evo_ids"] = pok_df.loc[~has, "dex"].map(lambda d: normal.get(d, [d]))
     return pok_df
 
 
@@ -176,14 +156,14 @@ def build_search_strings(pok_df):
     return pok_df
 
 
-def build_lookup_table(forms_df, evo_cache):
-    """Run the full pipeline: raw forms_df + evo cache -> finished pok_df."""
-    # Every pogoapi form is kept: cosmetic forms share their species' search string and are de-duplicated at lookup.
+def build_lookup_table(forms_df):
+    """Run the full pipeline: raw forms_df (with per-form evo_ids) -> finished pok_df."""
+    # Every source form is kept: cosmetic forms share their species' search string and are de-duplicated at lookup.
     extra = pd.DataFrame(EXTRA_FORMS, columns=["pokemon_id", "pokemon_name", "form"])
     forms_df = pd.concat([forms_df, extra], ignore_index=True).drop_duplicates(["pokemon_id", "form"])
     pok_df = build_base_table(forms_df)
     pok_df = build_pvpoke_names(pok_df)
-    pok_df = apply_evo_ids(pok_df, evo_cache)
+    pok_df = apply_evo_ids(pok_df)
     pok_df = build_dialgadex_names(pok_df)
     pok_df = build_search_strings(pok_df)
     return pok_df

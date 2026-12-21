@@ -117,7 +117,7 @@ flowchart TD
     (occasional, after new Pokemon are added to the game)"]
         A1["fetch_pokemon_forms()\npogoapi.net"] --> A2["save_pokemon_forms()\ndata/raw/pokemon_forms_MM_YYYY.csv"]
         A2 --> A3["build_lookup_table()"]
-        A3 --> A3a["filter_pvp_forms()\nbuild_base_table()\nbuild_pvpoke_names()"]
+        A3 --> A3a["build_base_table()\nbuild_pvpoke_names()"]
         A3a --> A3b["apply_evo_ids()\nbuild_evolution_cache()"]
         A3b --> A3c["build_search_strings()"]
         A3c --> A4["find_unmatched() / describe_unmatched()\nvalidate against rankings"]

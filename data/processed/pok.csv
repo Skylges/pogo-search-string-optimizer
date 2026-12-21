@@ -1,20 +1,32 @@
 dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
+1,Bulbasaur,Fall_2019,False,Bulbasaur (Fall 2019),[1],Bulbasaur,1&!shadow
+1,Bulbasaur,Fall_2019,True,Bulbasaur (Fall 2019) (Shadow),[1],Shadow Bulbasaur,1&shadow
 1,Bulbasaur,Normal,False,Bulbasaur,[1],Bulbasaur,1&!shadow
 1,Bulbasaur,Normal,True,Bulbasaur (Shadow),[1],Shadow Bulbasaur,1&shadow
 2,Ivysaur,Normal,False,Ivysaur,"[1, 2]",Ivysaur,"1,2&!shadow"
 2,Ivysaur,Normal,True,Ivysaur (Shadow),"[1, 2]",Shadow Ivysaur,"1,2&shadow"
+3,Venusaur,Copy_2019,False,Venusaur (Copy 2019),"[1, 2, 3]",Venusaur,"1,2,3&!shadow"
+3,Venusaur,Copy_2019,True,Venusaur (Copy 2019) (Shadow),"[1, 2, 3]",Shadow Venusaur,"1,2,3&shadow"
 3,Venusaur,Normal,False,Venusaur,"[1, 2, 3]",Venusaur,"1,2,3&!shadow"
 3,Venusaur,Normal,True,Venusaur (Shadow),"[1, 2, 3]",Shadow Venusaur,"1,2,3&shadow"
+4,Charmander,Fall_2019,False,Charmander (Fall 2019),[4],Charmander,4&!shadow
+4,Charmander,Fall_2019,True,Charmander (Fall 2019) (Shadow),[4],Shadow Charmander,4&shadow
 4,Charmander,Normal,False,Charmander,[4],Charmander,4&!shadow
 4,Charmander,Normal,True,Charmander (Shadow),[4],Shadow Charmander,4&shadow
 5,Charmeleon,Normal,False,Charmeleon,"[4, 5]",Charmeleon,"4,5&!shadow"
 5,Charmeleon,Normal,True,Charmeleon (Shadow),"[4, 5]",Shadow Charmeleon,"4,5&shadow"
+6,Charizard,Copy_2019,False,Charizard (Copy 2019),"[4, 5, 6]",Charizard,"4,5,6&!shadow"
+6,Charizard,Copy_2019,True,Charizard (Copy 2019) (Shadow),"[4, 5, 6]",Shadow Charizard,"4,5,6&shadow"
 6,Charizard,Normal,False,Charizard,"[4, 5, 6]",Charizard,"4,5,6&!shadow"
 6,Charizard,Normal,True,Charizard (Shadow),"[4, 5, 6]",Shadow Charizard,"4,5,6&shadow"
+7,Squirtle,Fall_2019,False,Squirtle (Fall 2019),[7],Squirtle,7&!shadow
+7,Squirtle,Fall_2019,True,Squirtle (Fall 2019) (Shadow),[7],Shadow Squirtle,7&shadow
 7,Squirtle,Normal,False,Squirtle,[7],Squirtle,7&!shadow
 7,Squirtle,Normal,True,Squirtle (Shadow),[7],Shadow Squirtle,7&shadow
 8,Wartortle,Normal,False,Wartortle,"[7, 8]",Wartortle,"7,8&!shadow"
 8,Wartortle,Normal,True,Wartortle (Shadow),"[7, 8]",Shadow Wartortle,"7,8&shadow"
+9,Blastoise,Copy_2019,False,Blastoise (Copy 2019),"[7, 8, 9]",Blastoise,"7,8,9&!shadow"
+9,Blastoise,Copy_2019,True,Blastoise (Copy 2019) (Shadow),"[7, 8, 9]",Shadow Blastoise,"7,8,9&shadow"
 9,Blastoise,Normal,False,Blastoise,"[7, 8, 9]",Blastoise,"7,8,9&!shadow"
 9,Blastoise,Normal,True,Blastoise (Shadow),"[7, 8, 9]",Shadow Blastoise,"7,8,9&shadow"
 10,Caterpie,Normal,False,Caterpie,[10],Caterpie,10&!shadow
@@ -51,8 +63,106 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 23,Ekans,Normal,True,Ekans (Shadow),[23],Shadow Ekans,23&shadow
 24,Arbok,Normal,False,Arbok,"[23, 24]",Arbok,"23,24&!shadow"
 24,Arbok,Normal,True,Arbok (Shadow),"[23, 24]",Shadow Arbok,"23,24&shadow"
+25,Pikachu,Adventure_hat_2020,False,Pikachu (Adventure hat 2020),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Adventure_hat_2020,True,Pikachu (Adventure hat 2020) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Copy_2019,False,Pikachu (Copy 2019),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Copy_2019,True,Pikachu (Copy 2019) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Costume_2020,False,Pikachu (Costume 2020),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Costume_2020,True,Pikachu (Costume 2020) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Diwali_2024,False,Pikachu (Diwali 2024),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Diwali_2024,True,Pikachu (Diwali 2024) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Doctor,False,Pikachu (Doctor),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Doctor,True,Pikachu (Doctor) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Fall_2019,False,Pikachu (Fall 2019),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Fall_2019,True,Pikachu (Fall 2019) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Flying_01,False,Pikachu (Flying 01),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Flying_01,True,Pikachu (Flying 01) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Flying_02,False,Pikachu (Flying 02),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Flying_02,True,Pikachu (Flying 02) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Flying_03,False,Pikachu (Flying 03),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Flying_03,True,Pikachu (Flying 03) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Flying_04,False,Pikachu (Flying 04),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Flying_04,True,Pikachu (Flying 04) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Flying_5th_anniv,False,Pikachu (Flying 5th anniv),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Flying_5th_anniv,True,Pikachu (Flying 5th anniv) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Flying_okinawa,False,Pikachu (Flying okinawa),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Flying_okinawa,True,Pikachu (Flying okinawa) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Gofest_2022,False,Pikachu (Gofest 2022),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Gofest_2022,True,Pikachu (Gofest 2022) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Gofest_2024_mtiara,False,Pikachu (Gofest 2024 mtiara),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Gofest_2024_mtiara,True,Pikachu (Gofest 2024 mtiara) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Gofest_2024_stiara,False,Pikachu (Gofest 2024 stiara),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Gofest_2024_stiara,True,Pikachu (Gofest 2024 stiara) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Gofest_2025_goggles_blue,False,Pikachu (Gofest 2025 goggles blue),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Gofest_2025_goggles_blue,True,Pikachu (Gofest 2025 goggles blue) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Gofest_2025_goggles_red,False,Pikachu (Gofest 2025 goggles red),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Gofest_2025_goggles_red,True,Pikachu (Gofest 2025 goggles red) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Gofest_2025_goggles_yellow,False,Pikachu (Gofest 2025 goggles yellow),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Gofest_2025_goggles_yellow,True,Pikachu (Gofest 2025 goggles yellow) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Gofest_2025_monocle_blue,False,Pikachu (Gofest 2025 monocle blue),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Gofest_2025_monocle_blue,True,Pikachu (Gofest 2025 monocle blue) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Gofest_2025_monocle_red,False,Pikachu (Gofest 2025 monocle red),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Gofest_2025_monocle_red,True,Pikachu (Gofest 2025 monocle red) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Gofest_2025_monocle_yellow,False,Pikachu (Gofest 2025 monocle yellow),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Gofest_2025_monocle_yellow,True,Pikachu (Gofest 2025 monocle yellow) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Gotour_2024_a,False,Pikachu (Gotour 2024 a),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Gotour_2024_a,True,Pikachu (Gotour 2024 a) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Gotour_2024_a_02,False,Pikachu (Gotour 2024 a 02),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Gotour_2024_a_02,True,Pikachu (Gotour 2024 a 02) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Gotour_2024_b,False,Pikachu (Gotour 2024 b),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Gotour_2024_b,True,Pikachu (Gotour 2024 b) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Gotour_2024_b_02,False,Pikachu (Gotour 2024 b 02),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Gotour_2024_b_02,True,Pikachu (Gotour 2024 b 02) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Gotour_2025_a,False,Pikachu (Gotour 2025 a),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Gotour_2025_a,True,Pikachu (Gotour 2025 a) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Gotour_2025_a_02,False,Pikachu (Gotour 2025 a 02),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Gotour_2025_a_02,True,Pikachu (Gotour 2025 a 02) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Gotour_2025_b,False,Pikachu (Gotour 2025 b),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Gotour_2025_b,True,Pikachu (Gotour 2025 b) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Gotour_2025_b_02,False,Pikachu (Gotour 2025 b 02),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Gotour_2025_b_02,True,Pikachu (Gotour 2025 b 02) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Horizons,False,Pikachu (Horizons),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Horizons,True,Pikachu (Horizons) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Jeju,False,Pikachu (Jeju),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Jeju,True,Pikachu (Jeju) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Kariyushi,False,Pikachu (Kariyushi),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Kariyushi,True,Pikachu (Kariyushi) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Kurta,False,Pikachu (Kurta),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Kurta,True,Pikachu (Kurta) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
 25,Pikachu,Normal,False,Pikachu,"[25, 172]",Pikachu,"25,172&!shadow"
 25,Pikachu,Normal,True,Pikachu (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Pop_star,False,Pikachu (Pop star),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Pop_star,True,Pikachu (Pop star) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Rock_star,False,Pikachu (Rock star),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Rock_star,True,Pikachu (Rock star) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Summer_2023_a,False,Pikachu (Summer 2023 a),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Summer_2023_a,True,Pikachu (Summer 2023 a) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Summer_2023_b,False,Pikachu (Summer 2023 b),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Summer_2023_b,True,Pikachu (Summer 2023 b) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Summer_2023_c,False,Pikachu (Summer 2023 c),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Summer_2023_c,True,Pikachu (Summer 2023 c) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Summer_2023_d,False,Pikachu (Summer 2023 d),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Summer_2023_d,True,Pikachu (Summer 2023 d) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Summer_2023_e,False,Pikachu (Summer 2023 e),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Summer_2023_e,True,Pikachu (Summer 2023 e) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Tshirt_01,False,Pikachu (Tshirt 01),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Tshirt_01,True,Pikachu (Tshirt 01) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Tshirt_02,False,Pikachu (Tshirt 02),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Tshirt_02,True,Pikachu (Tshirt 02) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Tshirt_03,False,Pikachu (Tshirt 03),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Tshirt_03,True,Pikachu (Tshirt 03) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Vs_2019,False,Pikachu (Vs 2019),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Vs_2019,True,Pikachu (Vs 2019) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Wcs_2022,False,Pikachu (Wcs 2022),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Wcs_2022,True,Pikachu (Wcs 2022) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Wcs_2023,False,Pikachu (Wcs 2023),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Wcs_2023,True,Pikachu (Wcs 2023) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Wcs_2024,False,Pikachu (Wcs 2024),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Wcs_2024,True,Pikachu (Wcs 2024) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Wcs_2025,False,Pikachu (Wcs 2025),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Wcs_2025,True,Pikachu (Wcs 2025) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
+25,Pikachu,Winter_2020,False,Pikachu (Winter 2020),"[25, 172]",Pikachu,"25,172&!shadow"
+25,Pikachu,Winter_2020,True,Pikachu (Winter 2020) (Shadow),"[25, 172]",Shadow Pikachu,"25,172&shadow"
 26,Raichu,Alola,False,Raichu (Alolan),"[25, 26]",Raichu,"25,26&alola&!shadow"
 26,Raichu,Alola,True,Raichu (Alolan) (Shadow),"[25, 26]",Shadow Raichu,"25,26&alola&shadow"
 26,Raichu,Normal,False,Raichu,"[25, 26, 172]",Raichu,"25,26,172&!alola&!shadow"
@@ -131,6 +241,8 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 53,Persian,Normal,True,Persian (Shadow),"[52, 53]",Shadow Persian,"52,53&!alola&shadow"
 54,Psyduck,Normal,False,Psyduck,[54],Psyduck,54&!shadow
 54,Psyduck,Normal,True,Psyduck (Shadow),[54],Shadow Psyduck,54&shadow
+54,Psyduck,Swim_2025,False,Psyduck (Swim 2025),[54],Psyduck,54&!shadow
+54,Psyduck,Swim_2025,True,Psyduck (Swim 2025) (Shadow),[54],Shadow Psyduck,54&shadow
 55,Golduck,Normal,False,Golduck,"[54, 55]",Golduck,"54,55&!shadow"
 55,Golduck,Normal,True,Golduck (Shadow),"[54, 55]",Shadow Golduck,"54,55&shadow"
 56,Mankey,Normal,False,Mankey,[56],Mankey,56&!shadow
@@ -193,10 +305,14 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 78,Rapidash,Galarian,True,Rapidash (Galarian) (Shadow),"[77, 78]",Shadow Rapidash,"77,78&galar&shadow"
 78,Rapidash,Normal,False,Rapidash,"[77, 78]",Rapidash,"77,78&!galar&!shadow"
 78,Rapidash,Normal,True,Rapidash (Shadow),"[77, 78]",Shadow Rapidash,"77,78&!galar&shadow"
+79,Slowpoke,2020,False,Slowpoke (2020),[79],Slowpoke,79&!galar&!shadow
+79,Slowpoke,2020,True,Slowpoke (2020) (Shadow),[79],Shadow Slowpoke,79&!galar&shadow
 79,Slowpoke,Galarian,False,Slowpoke (Galarian),[79],Slowpoke,79&galar&!shadow
 79,Slowpoke,Galarian,True,Slowpoke (Galarian) (Shadow),[79],Shadow Slowpoke,79&galar&shadow
 79,Slowpoke,Normal,False,Slowpoke,[79],Slowpoke,79&!galar&!shadow
 79,Slowpoke,Normal,True,Slowpoke (Shadow),[79],Shadow Slowpoke,79&!galar&shadow
+80,Slowbro,2021,False,Slowbro (2021),"[79, 80]",Slowbro,"79,80&!galar&!shadow"
+80,Slowbro,2021,True,Slowbro (2021) (Shadow),"[79, 80]",Shadow Slowbro,"79,80&!galar&shadow"
 80,Slowbro,Galarian,False,Slowbro (Galarian),"[79, 80]",Slowbro,"79,80&galar&!shadow"
 80,Slowbro,Galarian,True,Slowbro (Galarian) (Shadow),"[79, 80]",Shadow Slowbro,"79,80&galar&shadow"
 80,Slowbro,Normal,False,Slowbro,"[79, 80]",Slowbro,"79,80&!galar&!shadow"
@@ -233,6 +349,8 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 92,Gastly,Normal,True,Gastly (Shadow),[92],Shadow Gastly,92&shadow
 93,Haunter,Normal,False,Haunter,"[92, 93]",Haunter,"92,93&!shadow"
 93,Haunter,Normal,True,Haunter (Shadow),"[92, 93]",Shadow Haunter,"92,93&shadow"
+94,Gengar,Costume_2020,False,Gengar (Costume 2020),"[92, 93, 94]",Gengar,"92,93,94&!shadow"
+94,Gengar,Costume_2020,True,Gengar (Costume 2020) (Shadow),"[92, 93, 94]",Shadow Gengar,"92,93,94&shadow"
 94,Gengar,Normal,False,Gengar,"[92, 93, 94]",Gengar,"92,93,94&!shadow"
 94,Gengar,Normal,True,Gengar (Shadow),"[92, 93, 94]",Shadow Gengar,"92,93,94&shadow"
 95,Onix,Normal,False,Onix,[95],Onix,95&!shadow
@@ -325,10 +443,16 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 129,Magikarp,Normal,True,Magikarp (Shadow),[129],Shadow Magikarp,129&shadow
 130,Gyarados,Normal,False,Gyarados,"[129, 130]",Gyarados,"129,130&!shadow"
 130,Gyarados,Normal,True,Gyarados (Shadow),"[129, 130]",Shadow Gyarados,"129,130&shadow"
+131,Lapras,Costume_2020,False,Lapras (Costume 2020),[131],Lapras,131&!shadow
+131,Lapras,Costume_2020,True,Lapras (Costume 2020) (Shadow),[131],Shadow Lapras,131&shadow
 131,Lapras,Normal,False,Lapras,[131],Lapras,131&!shadow
 131,Lapras,Normal,True,Lapras (Shadow),[131],Shadow Lapras,131&shadow
 132,Ditto,Normal,False,Ditto,[132],Ditto,132&!shadow
 132,Ditto,Normal,True,Ditto (Shadow),[132],Shadow Ditto,132&shadow
+133,Eevee,Gofest_2024_mtiara,False,Eevee (Gofest 2024 mtiara),[133],Eevee,133&!shadow
+133,Eevee,Gofest_2024_mtiara,True,Eevee (Gofest 2024 mtiara) (Shadow),[133],Shadow Eevee,133&shadow
+133,Eevee,Gofest_2024_stiara,False,Eevee (Gofest 2024 stiara),[133],Eevee,133&!shadow
+133,Eevee,Gofest_2024_stiara,True,Eevee (Gofest 2024 stiara) (Shadow),[133],Shadow Eevee,133&shadow
 133,Eevee,Normal,False,Eevee,[133],Eevee,133&!shadow
 133,Eevee,Normal,True,Eevee (Shadow),[133],Shadow Eevee,133&shadow
 134,Vaporeon,Normal,False,Vaporeon,"[133, 134]",Vaporeon,"133,134&!shadow"
@@ -349,8 +473,12 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 141,Kabutops,Normal,True,Kabutops (Shadow),"[140, 141]",Shadow Kabutops,"140,141&shadow"
 142,Aerodactyl,Normal,False,Aerodactyl,[142],Aerodactyl,142&!shadow
 142,Aerodactyl,Normal,True,Aerodactyl (Shadow),[142],Shadow Aerodactyl,142&shadow
+142,Aerodactyl,Summer_2023,False,Aerodactyl (Summer 2023),[142],Aerodactyl,142&!shadow
+142,Aerodactyl,Summer_2023,True,Aerodactyl (Summer 2023) (Shadow),[142],Shadow Aerodactyl,142&shadow
 143,Snorlax,Normal,False,Snorlax,"[143, 446]",Snorlax,"143,446&!shadow"
 143,Snorlax,Normal,True,Snorlax (Shadow),"[143, 446]",Shadow Snorlax,"143,446&shadow"
+143,Snorlax,Wildarea_2024,False,Snorlax (Wildarea 2024),"[143, 446]",Snorlax,"143,446&!shadow"
+143,Snorlax,Wildarea_2024,True,Snorlax (Wildarea 2024) (Shadow),"[143, 446]",Shadow Snorlax,"143,446&shadow"
 144,Articuno,Galarian,False,Articuno (Galarian),[144],Articuno,144&galar&!shadow
 144,Articuno,Galarian,True,Articuno (Galarian) (Shadow),[144],Shadow Articuno,144&galar&shadow
 144,Articuno,Normal,False,Articuno,[144],Articuno,144&!galar&!shadow
@@ -467,12 +595,18 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 194,Wooper,Paldea,True,Wooper (Paldean) (Shadow),[194],Shadow Wooper,194&paldea&shadow
 195,Quagsire,Normal,False,Quagsire,"[194, 195]",Quagsire,"194,195&!shadow"
 195,Quagsire,Normal,True,Quagsire (Shadow),"[194, 195]",Shadow Quagsire,"194,195&shadow"
+196,Espeon,Gofest_2024_sscarf,False,Espeon (Gofest 2024 sscarf),"[133, 196]",Espeon,"133,196&!shadow"
+196,Espeon,Gofest_2024_sscarf,True,Espeon (Gofest 2024 sscarf) (Shadow),"[133, 196]",Shadow Espeon,"133,196&shadow"
 196,Espeon,Normal,False,Espeon,"[133, 196]",Espeon,"133,196&!shadow"
 196,Espeon,Normal,True,Espeon (Shadow),"[133, 196]",Shadow Espeon,"133,196&shadow"
+197,Umbreon,Gofest_2024_mscarf,False,Umbreon (Gofest 2024 mscarf),"[133, 197]",Umbreon,"133,197&!shadow"
+197,Umbreon,Gofest_2024_mscarf,True,Umbreon (Gofest 2024 mscarf) (Shadow),"[133, 197]",Shadow Umbreon,"133,197&shadow"
 197,Umbreon,Normal,False,Umbreon,"[133, 197]",Umbreon,"133,197&!shadow"
 197,Umbreon,Normal,True,Umbreon (Shadow),"[133, 197]",Shadow Umbreon,"133,197&shadow"
 198,Murkrow,Normal,False,Murkrow,[198],Murkrow,198&!shadow
 198,Murkrow,Normal,True,Murkrow (Shadow),[198],Shadow Murkrow,198&shadow
+199,Slowking,2022,False,Slowking (2022),"[79, 199]",Slowking,"79,199&!galar&!shadow"
+199,Slowking,2022,True,Slowking (2022) (Shadow),"[79, 199]",Shadow Slowking,"79,199&!galar&shadow"
 199,Slowking,Galarian,False,Slowking (Galarian),"[79, 199]",Slowking,"79,199&galar&!shadow"
 199,Slowking,Galarian,True,Slowking (Galarian) (Shadow),"[79, 199]",Shadow Slowking,"79,199&galar&shadow"
 199,Slowking,Normal,False,Slowking,"[79, 199]",Slowking,"79,199&!galar&!shadow"
@@ -481,6 +615,60 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 200,Misdreavus,Normal,True,Misdreavus (Shadow),[200],Shadow Misdreavus,200&shadow
 201,Unown,A,False,Unown,[201],Unown,201&!shadow
 201,Unown,A,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,B,False,Unown,[201],Unown,201&!shadow
+201,Unown,B,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,C,False,Unown,[201],Unown,201&!shadow
+201,Unown,C,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,D,False,Unown,[201],Unown,201&!shadow
+201,Unown,D,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,E,False,Unown,[201],Unown,201&!shadow
+201,Unown,E,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,Exclamation_point,False,Unown,[201],Unown,201&!shadow
+201,Unown,Exclamation_point,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,F,False,Unown,[201],Unown,201&!shadow
+201,Unown,F,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,G,False,Unown,[201],Unown,201&!shadow
+201,Unown,G,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,H,False,Unown,[201],Unown,201&!shadow
+201,Unown,H,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,I,False,Unown,[201],Unown,201&!shadow
+201,Unown,I,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,J,False,Unown,[201],Unown,201&!shadow
+201,Unown,J,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,K,False,Unown,[201],Unown,201&!shadow
+201,Unown,K,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,L,False,Unown,[201],Unown,201&!shadow
+201,Unown,L,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,M,False,Unown,[201],Unown,201&!shadow
+201,Unown,M,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,N,False,Unown,[201],Unown,201&!shadow
+201,Unown,N,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,O,False,Unown,[201],Unown,201&!shadow
+201,Unown,O,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,P,False,Unown,[201],Unown,201&!shadow
+201,Unown,P,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,Q,False,Unown,[201],Unown,201&!shadow
+201,Unown,Q,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,Question_mark,False,Unown,[201],Unown,201&!shadow
+201,Unown,Question_mark,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,R,False,Unown,[201],Unown,201&!shadow
+201,Unown,R,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,S,False,Unown,[201],Unown,201&!shadow
+201,Unown,S,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,T,False,Unown,[201],Unown,201&!shadow
+201,Unown,T,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,U,False,Unown,[201],Unown,201&!shadow
+201,Unown,U,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,V,False,Unown,[201],Unown,201&!shadow
+201,Unown,V,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,W,False,Unown,[201],Unown,201&!shadow
+201,Unown,W,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,X,False,Unown,[201],Unown,201&!shadow
+201,Unown,X,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,Y,False,Unown,[201],Unown,201&!shadow
+201,Unown,Y,True,Unown (Shadow),[201],Shadow Unown,201&shadow
+201,Unown,Z,False,Unown,[201],Unown,201&!shadow
+201,Unown,Z,True,Unown (Shadow),[201],Shadow Unown,201&shadow
 202,Wobbuffet,Normal,False,Wobbuffet,"[202, 360]",Wobbuffet,"202,360&!shadow"
 202,Wobbuffet,Normal,True,Wobbuffet (Shadow),"[202, 360]",Shadow Wobbuffet,"202,360&shadow"
 203,Girafarig,Normal,False,Girafarig,[203],Girafarig,203&!shadow
@@ -535,6 +723,8 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 224,Octillery,Normal,True,Octillery (Shadow),"[223, 224]",Shadow Octillery,"223,224&shadow"
 225,Delibird,Normal,False,Delibird,[225],Delibird,225&!shadow
 225,Delibird,Normal,True,Delibird (Shadow),[225],Shadow Delibird,225&shadow
+225,Delibird,Winter_2020,False,Delibird (Winter 2020),[225],Delibird,225&!shadow
+225,Delibird,Winter_2020,True,Delibird (Winter 2020) (Shadow),[225],Shadow Delibird,225&shadow
 226,Mantine,Normal,False,Mantine,"[226, 458]",Mantine,"226,458&!shadow"
 226,Mantine,Normal,True,Mantine (Shadow),"[226, 458]",Shadow Mantine,"226,458&shadow"
 227,Skarmory,Normal,False,Skarmory,[227],Skarmory,227&!shadow
@@ -571,10 +761,16 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 242,Blissey,Normal,True,Blissey (Shadow),"[113, 242, 440]",Shadow Blissey,"113,242,440&shadow"
 243,Raikou,Normal,False,Raikou,[243],Raikou,243&!shadow
 243,Raikou,Normal,True,Raikou (Shadow),[243],Shadow Raikou,243&shadow
+243,Raikou,S,False,Raikou (S),[243],Raikou,243&!shadow
+243,Raikou,S,True,Raikou (S) (Shadow),[243],Shadow Raikou,243&shadow
 244,Entei,Normal,False,Entei,[244],Entei,244&!shadow
 244,Entei,Normal,True,Entei (Shadow),[244],Shadow Entei,244&shadow
+244,Entei,S,False,Entei (S),[244],Entei,244&!shadow
+244,Entei,S,True,Entei (S) (Shadow),[244],Shadow Entei,244&shadow
 245,Suicune,Normal,False,Suicune,[245],Suicune,245&!shadow
 245,Suicune,Normal,True,Suicune (Shadow),[245],Shadow Suicune,245&shadow
+245,Suicune,S,False,Suicune (S),[245],Suicune,245&!shadow
+245,Suicune,S,True,Suicune (S) (Shadow),[245],Shadow Suicune,245&shadow
 246,Larvitar,Normal,False,Larvitar,[246],Larvitar,246&!shadow
 246,Larvitar,Normal,True,Larvitar (Shadow),[246],Shadow Larvitar,246&shadow
 247,Pupitar,Normal,False,Pupitar,"[246, 247]",Pupitar,"246,247&!shadow"
@@ -583,8 +779,12 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 248,Tyranitar,Normal,True,Tyranitar (Shadow),"[246, 247, 248]",Shadow Tyranitar,"246,247,248&shadow"
 249,Lugia,Normal,False,Lugia,[249],Lugia,249&!shadow
 249,Lugia,Normal,True,Lugia (Shadow),[249],Shadow Lugia,249&shadow
+249,Lugia,S,False,Lugia (S),[249],Lugia,249&!shadow
+249,Lugia,S,True,Lugia (S) (Shadow),[249],Shadow Lugia,249&shadow
 250,Ho-Oh,Normal,False,Ho-Oh,[250],Ho-Oh,250&!shadow
 250,Ho-Oh,Normal,True,Ho-Oh (Shadow),[250],Shadow Ho-Oh,250&shadow
+250,Ho-Oh,S,False,Ho-Oh (S),[250],Ho-Oh,250&!shadow
+250,Ho-Oh,S,True,Ho-Oh (S) (Shadow),[250],Shadow Ho-Oh,250&shadow
 251,Celebi,Normal,False,Celebi,[251],Celebi,251&!shadow
 251,Celebi,Normal,True,Celebi (Shadow),[251],Shadow Celebi,251&shadow
 252,Treecko,Normal,False,Treecko,[252],Treecko,252&!shadow
@@ -691,6 +891,8 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 300,Skitty,Normal,True,Skitty (Shadow),[300],Shadow Skitty,300&shadow
 301,Delcatty,Normal,False,Delcatty,"[300, 301]",Delcatty,"300,301&!shadow"
 301,Delcatty,Normal,True,Delcatty (Shadow),"[300, 301]",Shadow Delcatty,"300,301&shadow"
+302,Sableye,Costume_2020,False,Sableye (Costume 2020),[302],Sableye,302&!shadow
+302,Sableye,Costume_2020,True,Sableye (Costume 2020) (Shadow),[302],Shadow Sableye,302&shadow
 302,Sableye,Normal,False,Sableye,[302],Sableye,302&!shadow
 302,Sableye,Normal,True,Sableye (Shadow),[302],Shadow Sableye,302&shadow
 303,Mawile,Normal,False,Mawile,[303],Mawile,303&!shadow
@@ -743,6 +945,44 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 326,Grumpig,Normal,True,Grumpig (Shadow),"[325, 326]",Shadow Grumpig,"325,326&shadow"
 327,Spinda,00,False,Spinda,[327],Spinda,327&!shadow
 327,Spinda,00,True,Spinda (Shadow),[327],Shadow Spinda,327&shadow
+327,Spinda,01,False,Spinda,[327],Spinda,327&!shadow
+327,Spinda,01,True,Spinda (Shadow),[327],Shadow Spinda,327&shadow
+327,Spinda,02,False,Spinda,[327],Spinda,327&!shadow
+327,Spinda,02,True,Spinda (Shadow),[327],Shadow Spinda,327&shadow
+327,Spinda,03,False,Spinda,[327],Spinda,327&!shadow
+327,Spinda,03,True,Spinda (Shadow),[327],Shadow Spinda,327&shadow
+327,Spinda,04,False,Spinda,[327],Spinda,327&!shadow
+327,Spinda,04,True,Spinda (Shadow),[327],Shadow Spinda,327&shadow
+327,Spinda,05,False,Spinda,[327],Spinda,327&!shadow
+327,Spinda,05,True,Spinda (Shadow),[327],Shadow Spinda,327&shadow
+327,Spinda,06,False,Spinda,[327],Spinda,327&!shadow
+327,Spinda,06,True,Spinda (Shadow),[327],Shadow Spinda,327&shadow
+327,Spinda,07,False,Spinda,[327],Spinda,327&!shadow
+327,Spinda,07,True,Spinda (Shadow),[327],Shadow Spinda,327&shadow
+327,Spinda,08,False,Spinda,[327],Spinda,327&!shadow
+327,Spinda,08,True,Spinda (Shadow),[327],Shadow Spinda,327&shadow
+327,Spinda,09,False,Spinda,[327],Spinda,327&!shadow
+327,Spinda,09,True,Spinda (Shadow),[327],Shadow Spinda,327&shadow
+327,Spinda,10,False,Spinda,[327],Spinda,327&!shadow
+327,Spinda,10,True,Spinda (Shadow),[327],Shadow Spinda,327&shadow
+327,Spinda,11,False,Spinda,[327],Spinda,327&!shadow
+327,Spinda,11,True,Spinda (Shadow),[327],Shadow Spinda,327&shadow
+327,Spinda,12,False,Spinda,[327],Spinda,327&!shadow
+327,Spinda,12,True,Spinda (Shadow),[327],Shadow Spinda,327&shadow
+327,Spinda,13,False,Spinda,[327],Spinda,327&!shadow
+327,Spinda,13,True,Spinda (Shadow),[327],Shadow Spinda,327&shadow
+327,Spinda,14,False,Spinda,[327],Spinda,327&!shadow
+327,Spinda,14,True,Spinda (Shadow),[327],Shadow Spinda,327&shadow
+327,Spinda,15,False,Spinda,[327],Spinda,327&!shadow
+327,Spinda,15,True,Spinda (Shadow),[327],Shadow Spinda,327&shadow
+327,Spinda,16,False,Spinda,[327],Spinda,327&!shadow
+327,Spinda,16,True,Spinda (Shadow),[327],Shadow Spinda,327&shadow
+327,Spinda,17,False,Spinda,[327],Spinda,327&!shadow
+327,Spinda,17,True,Spinda (Shadow),[327],Shadow Spinda,327&shadow
+327,Spinda,18,False,Spinda,[327],Spinda,327&!shadow
+327,Spinda,18,True,Spinda (Shadow),[327],Shadow Spinda,327&shadow
+327,Spinda,19,False,Spinda,[327],Spinda,327&!shadow
+327,Spinda,19,True,Spinda (Shadow),[327],Shadow Spinda,327&shadow
 328,Trapinch,Normal,False,Trapinch,[328],Trapinch,328&!shadow
 328,Trapinch,Normal,True,Trapinch (Shadow),[328],Shadow Trapinch,328&shadow
 329,Vibrava,Normal,False,Vibrava,"[328, 329]",Vibrava,"328,329&!shadow"
@@ -855,8 +1095,12 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 379,Registeel,Normal,True,Registeel (Shadow),[379],Shadow Registeel,379&shadow
 380,Latias,Normal,False,Latias,[380],Latias,380&!shadow
 380,Latias,Normal,True,Latias (Shadow),[380],Shadow Latias,380&shadow
+380,Latias,S,False,Latias (S),[380],Latias,380&!shadow
+380,Latias,S,True,Latias (S) (Shadow),[380],Shadow Latias,380&shadow
 381,Latios,Normal,False,Latios,[381],Latios,381&!shadow
 381,Latios,Normal,True,Latios (Shadow),[381],Shadow Latios,381&shadow
+381,Latios,S,False,Latios (S),[381],Latios,381&!shadow
+381,Latios,S,True,Latios (S) (Shadow),[381],Shadow Latios,381&shadow
 382,Kyogre,Normal,False,Kyogre,[382],Kyogre,382&!shadow
 382,Kyogre,Normal,True,Kyogre (Shadow),[382],Shadow Kyogre,382&shadow
 383,Groudon,Normal,False,Groudon,[383],Groudon,383&!shadow
@@ -1117,8 +1361,42 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 492,Shaymin,Land,True,Shaymin (Land) (Shadow),[492],Shadow Shaymin,492&shadow
 492,Shaymin,Sky,False,Shaymin (Sky),[492],Shaymin,492&!shadow
 492,Shaymin,Sky,True,Shaymin (Sky) (Shadow),[492],Shadow Shaymin,492&shadow
+493,Arceus,Bug,False,Arceus (Bug),[493],Arceus,493&!shadow
+493,Arceus,Bug,True,Arceus (Bug) (Shadow),[493],Shadow Arceus,493&shadow
+493,Arceus,Dark,False,Arceus (Dark),[493],Arceus,493&!shadow
+493,Arceus,Dark,True,Arceus (Dark) (Shadow),[493],Shadow Arceus,493&shadow
+493,Arceus,Dragon,False,Arceus (Dragon),[493],Arceus,493&!shadow
+493,Arceus,Dragon,True,Arceus (Dragon) (Shadow),[493],Shadow Arceus,493&shadow
+493,Arceus,Electric,False,Arceus (Electric),[493],Arceus,493&!shadow
+493,Arceus,Electric,True,Arceus (Electric) (Shadow),[493],Shadow Arceus,493&shadow
+493,Arceus,Fairy,False,Arceus (Fairy),[493],Arceus,493&!shadow
+493,Arceus,Fairy,True,Arceus (Fairy) (Shadow),[493],Shadow Arceus,493&shadow
+493,Arceus,Fighting,False,Arceus (Fighting),[493],Arceus,493&!shadow
+493,Arceus,Fighting,True,Arceus (Fighting) (Shadow),[493],Shadow Arceus,493&shadow
+493,Arceus,Fire,False,Arceus (Fire),[493],Arceus,493&!shadow
+493,Arceus,Fire,True,Arceus (Fire) (Shadow),[493],Shadow Arceus,493&shadow
+493,Arceus,Flying,False,Arceus (Flying),[493],Arceus,493&!shadow
+493,Arceus,Flying,True,Arceus (Flying) (Shadow),[493],Shadow Arceus,493&shadow
+493,Arceus,Ghost,False,Arceus (Ghost),[493],Arceus,493&!shadow
+493,Arceus,Ghost,True,Arceus (Ghost) (Shadow),[493],Shadow Arceus,493&shadow
+493,Arceus,Grass,False,Arceus (Grass),[493],Arceus,493&!shadow
+493,Arceus,Grass,True,Arceus (Grass) (Shadow),[493],Shadow Arceus,493&shadow
+493,Arceus,Ground,False,Arceus (Ground),[493],Arceus,493&!shadow
+493,Arceus,Ground,True,Arceus (Ground) (Shadow),[493],Shadow Arceus,493&shadow
+493,Arceus,Ice,False,Arceus (Ice),[493],Arceus,493&!shadow
+493,Arceus,Ice,True,Arceus (Ice) (Shadow),[493],Shadow Arceus,493&shadow
 493,Arceus,Normal,False,Arceus,[493],Arceus,493&!shadow
 493,Arceus,Normal,True,Arceus (Shadow),[493],Shadow Arceus,493&shadow
+493,Arceus,Poison,False,Arceus (Poison),[493],Arceus,493&!shadow
+493,Arceus,Poison,True,Arceus (Poison) (Shadow),[493],Shadow Arceus,493&shadow
+493,Arceus,Psychic,False,Arceus (Psychic),[493],Arceus,493&!shadow
+493,Arceus,Psychic,True,Arceus (Psychic) (Shadow),[493],Shadow Arceus,493&shadow
+493,Arceus,Rock,False,Arceus (Rock),[493],Arceus,493&!shadow
+493,Arceus,Rock,True,Arceus (Rock) (Shadow),[493],Shadow Arceus,493&shadow
+493,Arceus,Steel,False,Arceus (Steel),[493],Arceus,493&!shadow
+493,Arceus,Steel,True,Arceus (Steel) (Shadow),[493],Shadow Arceus,493&shadow
+493,Arceus,Water,False,Arceus (Water),[493],Arceus,493&!shadow
+493,Arceus,Water,True,Arceus (Water) (Shadow),[493],Shadow Arceus,493&shadow
 494,Victini,Normal,False,Victini,[494],Victini,494&!shadow
 494,Victini,Normal,True,Victini (Shadow),[494],Shadow Victini,494&shadow
 495,Snivy,Normal,False,Snivy,[495],Snivy,495&!shadow
@@ -1237,6 +1515,10 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 549,Lilligant,Normal,True,Lilligant (Shadow),"[548, 549]",Shadow Lilligant,"548,549&!hisui&shadow"
 550,Basculin,Blue_striped,False,Basculin,[550],Basculin,550&!shadow
 550,Basculin,Blue_striped,True,Basculin (Shadow),[550],Shadow Basculin,550&shadow
+550,Basculin,Red_striped,False,Basculin,[550],Basculin,550&!shadow
+550,Basculin,Red_striped,True,Basculin (Shadow),[550],Shadow Basculin,550&shadow
+550,Basculin,White_striped,False,Basculin,[550],Basculin,550&!shadow
+550,Basculin,White_striped,True,Basculin (Shadow),[550],Shadow Basculin,550&shadow
 551,Sandile,Normal,False,Sandile,[551],Sandile,551&!shadow
 551,Sandile,Normal,True,Sandile (Shadow),[551],Shadow Sandile,551&shadow
 552,Krokorok,Normal,False,Krokorok,"[551, 552]",Krokorok,"551,552&!shadow"
@@ -1249,10 +1531,12 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 554,Darumaka,Normal,True,Darumaka (Shadow),[554],Shadow Darumaka,554&!galar&shadow
 555,Darmanitan,Galarian_standard,False,Darmanitan (Galarian),"[554, 555]",Darmanitan,"554,555&galar&!shadow"
 555,Darmanitan,Galarian_standard,True,Darmanitan (Galarian) (Shadow),"[554, 555]",Shadow Darmanitan,"554,555&galar&shadow"
-555,Darmanitan,Standard,False,Darmanitan (Standard),"[554, 555]",Darmanitan,"554,555&!shadow"
-555,Darmanitan,Standard,True,Darmanitan (Standard) (Shadow),"[554, 555]",Shadow Darmanitan,"554,555&shadow"
-555,Darmanitan,Zen,False,Darmanitan (Zen),"[554, 555]",Darmanitan,"554,555&!shadow"
-555,Darmanitan,Zen,True,Darmanitan (Zen) (Shadow),"[554, 555]",Shadow Darmanitan,"554,555&shadow"
+555,Darmanitan,Galarian_zen,False,Darmanitan (Galarian zen),"[554, 555]",Darmanitan,"554,555&!galar&!shadow"
+555,Darmanitan,Galarian_zen,True,Darmanitan (Galarian zen) (Shadow),"[554, 555]",Shadow Darmanitan,"554,555&!galar&shadow"
+555,Darmanitan,Standard,False,Darmanitan (Standard),"[554, 555]",Darmanitan,"554,555&!galar&!shadow"
+555,Darmanitan,Standard,True,Darmanitan (Standard) (Shadow),"[554, 555]",Shadow Darmanitan,"554,555&!galar&shadow"
+555,Darmanitan,Zen,False,Darmanitan (Zen),"[554, 555]",Darmanitan,"554,555&!galar&!shadow"
+555,Darmanitan,Zen,True,Darmanitan (Zen) (Shadow),"[554, 555]",Shadow Darmanitan,"554,555&!galar&shadow"
 556,Maractus,Normal,False,Maractus,[556],Maractus,556&!shadow
 556,Maractus,Normal,True,Maractus (Shadow),[556],Shadow Maractus,556&shadow
 557,Dwebble,Normal,False,Dwebble,[557],Dwebble,557&!shadow
@@ -1319,8 +1603,20 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 584,Vanilluxe,Normal,True,Vanilluxe (Shadow),"[582, 583, 584]",Shadow Vanilluxe,"582,583,584&shadow"
 585,Deerling,Autumn,False,Deerling,[585],Deerling,585&!shadow
 585,Deerling,Autumn,True,Deerling (Shadow),[585],Shadow Deerling,585&shadow
+585,Deerling,Spring,False,Deerling,[585],Deerling,585&!shadow
+585,Deerling,Spring,True,Deerling (Shadow),[585],Shadow Deerling,585&shadow
+585,Deerling,Summer,False,Deerling,[585],Deerling,585&!shadow
+585,Deerling,Summer,True,Deerling (Shadow),[585],Shadow Deerling,585&shadow
+585,Deerling,Winter,False,Deerling,[585],Deerling,585&!shadow
+585,Deerling,Winter,True,Deerling (Shadow),[585],Shadow Deerling,585&shadow
 586,Sawsbuck,Autumn,False,Sawsbuck,"[585, 586]",Sawsbuck,"585,586&!shadow"
 586,Sawsbuck,Autumn,True,Sawsbuck (Shadow),"[585, 586]",Shadow Sawsbuck,"585,586&shadow"
+586,Sawsbuck,Spring,False,Sawsbuck,"[585, 586]",Sawsbuck,"585,586&!shadow"
+586,Sawsbuck,Spring,True,Sawsbuck (Shadow),"[585, 586]",Shadow Sawsbuck,"585,586&shadow"
+586,Sawsbuck,Summer,False,Sawsbuck,"[585, 586]",Sawsbuck,"585,586&!shadow"
+586,Sawsbuck,Summer,True,Sawsbuck (Shadow),"[585, 586]",Shadow Sawsbuck,"585,586&shadow"
+586,Sawsbuck,Winter,False,Sawsbuck,"[585, 586]",Sawsbuck,"585,586&!shadow"
+586,Sawsbuck,Winter,True,Sawsbuck (Shadow),"[585, 586]",Shadow Sawsbuck,"585,586&shadow"
 587,Emolga,Normal,False,Emolga,[587],Emolga,587&!shadow
 587,Emolga,Normal,True,Emolga (Shadow),[587],Shadow Emolga,587&shadow
 588,Karrablast,Normal,False,Karrablast,[588],Karrablast,588&!shadow
@@ -1379,8 +1675,12 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 612,Haxorus,Normal,True,Haxorus (Shadow),"[610, 611, 612]",Shadow Haxorus,"610,611,612&shadow"
 613,Cubchoo,Normal,False,Cubchoo,[613],Cubchoo,613&!shadow
 613,Cubchoo,Normal,True,Cubchoo (Shadow),[613],Shadow Cubchoo,613&shadow
+613,Cubchoo,Winter_2020,False,Cubchoo (Winter 2020),[613],Cubchoo,613&!shadow
+613,Cubchoo,Winter_2020,True,Cubchoo (Winter 2020) (Shadow),[613],Shadow Cubchoo,613&shadow
 614,Beartic,Normal,False,Beartic,"[613, 614]",Beartic,"613,614&!shadow"
 614,Beartic,Normal,True,Beartic (Shadow),"[613, 614]",Shadow Beartic,"613,614&shadow"
+614,Beartic,Winter_2020,False,Beartic (Winter 2020),"[613, 614]",Beartic,"613,614&!shadow"
+614,Beartic,Winter_2020,True,Beartic (Winter 2020) (Shadow),"[613, 614]",Shadow Beartic,"613,614&shadow"
 615,Cryogonal,Normal,False,Cryogonal,[615],Cryogonal,615&!shadow
 615,Cryogonal,Normal,True,Cryogonal (Shadow),[615],Shadow Cryogonal,615&shadow
 616,Shelmet,Normal,False,Shelmet,[616],Shelmet,616&!shadow
@@ -1465,6 +1765,8 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 647,Keldeo,Resolute,True,Keldeo (Resolute) (Shadow),[647],Shadow Keldeo,647&shadow
 648,Meloetta,Aria,False,Meloetta (Aria),[648],Meloetta,648&!shadow
 648,Meloetta,Aria,True,Meloetta (Aria) (Shadow),[648],Shadow Meloetta,648&shadow
+648,Meloetta,Pirouette,False,Meloetta (Pirouette),[648],Meloetta,648&!shadow
+648,Meloetta,Pirouette,True,Meloetta (Pirouette) (Shadow),[648],Shadow Meloetta,648&shadow
 649,Genesect,Burn,False,Genesect (Burn),[649],Genesect,649&!shadow
 649,Genesect,Burn,True,Genesect (Burn) (Shadow),[649],Shadow Genesect,649&shadow
 649,Genesect,Chill,False,Genesect (Chill),[649],Genesect,649&!shadow
@@ -1505,22 +1807,160 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 663,Talonflame,Normal,True,Talonflame (Shadow),"[661, 662, 663]",Shadow Talonflame,"661,662,663&shadow"
 664,Scatterbug,Archipelago,False,Scatterbug,[664],Scatterbug,664&!shadow
 664,Scatterbug,Archipelago,True,Scatterbug (Shadow),[664],Shadow Scatterbug,664&shadow
+664,Scatterbug,Continental,False,Scatterbug,[664],Scatterbug,664&!shadow
+664,Scatterbug,Continental,True,Scatterbug (Shadow),[664],Shadow Scatterbug,664&shadow
+664,Scatterbug,Elegant,False,Scatterbug,[664],Scatterbug,664&!shadow
+664,Scatterbug,Elegant,True,Scatterbug (Shadow),[664],Shadow Scatterbug,664&shadow
+664,Scatterbug,Fancy,False,Scatterbug,[664],Scatterbug,664&!shadow
+664,Scatterbug,Fancy,True,Scatterbug (Shadow),[664],Shadow Scatterbug,664&shadow
+664,Scatterbug,Garden,False,Scatterbug,[664],Scatterbug,664&!shadow
+664,Scatterbug,Garden,True,Scatterbug (Shadow),[664],Shadow Scatterbug,664&shadow
+664,Scatterbug,High_plains,False,Scatterbug,[664],Scatterbug,664&!shadow
+664,Scatterbug,High_plains,True,Scatterbug (Shadow),[664],Shadow Scatterbug,664&shadow
+664,Scatterbug,Icy_snow,False,Scatterbug,[664],Scatterbug,664&!shadow
+664,Scatterbug,Icy_snow,True,Scatterbug (Shadow),[664],Shadow Scatterbug,664&shadow
+664,Scatterbug,Jungle,False,Scatterbug,[664],Scatterbug,664&!shadow
+664,Scatterbug,Jungle,True,Scatterbug (Shadow),[664],Shadow Scatterbug,664&shadow
+664,Scatterbug,Marine,False,Scatterbug,[664],Scatterbug,664&!shadow
+664,Scatterbug,Marine,True,Scatterbug (Shadow),[664],Shadow Scatterbug,664&shadow
+664,Scatterbug,Meadow,False,Scatterbug,[664],Scatterbug,664&!shadow
+664,Scatterbug,Meadow,True,Scatterbug (Shadow),[664],Shadow Scatterbug,664&shadow
+664,Scatterbug,Modern,False,Scatterbug,[664],Scatterbug,664&!shadow
+664,Scatterbug,Modern,True,Scatterbug (Shadow),[664],Shadow Scatterbug,664&shadow
+664,Scatterbug,Monsoon,False,Scatterbug,[664],Scatterbug,664&!shadow
+664,Scatterbug,Monsoon,True,Scatterbug (Shadow),[664],Shadow Scatterbug,664&shadow
+664,Scatterbug,Ocean,False,Scatterbug,[664],Scatterbug,664&!shadow
+664,Scatterbug,Ocean,True,Scatterbug (Shadow),[664],Shadow Scatterbug,664&shadow
+664,Scatterbug,Pokeball,False,Scatterbug,[664],Scatterbug,664&!shadow
+664,Scatterbug,Pokeball,True,Scatterbug (Shadow),[664],Shadow Scatterbug,664&shadow
+664,Scatterbug,Polar,False,Scatterbug,[664],Scatterbug,664&!shadow
+664,Scatterbug,Polar,True,Scatterbug (Shadow),[664],Shadow Scatterbug,664&shadow
+664,Scatterbug,River,False,Scatterbug,[664],Scatterbug,664&!shadow
+664,Scatterbug,River,True,Scatterbug (Shadow),[664],Shadow Scatterbug,664&shadow
+664,Scatterbug,Sandstorm,False,Scatterbug,[664],Scatterbug,664&!shadow
+664,Scatterbug,Sandstorm,True,Scatterbug (Shadow),[664],Shadow Scatterbug,664&shadow
+664,Scatterbug,Savanna,False,Scatterbug,[664],Scatterbug,664&!shadow
+664,Scatterbug,Savanna,True,Scatterbug (Shadow),[664],Shadow Scatterbug,664&shadow
+664,Scatterbug,Sun,False,Scatterbug,[664],Scatterbug,664&!shadow
+664,Scatterbug,Sun,True,Scatterbug (Shadow),[664],Shadow Scatterbug,664&shadow
+664,Scatterbug,Tundra,False,Scatterbug,[664],Scatterbug,664&!shadow
+664,Scatterbug,Tundra,True,Scatterbug (Shadow),[664],Shadow Scatterbug,664&shadow
 665,Spewpa,Archipelago,False,Spewpa (Archipelago),"[664, 665]",Spewpa,"664,665&!shadow"
 665,Spewpa,Archipelago,True,Spewpa (Archipelago) (Shadow),"[664, 665]",Shadow Spewpa,"664,665&shadow"
+665,Spewpa,Continental,False,Spewpa (Continental),"[664, 665]",Spewpa,"664,665&!shadow"
+665,Spewpa,Continental,True,Spewpa (Continental) (Shadow),"[664, 665]",Shadow Spewpa,"664,665&shadow"
+665,Spewpa,Elegant,False,Spewpa (Elegant),"[664, 665]",Spewpa,"664,665&!shadow"
+665,Spewpa,Elegant,True,Spewpa (Elegant) (Shadow),"[664, 665]",Shadow Spewpa,"664,665&shadow"
+665,Spewpa,Fancy,False,Spewpa (Fancy),"[664, 665]",Spewpa,"664,665&!shadow"
+665,Spewpa,Fancy,True,Spewpa (Fancy) (Shadow),"[664, 665]",Shadow Spewpa,"664,665&shadow"
+665,Spewpa,Garden,False,Spewpa (Garden),"[664, 665]",Spewpa,"664,665&!shadow"
+665,Spewpa,Garden,True,Spewpa (Garden) (Shadow),"[664, 665]",Shadow Spewpa,"664,665&shadow"
+665,Spewpa,High_plains,False,Spewpa (High plains),"[664, 665]",Spewpa,"664,665&!shadow"
+665,Spewpa,High_plains,True,Spewpa (High plains) (Shadow),"[664, 665]",Shadow Spewpa,"664,665&shadow"
+665,Spewpa,Icy_snow,False,Spewpa (Icy snow),"[664, 665]",Spewpa,"664,665&!shadow"
+665,Spewpa,Icy_snow,True,Spewpa (Icy snow) (Shadow),"[664, 665]",Shadow Spewpa,"664,665&shadow"
+665,Spewpa,Jungle,False,Spewpa (Jungle),"[664, 665]",Spewpa,"664,665&!shadow"
+665,Spewpa,Jungle,True,Spewpa (Jungle) (Shadow),"[664, 665]",Shadow Spewpa,"664,665&shadow"
+665,Spewpa,Marine,False,Spewpa (Marine),"[664, 665]",Spewpa,"664,665&!shadow"
+665,Spewpa,Marine,True,Spewpa (Marine) (Shadow),"[664, 665]",Shadow Spewpa,"664,665&shadow"
+665,Spewpa,Meadow,False,Spewpa (Meadow),"[664, 665]",Spewpa,"664,665&!shadow"
+665,Spewpa,Meadow,True,Spewpa (Meadow) (Shadow),"[664, 665]",Shadow Spewpa,"664,665&shadow"
+665,Spewpa,Modern,False,Spewpa (Modern),"[664, 665]",Spewpa,"664,665&!shadow"
+665,Spewpa,Modern,True,Spewpa (Modern) (Shadow),"[664, 665]",Shadow Spewpa,"664,665&shadow"
+665,Spewpa,Monsoon,False,Spewpa (Monsoon),"[664, 665]",Spewpa,"664,665&!shadow"
+665,Spewpa,Monsoon,True,Spewpa (Monsoon) (Shadow),"[664, 665]",Shadow Spewpa,"664,665&shadow"
+665,Spewpa,Ocean,False,Spewpa (Ocean),"[664, 665]",Spewpa,"664,665&!shadow"
+665,Spewpa,Ocean,True,Spewpa (Ocean) (Shadow),"[664, 665]",Shadow Spewpa,"664,665&shadow"
+665,Spewpa,Pokeball,False,Spewpa (Pokeball),"[664, 665]",Spewpa,"664,665&!shadow"
+665,Spewpa,Pokeball,True,Spewpa (Pokeball) (Shadow),"[664, 665]",Shadow Spewpa,"664,665&shadow"
+665,Spewpa,Polar,False,Spewpa (Polar),"[664, 665]",Spewpa,"664,665&!shadow"
+665,Spewpa,Polar,True,Spewpa (Polar) (Shadow),"[664, 665]",Shadow Spewpa,"664,665&shadow"
+665,Spewpa,River,False,Spewpa (River),"[664, 665]",Spewpa,"664,665&!shadow"
+665,Spewpa,River,True,Spewpa (River) (Shadow),"[664, 665]",Shadow Spewpa,"664,665&shadow"
+665,Spewpa,Sandstorm,False,Spewpa (Sandstorm),"[664, 665]",Spewpa,"664,665&!shadow"
+665,Spewpa,Sandstorm,True,Spewpa (Sandstorm) (Shadow),"[664, 665]",Shadow Spewpa,"664,665&shadow"
+665,Spewpa,Savanna,False,Spewpa (Savanna),"[664, 665]",Spewpa,"664,665&!shadow"
+665,Spewpa,Savanna,True,Spewpa (Savanna) (Shadow),"[664, 665]",Shadow Spewpa,"664,665&shadow"
+665,Spewpa,Sun,False,Spewpa (Sun),"[664, 665]",Spewpa,"664,665&!shadow"
+665,Spewpa,Sun,True,Spewpa (Sun) (Shadow),"[664, 665]",Shadow Spewpa,"664,665&shadow"
+665,Spewpa,Tundra,False,Spewpa (Tundra),"[664, 665]",Spewpa,"664,665&!shadow"
+665,Spewpa,Tundra,True,Spewpa (Tundra) (Shadow),"[664, 665]",Shadow Spewpa,"664,665&shadow"
 666,Vivillon,Archipelago,False,Vivillon,"[664, 665, 666]",Vivillon,"664,665,666&!shadow"
 666,Vivillon,Archipelago,True,Vivillon (Shadow),"[664, 665, 666]",Shadow Vivillon,"664,665,666&shadow"
+666,Vivillon,Continental,False,Vivillon,"[664, 665, 666]",Vivillon,"664,665,666&!shadow"
+666,Vivillon,Continental,True,Vivillon (Shadow),"[664, 665, 666]",Shadow Vivillon,"664,665,666&shadow"
+666,Vivillon,Elegant,False,Vivillon,"[664, 665, 666]",Vivillon,"664,665,666&!shadow"
+666,Vivillon,Elegant,True,Vivillon (Shadow),"[664, 665, 666]",Shadow Vivillon,"664,665,666&shadow"
+666,Vivillon,Fancy,False,Vivillon,"[664, 665, 666]",Vivillon,"664,665,666&!shadow"
+666,Vivillon,Fancy,True,Vivillon (Shadow),"[664, 665, 666]",Shadow Vivillon,"664,665,666&shadow"
+666,Vivillon,Garden,False,Vivillon,"[664, 665, 666]",Vivillon,"664,665,666&!shadow"
+666,Vivillon,Garden,True,Vivillon (Shadow),"[664, 665, 666]",Shadow Vivillon,"664,665,666&shadow"
+666,Vivillon,High_plains,False,Vivillon,"[664, 665, 666]",Vivillon,"664,665,666&!shadow"
+666,Vivillon,High_plains,True,Vivillon (Shadow),"[664, 665, 666]",Shadow Vivillon,"664,665,666&shadow"
+666,Vivillon,Icy_snow,False,Vivillon,"[664, 665, 666]",Vivillon,"664,665,666&!shadow"
+666,Vivillon,Icy_snow,True,Vivillon (Shadow),"[664, 665, 666]",Shadow Vivillon,"664,665,666&shadow"
+666,Vivillon,Jungle,False,Vivillon,"[664, 665, 666]",Vivillon,"664,665,666&!shadow"
+666,Vivillon,Jungle,True,Vivillon (Shadow),"[664, 665, 666]",Shadow Vivillon,"664,665,666&shadow"
+666,Vivillon,Marine,False,Vivillon,"[664, 665, 666]",Vivillon,"664,665,666&!shadow"
+666,Vivillon,Marine,True,Vivillon (Shadow),"[664, 665, 666]",Shadow Vivillon,"664,665,666&shadow"
+666,Vivillon,Meadow,False,Vivillon,"[664, 665, 666]",Vivillon,"664,665,666&!shadow"
+666,Vivillon,Meadow,True,Vivillon (Shadow),"[664, 665, 666]",Shadow Vivillon,"664,665,666&shadow"
+666,Vivillon,Modern,False,Vivillon,"[664, 665, 666]",Vivillon,"664,665,666&!shadow"
+666,Vivillon,Modern,True,Vivillon (Shadow),"[664, 665, 666]",Shadow Vivillon,"664,665,666&shadow"
+666,Vivillon,Monsoon,False,Vivillon,"[664, 665, 666]",Vivillon,"664,665,666&!shadow"
+666,Vivillon,Monsoon,True,Vivillon (Shadow),"[664, 665, 666]",Shadow Vivillon,"664,665,666&shadow"
+666,Vivillon,Ocean,False,Vivillon,"[664, 665, 666]",Vivillon,"664,665,666&!shadow"
+666,Vivillon,Ocean,True,Vivillon (Shadow),"[664, 665, 666]",Shadow Vivillon,"664,665,666&shadow"
+666,Vivillon,Pokeball,False,Vivillon,"[664, 665, 666]",Vivillon,"664,665,666&!shadow"
+666,Vivillon,Pokeball,True,Vivillon (Shadow),"[664, 665, 666]",Shadow Vivillon,"664,665,666&shadow"
+666,Vivillon,Polar,False,Vivillon,"[664, 665, 666]",Vivillon,"664,665,666&!shadow"
+666,Vivillon,Polar,True,Vivillon (Shadow),"[664, 665, 666]",Shadow Vivillon,"664,665,666&shadow"
+666,Vivillon,River,False,Vivillon,"[664, 665, 666]",Vivillon,"664,665,666&!shadow"
+666,Vivillon,River,True,Vivillon (Shadow),"[664, 665, 666]",Shadow Vivillon,"664,665,666&shadow"
+666,Vivillon,Sandstorm,False,Vivillon,"[664, 665, 666]",Vivillon,"664,665,666&!shadow"
+666,Vivillon,Sandstorm,True,Vivillon (Shadow),"[664, 665, 666]",Shadow Vivillon,"664,665,666&shadow"
+666,Vivillon,Savanna,False,Vivillon,"[664, 665, 666]",Vivillon,"664,665,666&!shadow"
+666,Vivillon,Savanna,True,Vivillon (Shadow),"[664, 665, 666]",Shadow Vivillon,"664,665,666&shadow"
+666,Vivillon,Sun,False,Vivillon,"[664, 665, 666]",Vivillon,"664,665,666&!shadow"
+666,Vivillon,Sun,True,Vivillon (Shadow),"[664, 665, 666]",Shadow Vivillon,"664,665,666&shadow"
+666,Vivillon,Tundra,False,Vivillon,"[664, 665, 666]",Vivillon,"664,665,666&!shadow"
+666,Vivillon,Tundra,True,Vivillon (Shadow),"[664, 665, 666]",Shadow Vivillon,"664,665,666&shadow"
 667,Litleo,Normal,False,Litleo,[667],Litleo,667&!shadow
 667,Litleo,Normal,True,Litleo (Shadow),[667],Shadow Litleo,667&shadow
 668,Pyroar,Female,False,Pyroar,"[667, 668]",Pyroar,"667,668&!shadow"
 668,Pyroar,Female,True,Pyroar (Shadow),"[667, 668]",Shadow Pyroar,"667,668&shadow"
 668,Pyroar,Normal,False,Pyroar,"[667, 668]",Pyroar,"667,668&!shadow"
 668,Pyroar,Normal,True,Pyroar (Shadow),"[667, 668]",Shadow Pyroar,"667,668&shadow"
+669,Flabebe,Blue,False,Flabebe,[669],Flabebe,669&!shadow
+669,Flabebe,Blue,True,Flabebe (Shadow),[669],Shadow Flabebe,669&shadow
+669,Flabebe,Orange,False,Flabebe,[669],Flabebe,669&!shadow
+669,Flabebe,Orange,True,Flabebe (Shadow),[669],Shadow Flabebe,669&shadow
+669,Flabebe,Red,False,Flabebe,[669],Flabebe,669&!shadow
+669,Flabebe,Red,True,Flabebe (Shadow),[669],Shadow Flabebe,669&shadow
 669,Flabebe,White,False,Flabebe,[669],Flabebe,669&!shadow
 669,Flabebe,White,True,Flabebe (Shadow),[669],Shadow Flabebe,669&shadow
+669,Flabebe,Yellow,False,Flabebe,[669],Flabebe,669&!shadow
+669,Flabebe,Yellow,True,Flabebe (Shadow),[669],Shadow Flabebe,669&shadow
+670,Floette,Blue,False,Floette,"[669, 670]",Floette,"669,670&!shadow"
+670,Floette,Blue,True,Floette (Shadow),"[669, 670]",Shadow Floette,"669,670&shadow"
+670,Floette,Orange,False,Floette,"[669, 670]",Floette,"669,670&!shadow"
+670,Floette,Orange,True,Floette (Shadow),"[669, 670]",Shadow Floette,"669,670&shadow"
+670,Floette,Red,False,Floette,"[669, 670]",Floette,"669,670&!shadow"
+670,Floette,Red,True,Floette (Shadow),"[669, 670]",Shadow Floette,"669,670&shadow"
 670,Floette,White,False,Floette,"[669, 670]",Floette,"669,670&!shadow"
 670,Floette,White,True,Floette (Shadow),"[669, 670]",Shadow Floette,"669,670&shadow"
+670,Floette,Yellow,False,Floette,"[669, 670]",Floette,"669,670&!shadow"
+670,Floette,Yellow,True,Floette (Shadow),"[669, 670]",Shadow Floette,"669,670&shadow"
+671,Florges,Blue,False,Florges,"[669, 670, 671]",Florges,"669,670,671&!shadow"
+671,Florges,Blue,True,Florges (Shadow),"[669, 670, 671]",Shadow Florges,"669,670,671&shadow"
+671,Florges,Orange,False,Florges,"[669, 670, 671]",Florges,"669,670,671&!shadow"
+671,Florges,Orange,True,Florges (Shadow),"[669, 670, 671]",Shadow Florges,"669,670,671&shadow"
+671,Florges,Red,False,Florges,"[669, 670, 671]",Florges,"669,670,671&!shadow"
+671,Florges,Red,True,Florges (Shadow),"[669, 670, 671]",Shadow Florges,"669,670,671&shadow"
 671,Florges,White,False,Florges,"[669, 670, 671]",Florges,"669,670,671&!shadow"
 671,Florges,White,True,Florges (Shadow),"[669, 670, 671]",Shadow Florges,"669,670,671&shadow"
+671,Florges,Yellow,False,Florges,"[669, 670, 671]",Florges,"669,670,671&!shadow"
+671,Florges,Yellow,True,Florges (Shadow),"[669, 670, 671]",Shadow Florges,"669,670,671&shadow"
 672,Skiddo,Normal,False,Skiddo,[672],Skiddo,672&!shadow
 672,Skiddo,Normal,True,Skiddo (Shadow),[672],Shadow Skiddo,672&shadow
 673,Gogoat,Normal,False,Gogoat,"[672, 673]",Gogoat,"672,673&!shadow"
@@ -1531,6 +1971,24 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 675,Pangoro,Normal,True,Pangoro (Shadow),"[674, 675]",Shadow Pangoro,"674,675&shadow"
 676,Furfrou,Dandy,False,Furfrou,[676],Furfrou,676&!shadow
 676,Furfrou,Dandy,True,Furfrou (Shadow),[676],Shadow Furfrou,676&shadow
+676,Furfrou,Debutante,False,Furfrou,[676],Furfrou,676&!shadow
+676,Furfrou,Debutante,True,Furfrou (Shadow),[676],Shadow Furfrou,676&shadow
+676,Furfrou,Diamond,False,Furfrou,[676],Furfrou,676&!shadow
+676,Furfrou,Diamond,True,Furfrou (Shadow),[676],Shadow Furfrou,676&shadow
+676,Furfrou,Heart,False,Furfrou,[676],Furfrou,676&!shadow
+676,Furfrou,Heart,True,Furfrou (Shadow),[676],Shadow Furfrou,676&shadow
+676,Furfrou,Kabuki,False,Furfrou,[676],Furfrou,676&!shadow
+676,Furfrou,Kabuki,True,Furfrou (Shadow),[676],Shadow Furfrou,676&shadow
+676,Furfrou,La_reine,False,Furfrou,[676],Furfrou,676&!shadow
+676,Furfrou,La_reine,True,Furfrou (Shadow),[676],Shadow Furfrou,676&shadow
+676,Furfrou,Matron,False,Furfrou,[676],Furfrou,676&!shadow
+676,Furfrou,Matron,True,Furfrou (Shadow),[676],Shadow Furfrou,676&shadow
+676,Furfrou,Natural,False,Furfrou,[676],Furfrou,676&!shadow
+676,Furfrou,Natural,True,Furfrou (Shadow),[676],Shadow Furfrou,676&shadow
+676,Furfrou,Pharaoh,False,Furfrou,[676],Furfrou,676&!shadow
+676,Furfrou,Pharaoh,True,Furfrou (Shadow),[676],Shadow Furfrou,676&shadow
+676,Furfrou,Star,False,Furfrou,[676],Furfrou,676&!shadow
+676,Furfrou,Star,True,Furfrou (Shadow),[676],Shadow Furfrou,676&shadow
 677,Espurr,Normal,False,Espurr,[677],Espurr,677&!shadow
 677,Espurr,Normal,True,Espurr (Shadow),[677],Shadow Espurr,677&shadow
 678,Meowstic,Female,False,Meowstic (Female),"[677, 678]",Meowstic,"677,678&!shadow"
@@ -1541,6 +1999,8 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 679,Honedge,Normal,True,Honedge (Shadow),[679],Shadow Honedge,679&shadow
 680,Doublade,Normal,False,Doublade,"[679, 680]",Doublade,"679,680&!shadow"
 680,Doublade,Normal,True,Doublade (Shadow),"[679, 680]",Shadow Doublade,"679,680&shadow"
+681,Aegislash,Blade,False,Aegislash (Blade),"[679, 680, 681]",Aegislash,"679,680,681&!shadow"
+681,Aegislash,Blade,True,Aegislash (Blade) (Shadow),"[679, 680, 681]",Shadow Aegislash,"679,680,681&shadow"
 681,Aegislash,Shield,False,Aegislash (Shield),"[679, 680, 681]",Aegislash,"679,680,681&!shadow"
 681,Aegislash,Shield,True,Aegislash (Shield) (Shadow),"[679, 680, 681]",Shadow Aegislash,"679,680,681&shadow"
 682,Spritzee,Normal,False,Spritzee,[682],Spritzee,682&!shadow
@@ -1631,6 +2091,10 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 717,Yveltal,Normal,True,Yveltal (Shadow),[717],Shadow Yveltal,717&shadow
 718,Zygarde,Complete,False,Zygarde (Complete Forme),[718],Zygarde,718&!shadow
 718,Zygarde,Complete,True,Zygarde (Complete Forme) (Shadow),[718],Shadow Zygarde,718&shadow
+718,Zygarde,Complete_fifty_percent,False,Zygarde (Complete fifty percent),[718],Zygarde,718&!shadow
+718,Zygarde,Complete_fifty_percent,True,Zygarde (Complete fifty percent) (Shadow),[718],Shadow Zygarde,718&shadow
+718,Zygarde,Complete_ten_percent,False,Zygarde (Complete ten percent),[718],Zygarde,718&!shadow
+718,Zygarde,Complete_ten_percent,True,Zygarde (Complete ten percent) (Shadow),[718],Shadow Zygarde,718&shadow
 718,Zygarde,Fifty_percent,False,Zygarde (50% Forme),[718],Zygarde,718&!shadow
 718,Zygarde,Fifty_percent,True,Zygarde (50% Forme) (Shadow),[718],Shadow Zygarde,718&shadow
 718,Zygarde,Ten_percent,False,Zygarde (10% Forme),[718],Zygarde,718&!shadow
@@ -1705,6 +2169,10 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 745,Lycanroc,Midday,True,Lycanroc (Midday) (Shadow),"[744, 745]",Shadow Lycanroc,"744,745&shadow"
 745,Lycanroc,Midnight,False,Lycanroc (Midnight),"[744, 745]",Lycanroc,"744,745&!shadow"
 745,Lycanroc,Midnight,True,Lycanroc (Midnight) (Shadow),"[744, 745]",Shadow Lycanroc,"744,745&shadow"
+746,Wishiwashi,School,False,Wishiwashi (School),[746],Wishiwashi,746&!shadow
+746,Wishiwashi,School,True,Wishiwashi (School) (Shadow),[746],Shadow Wishiwashi,746&shadow
+746,Wishiwashi,Solo,False,Wishiwashi (Solo),[746],Wishiwashi,746&!shadow
+746,Wishiwashi,Solo,True,Wishiwashi (Solo) (Shadow),[746],Shadow Wishiwashi,746&shadow
 747,Mareanie,Normal,False,Mareanie,[747],Mareanie,747&!shadow
 747,Mareanie,Normal,True,Mareanie (Shadow),[747],Shadow Mareanie,747&shadow
 748,Toxapex,Normal,False,Toxapex,"[747, 748]",Toxapex,"747,748&!shadow"
@@ -1733,6 +2201,8 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 759,Stufful,Normal,True,Stufful (Shadow),[759],Shadow Stufful,759&shadow
 760,Bewear,Normal,False,Bewear,"[759, 760]",Bewear,"759,760&!shadow"
 760,Bewear,Normal,True,Bewear (Shadow),"[759, 760]",Shadow Bewear,"759,760&shadow"
+760,Bewear,Wildarea_2025,False,Bewear (Wildarea 2025),"[759, 760]",Bewear,"759,760&!shadow"
+760,Bewear,Wildarea_2025,True,Bewear (Wildarea 2025) (Shadow),"[759, 760]",Shadow Bewear,"759,760&shadow"
 761,Bounsweet,Normal,False,Bounsweet,[761],Bounsweet,761&!shadow
 761,Bounsweet,Normal,True,Bounsweet (Shadow),[761],Shadow Bounsweet,761&shadow
 762,Steenee,Normal,False,Steenee,"[761, 762]",Steenee,"761,762&!shadow"
@@ -1757,14 +2227,64 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 771,Pyukumuku,Normal,True,Pyukumuku (Shadow),[771],Shadow Pyukumuku,771&shadow
 772,Type: Null,Normal,False,Type: Null,[772],Type: Null,772&!shadow
 772,Type: Null,Normal,True,Type: Null (Shadow),[772],Shadow Type: Null,772&shadow
+773,Silvally,Bug,False,Silvally (Bug),"[772, 773]",Silvally,"772,773&!shadow"
+773,Silvally,Bug,True,Silvally (Bug) (Shadow),"[772, 773]",Shadow Silvally,"772,773&shadow"
+773,Silvally,Dark,False,Silvally (Dark),"[772, 773]",Silvally,"772,773&!shadow"
+773,Silvally,Dark,True,Silvally (Dark) (Shadow),"[772, 773]",Shadow Silvally,"772,773&shadow"
+773,Silvally,Dragon,False,Silvally (Dragon),"[772, 773]",Silvally,"772,773&!shadow"
+773,Silvally,Dragon,True,Silvally (Dragon) (Shadow),"[772, 773]",Shadow Silvally,"772,773&shadow"
+773,Silvally,Electric,False,Silvally (Electric),"[772, 773]",Silvally,"772,773&!shadow"
+773,Silvally,Electric,True,Silvally (Electric) (Shadow),"[772, 773]",Shadow Silvally,"772,773&shadow"
+773,Silvally,Fairy,False,Silvally (Fairy),"[772, 773]",Silvally,"772,773&!shadow"
+773,Silvally,Fairy,True,Silvally (Fairy) (Shadow),"[772, 773]",Shadow Silvally,"772,773&shadow"
+773,Silvally,Fighting,False,Silvally (Fighting),"[772, 773]",Silvally,"772,773&!shadow"
+773,Silvally,Fighting,True,Silvally (Fighting) (Shadow),"[772, 773]",Shadow Silvally,"772,773&shadow"
+773,Silvally,Fire,False,Silvally (Fire),"[772, 773]",Silvally,"772,773&!shadow"
+773,Silvally,Fire,True,Silvally (Fire) (Shadow),"[772, 773]",Shadow Silvally,"772,773&shadow"
+773,Silvally,Flying,False,Silvally (Flying),"[772, 773]",Silvally,"772,773&!shadow"
+773,Silvally,Flying,True,Silvally (Flying) (Shadow),"[772, 773]",Shadow Silvally,"772,773&shadow"
+773,Silvally,Ghost,False,Silvally (Ghost),"[772, 773]",Silvally,"772,773&!shadow"
+773,Silvally,Ghost,True,Silvally (Ghost) (Shadow),"[772, 773]",Shadow Silvally,"772,773&shadow"
+773,Silvally,Grass,False,Silvally (Grass),"[772, 773]",Silvally,"772,773&!shadow"
+773,Silvally,Grass,True,Silvally (Grass) (Shadow),"[772, 773]",Shadow Silvally,"772,773&shadow"
+773,Silvally,Ground,False,Silvally (Ground),"[772, 773]",Silvally,"772,773&!shadow"
+773,Silvally,Ground,True,Silvally (Ground) (Shadow),"[772, 773]",Shadow Silvally,"772,773&shadow"
+773,Silvally,Ice,False,Silvally (Ice),"[772, 773]",Silvally,"772,773&!shadow"
+773,Silvally,Ice,True,Silvally (Ice) (Shadow),"[772, 773]",Shadow Silvally,"772,773&shadow"
 773,Silvally,Normal,False,Silvally,"[772, 773]",Silvally,"772,773&!shadow"
 773,Silvally,Normal,True,Silvally (Shadow),"[772, 773]",Shadow Silvally,"772,773&shadow"
+773,Silvally,Poison,False,Silvally (Poison),"[772, 773]",Silvally,"772,773&!shadow"
+773,Silvally,Poison,True,Silvally (Poison) (Shadow),"[772, 773]",Shadow Silvally,"772,773&shadow"
+773,Silvally,Psychic,False,Silvally (Psychic),"[772, 773]",Silvally,"772,773&!shadow"
+773,Silvally,Psychic,True,Silvally (Psychic) (Shadow),"[772, 773]",Shadow Silvally,"772,773&shadow"
+773,Silvally,Rock,False,Silvally (Rock),"[772, 773]",Silvally,"772,773&!shadow"
+773,Silvally,Rock,True,Silvally (Rock) (Shadow),"[772, 773]",Shadow Silvally,"772,773&shadow"
+773,Silvally,Steel,False,Silvally (Steel),"[772, 773]",Silvally,"772,773&!shadow"
+773,Silvally,Steel,True,Silvally (Steel) (Shadow),"[772, 773]",Shadow Silvally,"772,773&shadow"
+773,Silvally,Water,False,Silvally (Water),"[772, 773]",Silvally,"772,773&!shadow"
+773,Silvally,Water,True,Silvally (Water) (Shadow),"[772, 773]",Shadow Silvally,"772,773&shadow"
+774,Minior,Blue,False,Minior (Blue),[774],Minior,774&!shadow
+774,Minior,Blue,True,Minior (Blue) (Shadow),[774],Shadow Minior,774&shadow
+774,Minior,Green,False,Minior (Green),[774],Minior,774&!shadow
+774,Minior,Green,True,Minior (Green) (Shadow),[774],Shadow Minior,774&shadow
+774,Minior,Indigo,False,Minior (Indigo),[774],Minior,774&!shadow
+774,Minior,Indigo,True,Minior (Indigo) (Shadow),[774],Shadow Minior,774&shadow
+774,Minior,Orange,False,Minior (Orange),[774],Minior,774&!shadow
+774,Minior,Orange,True,Minior (Orange) (Shadow),[774],Shadow Minior,774&shadow
+774,Minior,Red,False,Minior (Red),[774],Minior,774&!shadow
+774,Minior,Red,True,Minior (Red) (Shadow),[774],Shadow Minior,774&shadow
+774,Minior,Violet,False,Minior (Violet),[774],Minior,774&!shadow
+774,Minior,Violet,True,Minior (Violet) (Shadow),[774],Shadow Minior,774&shadow
+774,Minior,Yellow,False,Minior (Yellow),[774],Minior,774&!shadow
+774,Minior,Yellow,True,Minior (Yellow) (Shadow),[774],Shadow Minior,774&shadow
 775,Komala,Normal,False,Komala,[775],Komala,775&!shadow
 775,Komala,Normal,True,Komala (Shadow),[775],Shadow Komala,775&shadow
 776,Turtonator,Normal,False,Turtonator,[776],Turtonator,776&!shadow
 776,Turtonator,Normal,True,Turtonator (Shadow),[776],Shadow Turtonator,776&shadow
 777,Togedemaru,Normal,False,Togedemaru,[777],Togedemaru,777&!shadow
 777,Togedemaru,Normal,True,Togedemaru (Shadow),[777],Shadow Togedemaru,777&shadow
+778,Mimikyu,Busted,False,Mimikyu,[778],Mimikyu,778&!shadow
+778,Mimikyu,Busted,True,Mimikyu (Shadow),[778],Shadow Mimikyu,778&shadow
 778,Mimikyu,Disguised,False,Mimikyu,[778],Mimikyu,778&!shadow
 778,Mimikyu,Disguised,True,Mimikyu (Shadow),[778],Shadow Mimikyu,778&shadow
 779,Bruxish,Normal,False,Bruxish,[779],Bruxish,779&!shadow
@@ -1815,8 +2335,12 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 800,Necrozma,Dusk_mane,True,Necrozma (Dusk Mane) (Shadow),[800],Shadow Necrozma,800&shadow
 800,Necrozma,Normal,False,Necrozma,[800],Necrozma,800&!shadow
 800,Necrozma,Normal,True,Necrozma (Shadow),[800],Shadow Necrozma,800&shadow
+800,Necrozma,Ultra,False,Necrozma (Ultra),[800],Necrozma,800&!shadow
+800,Necrozma,Ultra,True,Necrozma (Ultra) (Shadow),[800],Shadow Necrozma,800&shadow
 801,Magearna,Normal,False,Magearna,[801],Magearna,801&!shadow
 801,Magearna,Normal,True,Magearna (Shadow),[801],Shadow Magearna,801&shadow
+801,Magearna,Original_color,False,Magearna (Original color),[801],Magearna,801&!shadow
+801,Magearna,Original_color,True,Magearna (Original color) (Shadow),[801],Shadow Magearna,801&shadow
 802,Marshadow,Normal,False,Marshadow,[802],Marshadow,802&!shadow
 802,Marshadow,Normal,True,Marshadow (Shadow),[802],Shadow Marshadow,802&shadow
 803,Poipole,Normal,False,Poipole,[803],Poipole,803&!shadow
@@ -1913,6 +2437,8 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 848,Toxel,Normal,True,Toxel (Shadow),[848],Shadow Toxel,848&shadow
 849,Toxtricity,Amped,False,Toxtricity,"[848, 849]",Toxtricity,"848,849&!shadow"
 849,Toxtricity,Amped,True,Toxtricity (Shadow),"[848, 849]",Shadow Toxtricity,"848,849&shadow"
+849,Toxtricity,Low_key,False,Toxtricity,"[848, 849]",Toxtricity,"848,849&!shadow"
+849,Toxtricity,Low_key,True,Toxtricity (Shadow),"[848, 849]",Shadow Toxtricity,"848,849&shadow"
 850,Sizzlipede,Normal,False,Sizzlipede,[850],Sizzlipede,850&!shadow
 850,Sizzlipede,Normal,True,Sizzlipede (Shadow),[850],Shadow Sizzlipede,850&shadow
 851,Centiskorch,Normal,False,Centiskorch,"[850, 851]",Centiskorch,"850,851&!shadow"
@@ -1921,8 +2447,12 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 852,Clobbopus,Normal,True,Clobbopus (Shadow),[852],Shadow Clobbopus,852&shadow
 853,Grapploct,Normal,False,Grapploct,"[852, 853]",Grapploct,"852,853&!shadow"
 853,Grapploct,Normal,True,Grapploct (Shadow),"[852, 853]",Shadow Grapploct,"852,853&shadow"
+854,Sinistea,Antique,False,Sinistea (Antique),[854],Sinistea,854&!shadow
+854,Sinistea,Antique,True,Sinistea (Antique) (Shadow),[854],Shadow Sinistea,854&shadow
 854,Sinistea,Phony,False,Sinistea (Phony),[854],Sinistea,854&!shadow
 854,Sinistea,Phony,True,Sinistea (Phony) (Shadow),[854],Shadow Sinistea,854&shadow
+855,Polteageist,Antique,False,Polteageist,"[854, 855]",Polteageist,"854,855&!shadow"
+855,Polteageist,Antique,True,Polteageist (Shadow),"[854, 855]",Shadow Polteageist,"854,855&shadow"
 855,Polteageist,Phony,False,Polteageist,"[854, 855]",Polteageist,"854,855&!shadow"
 855,Polteageist,Phony,True,Polteageist (Shadow),"[854, 855]",Shadow Polteageist,"854,855&shadow"
 856,Hatenna,Normal,False,Hatenna,[856],Hatenna,856&!shadow
@@ -1953,6 +2483,8 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 868,Milcery,Normal,True,Milcery (Shadow),[868],Shadow Milcery,868&shadow
 869,Alcremie,Normal,False,Alcremie,"[868, 869]",Alcremie,"868,869&!shadow"
 869,Alcremie,Normal,True,Alcremie (Shadow),"[868, 869]",Shadow Alcremie,"868,869&shadow"
+870,Falinks,Gofest_2025_train_conductor,False,Falinks (Gofest 2025 train conductor),[870],Falinks,870&!shadow
+870,Falinks,Gofest_2025_train_conductor,True,Falinks (Gofest 2025 train conductor) (Shadow),[870],Shadow Falinks,870&shadow
 870,Falinks,Normal,False,Falinks,[870],Falinks,870&!shadow
 870,Falinks,Normal,True,Falinks (Shadow),[870],Shadow Falinks,870&shadow
 871,Pincurchin,Normal,False,Pincurchin,[871],Pincurchin,871&!shadow
@@ -1963,12 +2495,18 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 873,Frosmoth,Normal,True,Frosmoth (Shadow),"[872, 873]",Shadow Frosmoth,"872,873&shadow"
 874,Stonjourner,Normal,False,Stonjourner,[874],Stonjourner,874&!shadow
 874,Stonjourner,Normal,True,Stonjourner (Shadow),[874],Shadow Stonjourner,874&shadow
+875,Eiscue,Ice,False,Eiscue (Ice),[875],Eiscue,875&!shadow
+875,Eiscue,Ice,True,Eiscue (Ice) (Shadow),[875],Shadow Eiscue,875&shadow
+875,Eiscue,Noice,False,Eiscue (Noice),[875],Eiscue,875&!shadow
+875,Eiscue,Noice,True,Eiscue (Noice) (Shadow),[875],Shadow Eiscue,875&shadow
 876,Indeedee,Female,False,Indeedee (Female),[876],Indeedee,876&!shadow
 876,Indeedee,Female,True,Indeedee (Female) (Shadow),[876],Shadow Indeedee,876&shadow
 876,Indeedee,Male,False,Indeedee (Male),[876],Indeedee,876&!shadow
 876,Indeedee,Male,True,Indeedee (Male) (Shadow),[876],Shadow Indeedee,876&shadow
 877,Morpeko,Full_belly,False,Morpeko (Full belly),[877],Morpeko,877&!shadow
 877,Morpeko,Full_belly,True,Morpeko (Full belly) (Shadow),[877],Shadow Morpeko,877&shadow
+877,Morpeko,Hangry,False,Morpeko (Hangry),[877],Morpeko,877&!shadow
+877,Morpeko,Hangry,True,Morpeko (Hangry) (Shadow),[877],Shadow Morpeko,877&shadow
 878,Cufant,Normal,False,Cufant,[878],Cufant,878&!shadow
 878,Cufant,Normal,True,Cufant (Shadow),[878],Shadow Cufant,878&shadow
 879,Copperajah,Normal,False,Copperajah,"[878, 879]",Copperajah,"878,879&!shadow"
@@ -1997,6 +2535,8 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 889,Zamazenta,Crowned_shield,True,Zamazenta (Crowned Shield) (Shadow),[889],Shadow Zamazenta,889&shadow
 889,Zamazenta,Hero,False,Zamazenta (Hero),[889],Zamazenta,889&!shadow
 889,Zamazenta,Hero,True,Zamazenta (Hero) (Shadow),[889],Shadow Zamazenta,889&shadow
+890,Eternatus,Eternamax,False,Eternatus (Eternamax),[890],Eternatus,890&!shadow
+890,Eternatus,Eternamax,True,Eternatus (Eternamax) (Shadow),[890],Shadow Eternatus,890&shadow
 890,Eternatus,Normal,False,Eternatus,[890],Eternatus,890&!shadow
 890,Eternatus,Normal,True,Eternatus (Shadow),[890],Shadow Eternatus,890&shadow
 891,Kubfu,Normal,False,Kubfu,[891],Kubfu,891&!shadow
@@ -2077,6 +2617,8 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 924,Tandemaus,Normal,True,Tandemaus (Shadow),[924],Shadow Tandemaus,924&shadow
 925,Maushold,Family_of_four,False,Maushold,"[924, 925]",Maushold,"924,925&!shadow"
 925,Maushold,Family_of_four,True,Maushold (Shadow),"[924, 925]",Shadow Maushold,"924,925&shadow"
+925,Maushold,Family_of_three,False,Maushold,"[924, 925]",Maushold,"924,925&!shadow"
+925,Maushold,Family_of_three,True,Maushold (Shadow),"[924, 925]",Shadow Maushold,"924,925&shadow"
 926,Fidough,Normal,False,Fidough,[926],Fidough,926&!shadow
 926,Fidough,Normal,True,Fidough (Shadow),[926],Shadow Fidough,926&shadow
 927,Dachsbun,Normal,False,Dachsbun,"[926, 927]",Dachsbun,"926,927&!shadow"
@@ -2087,8 +2629,14 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 929,Dolliv,Normal,True,Dolliv (Shadow),"[928, 929]",Shadow Dolliv,"928,929&shadow"
 930,Arboliva,Normal,False,Arboliva,"[928, 929, 930]",Arboliva,"928,929,930&!shadow"
 930,Arboliva,Normal,True,Arboliva (Shadow),"[928, 929, 930]",Shadow Arboliva,"928,929,930&shadow"
+931,Squawkabilly,Blue,False,Squawkabilly,[931],Squawkabilly,931&!shadow
+931,Squawkabilly,Blue,True,Squawkabilly (Shadow),[931],Shadow Squawkabilly,931&shadow
+931,Squawkabilly,Green,False,Squawkabilly,[931],Squawkabilly,931&!shadow
+931,Squawkabilly,Green,True,Squawkabilly (Shadow),[931],Shadow Squawkabilly,931&shadow
 931,Squawkabilly,White,False,Squawkabilly,[931],Squawkabilly,931&!shadow
 931,Squawkabilly,White,True,Squawkabilly (Shadow),[931],Shadow Squawkabilly,931&shadow
+931,Squawkabilly,Yellow,False,Squawkabilly,[931],Squawkabilly,931&!shadow
+931,Squawkabilly,Yellow,True,Squawkabilly (Shadow),[931],Shadow Squawkabilly,931&shadow
 932,Nacli,Normal,False,Nacli,[932],Nacli,932&!shadow
 932,Nacli,Normal,True,Nacli (Shadow),[932],Shadow Nacli,932&shadow
 933,Naclstack,Normal,False,Naclstack,"[932, 933]",Naclstack,"932,933&!shadow"
@@ -2155,6 +2703,8 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 963,Finizen,Normal,True,Finizen (Shadow),[963],Shadow Finizen,963&shadow
 964,Palafin,Hero,False,Palafin (Hero),"[963, 964]",Palafin,"963,964&!shadow"
 964,Palafin,Hero,True,Palafin (Hero) (Shadow),"[963, 964]",Shadow Palafin,"963,964&shadow"
+964,Palafin,Zero,False,Palafin (Zero),"[963, 964]",Palafin,"963,964&!shadow"
+964,Palafin,Zero,True,Palafin (Zero) (Shadow),"[963, 964]",Shadow Palafin,"963,964&shadow"
 965,Varoom,Normal,False,Varoom,[965],Varoom,965&!shadow
 965,Varoom,Normal,True,Varoom (Shadow),[965],Shadow Varoom,965&shadow
 966,Revavroom,Normal,False,Revavroom,"[965, 966]",Revavroom,"965,966&!shadow"
@@ -2195,6 +2745,8 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 981,Farigiraf,Normal,True,Farigiraf (Shadow),[981],Shadow Farigiraf,981&shadow
 982,Dudunsparce,Three,False,Dudunsparce,"[206, 982]",Dudunsparce,"206,982&!shadow"
 982,Dudunsparce,Three,True,Dudunsparce (Shadow),"[206, 982]",Shadow Dudunsparce,"206,982&shadow"
+982,Dudunsparce,Two,False,Dudunsparce,"[206, 982]",Dudunsparce,"206,982&!shadow"
+982,Dudunsparce,Two,True,Dudunsparce (Shadow),"[206, 982]",Shadow Dudunsparce,"206,982&shadow"
 983,Kingambit,Normal,False,Kingambit,"[624, 625, 983]",Kingambit,"624,625,983&!shadow"
 983,Kingambit,Normal,True,Kingambit (Shadow),"[624, 625, 983]",Shadow Kingambit,"624,625,983&shadow"
 984,Great Tusk,Normal,False,Great Tusk,[984],Great Tusk,984&!shadow
@@ -2227,6 +2779,8 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 997,Arctibax,Normal,True,Arctibax (Shadow),"[996, 997]",Shadow Arctibax,"996,997&shadow"
 998,Baxcalibur,Normal,False,Baxcalibur,"[996, 997, 998]",Baxcalibur,"996,997,998&!shadow"
 998,Baxcalibur,Normal,True,Baxcalibur (Shadow),"[996, 997, 998]",Shadow Baxcalibur,"996,997,998&shadow"
+999,Gimmighoul,Coin_a1,False,Gimmighoul (Coin a1),[999],Gimmighoul,999&!shadow
+999,Gimmighoul,Coin_a1,True,Gimmighoul (Coin a1) (Shadow),[999],Shadow Gimmighoul,999&shadow
 999,Gimmighoul,Normal,False,Gimmighoul,[999],Gimmighoul,999&!shadow
 999,Gimmighoul,Normal,True,Gimmighoul (Shadow),[999],Shadow Gimmighoul,999&shadow
 1000,Gholdengo,Normal,False,Gholdengo,"[999, 1000]",Gholdengo,"999,1000&!shadow"
@@ -2243,12 +2797,20 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 1005,Roaring Moon,Normal,True,Roaring Moon (Shadow),[1005],Shadow Roaring Moon,1005&shadow
 1006,Iron Valiant,Normal,False,Iron Valiant,[1006],Iron Valiant,1006&!shadow
 1006,Iron Valiant,Normal,True,Iron Valiant (Shadow),[1006],Shadow Iron Valiant,1006&shadow
+1007,Koraidon,Apex,False,Koraidon (Apex),[1007],Koraidon,1007&!shadow
+1007,Koraidon,Apex,True,Koraidon (Apex) (Shadow),[1007],Shadow Koraidon,1007&shadow
+1008,Miraidon,Ultimate,False,Miraidon (Ultimate),[1008],Miraidon,1008&!shadow
+1008,Miraidon,Ultimate,True,Miraidon (Ultimate) (Shadow),[1008],Shadow Miraidon,1008&shadow
 1009,Walking Wake,Normal,False,Walking Wake,[1009],Walking Wake,1009&!shadow
 1009,Walking Wake,Normal,True,Walking Wake (Shadow),[1009],Shadow Walking Wake,1009&shadow
 1010,Iron Leaves,Normal,False,Iron Leaves,[1010],Iron Leaves,1010&!shadow
 1010,Iron Leaves,Normal,True,Iron Leaves (Shadow),[1010],Shadow Iron Leaves,1010&shadow
 1011,Dipplin,Normal,False,Dipplin,"[840, 1011]",Dipplin,"840,1011&!shadow"
 1011,Dipplin,Normal,True,Dipplin (Shadow),"[840, 1011]",Shadow Dipplin,"840,1011&shadow"
+1012,Poltchageist,Artisan,False,Poltchageist (Artisan),[1012],Poltchageist,1012&!shadow
+1012,Poltchageist,Artisan,True,Poltchageist (Artisan) (Shadow),[1012],Shadow Poltchageist,1012&shadow
+1012,Poltchageist,Counterfeit,False,Poltchageist (Counterfeit),[1012],Poltchageist,1012&!shadow
+1012,Poltchageist,Counterfeit,True,Poltchageist (Counterfeit) (Shadow),[1012],Shadow Poltchageist,1012&shadow
 1013,Sinistcha,Masterpiece,False,Sinistcha,"[1012, 1013]",Sinistcha,"1012,1013&!shadow"
 1013,Sinistcha,Masterpiece,True,Sinistcha (Shadow),"[1012, 1013]",Shadow Sinistcha,"1012,1013&shadow"
 1013,Sinistcha,Unremarkable,False,Sinistcha,"[1012, 1013]",Sinistcha,"1012,1013&!shadow"

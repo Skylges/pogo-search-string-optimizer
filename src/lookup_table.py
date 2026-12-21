@@ -26,6 +26,7 @@ import numpy as np
 
 from config.forms import (
     EVO_EXCEPTIONS,
+    EXTRA_FORMS,
     FORM_SUFFIX,
     PVPOKE_FORM_EXCEPTIONS,
     PVPOKE_NAME_EXCEPTIONS,
@@ -123,7 +124,13 @@ def apply_evo_ids(pok_df, evo_cache, evo_exceptions=EVO_EXCEPTIONS):
     these overrides.
     """
     pok_df = pok_df.copy()
-    pok_df["evo_ids"] = pok_df["dex"].map(evo_cache)
+    if "evo_ids" in pok_df:
+        # Per-form lines from pokemon-go-api; rows without one (EXTRA_FORMS) borrow the species' Normal line.
+        has = pok_df["evo_ids"].apply(lambda v: isinstance(v, list))
+        normal = pok_df[has & (pok_df["form"] == "Normal")].groupby("dex")["evo_ids"].first()
+        pok_df.loc[~has, "evo_ids"] = pok_df.loc[~has, "dex"].map(lambda d: normal.get(d, [d]))
+    else:
+        pok_df["evo_ids"] = pok_df["dex"].map(evo_cache)
 
     def resolve(row):
         key = (row["dex"], row["form"])
@@ -172,6 +179,8 @@ def build_search_strings(pok_df):
 def build_lookup_table(forms_df, evo_cache):
     """Run the full pipeline: raw forms_df + evo cache -> finished pok_df."""
     # Every pogoapi form is kept: cosmetic forms share their species' search string and are de-duplicated at lookup.
+    extra = pd.DataFrame(EXTRA_FORMS, columns=["pokemon_id", "pokemon_name", "form"])
+    forms_df = pd.concat([forms_df, extra], ignore_index=True).drop_duplicates(["pokemon_id", "form"])
     pok_df = build_base_table(forms_df)
     pok_df = build_pvpoke_names(pok_df)
     pok_df = apply_evo_ids(pok_df, evo_cache)

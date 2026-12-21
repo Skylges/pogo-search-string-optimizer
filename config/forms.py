@@ -57,6 +57,15 @@ PVPOKE_FORM_EXCEPTIONS = {
 # }
 
 
+# Forms PvPoke ranks that a data source doesn't list yet: (dex, name, form).
+# pogoapi lacks the Hisuian ones, pokemon-go-api lacks Armored Mewtwo and Shadow Rider Calyrex.
+EXTRA_FORMS = [
+    (705, "Sliggoo", "Hisuian"),
+    (706, "Goodra", "Hisuian"),
+    (150, "Mewtwo", "A"),
+    (898, "Calyrex", "Shadow_rider"),
+]
+
 # One-off name overrides where PvPoke's naming diverges from pogoapi's.
 PVPOKE_NAME_EXCEPTIONS = {
     "Nidoran♀": "Nidoran Female",
@@ -65,13 +74,14 @@ PVPOKE_NAME_EXCEPTIONS = {
     "Minior": "Minior (Core)",  # pogoapi lists the cosmetic core colors (Blue, Red, ...)
 }
 
-# Evolution-line overrides for cases where the naive "evolves_from" walk
-# from PogoAPI gives the wrong answer for a specific form.
+# Evolution-line overrides, applied on top of either source.
+# pokemon-go-api already gets the last three right (it has no Galarian Mr. Rime
+# row at all); they are kept for the pogoapi fallback.
 EVO_EXCEPTIONS = {
-    (26, "Alola"): [25, 26],     # Raichu (Alolan) can't be from Pichu
-    (122, "Galarian"): [122],    # Galarian Mr. Mime can't be from Mime Jr.
-    (866, "Galarian"): [122, 866],  # Galarian Mr. Rime can't be from Mime Jr.
-    (1000, "Normal"): [999, 1000], # Gholdengo CAN be from Gimmighoul
+    (26, "Alola"): [25, 26],     # Raichu (Alolan): pokemon-go-api says [26]; keep Pikachu, drop Pichu
+    (122, "Galarian"): [122],    # pogoapi only: Galarian Mr. Mime can't be from Mime Jr.
+    (866, "Galarian"): [122, 866],  # pogoapi only: Galarian Mr. Rime can't be from Mime Jr.
+    (1000, "Normal"): [999, 1000], # pogoapi only: Gholdengo CAN be from Gimmighoul
 }
 
 # Only forms that are relevant and filterable in Pokemon Go search strings.

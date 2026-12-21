@@ -8,7 +8,7 @@ import logging
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
-from src.PvP import load_pvp_rankings, LEAGUE_FILE_PATTERNS
+from src.PvP import load_pvp_rankings, LEAGUE_CODES
 from src.raid_attackers import load_raid_rankings
 from src.search_strings import optimize_pokemon_search, lookup_search_strings
 
@@ -39,14 +39,19 @@ def parse_args():
 
     parser.add_argument(
         "--league",
-        choices=LEAGUE_FILE_PATTERNS.keys(),
-        help="Only include this PvP league",
+        choices=sorted(LEAGUE_CODES.values()),
+        help="Only include this PvP league and its current cups",
     )
 
     parser.add_argument(
         "--lookup-table",
         default="data/processed/pok.csv",
         help="Path to the Pokémon lookup table",
+    )
+
+    parser.add_argument(
+        "--exclude-shadow", action="store_true",
+        help="Add &!shadow to non-shadow Pokémon (default: their shadows match too, since they can be purified)",
     )
 
     return parser.parse_args()
@@ -58,16 +63,7 @@ def main():
     pok_df = pd.read_csv(args.lookup_table)
 
     # PvP
-    patterns = LEAGUE_FILE_PATTERNS
-    if args.league:
-        patterns = {
-            args.league: LEAGUE_FILE_PATTERNS[args.league]
-        }
-
-    leagues = load_pvp_rankings(
-        DEFAULT_PVPOKE_DIR,
-        patterns=patterns,
-    )
+    leagues = load_pvp_rankings(DEFAULT_PVPOKE_DIR, league=args.league)
 
     pvp_search_strings = []
 
@@ -79,6 +75,7 @@ def main():
                 names,
                 pok_df,
                 mode="PVP",
+                exclude_shadow=args.exclude_shadow,
             )
         )
 
@@ -107,6 +104,7 @@ def main():
                 names,
                 pok_df,
                 mode="Raid",
+                exclude_shadow=args.exclude_shadow,
             )
         )
 

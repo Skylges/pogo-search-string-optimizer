@@ -18,7 +18,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from src.PvP import LEAGUE_FILE_PATTERNS, load_pvp_rankings, print_pvp_rankings
+from src.PvP import LEAGUE_CODES, load_pvp_rankings, print_pvp_rankings, rankings_date_note
 from src.search_strings import lookup_search_strings, optimize_pokemon_search
 
 
@@ -40,9 +40,9 @@ def parse_args():
     )
     parser.add_argument(
         "--league",
-        choices=sorted(LEAGUE_FILE_PATTERNS),
+        choices=sorted(LEAGUE_CODES.values()),
         default=None,
-        help="Only generate a search string for this league (default: all leagues)",
+        help="Only this league and its current cups (default: LL, GL, UL, ML plus current cups)",
     )
     parser.add_argument(
         "--data-dir", default=str(DEFAULT_PVPOKE_DIR), help="Directory containing the PvP rankings CSVs"
@@ -55,6 +55,10 @@ def parse_args():
     parser.add_argument(
         "--print-rankings", default=True, help="Print the top N Pokémon in each league's rankings (default: False)"
     )
+    parser.add_argument(
+        "--exclude-shadow", action="store_true",
+        help="Add &!shadow to non-shadow Pokémon (default: their shadows match too, since they can be purified)",
+    )
     return parser.parse_args()
 
 
@@ -63,11 +67,7 @@ def main():
 
     pok_df = pd.read_csv(args.lookup_table)
 
-    patterns = LEAGUE_FILE_PATTERNS
-    if args.league:
-        patterns = {args.league: LEAGUE_FILE_PATTERNS[args.league]}
-
-    leagues = load_pvp_rankings(args.data_dir, patterns=patterns)
+    leagues = load_pvp_rankings(args.data_dir, league=args.league)
     
     all_names = []
 
@@ -75,17 +75,17 @@ def main():
         names = league_df.head(args.top)["Pokemon"].tolist()
         all_names.extend(names)
         
-        strings = lookup_search_strings(names, pok_df, mode="PVP")
+        strings = lookup_search_strings(names, pok_df, mode="PVP", exclude_shadow=args.exclude_shadow)
         optimized = optimize_pokemon_search(strings)
 
         print("=" * 40)
-        print(f" {league_name} - Top {args.top} Pokémon")
+        print(f" {league_name} - Top {args.top} Pokémon {rankings_date_note(league_df)}")
         print("=" * 40)
         print(optimized)
 
     # All PvP Pokemon combined
     all_names = list(dict.fromkeys(all_names))
-    search_strings = lookup_search_strings(all_names, pok_df, mode="PVP")
+    search_strings = lookup_search_strings(all_names, pok_df, mode="PVP", exclude_shadow=args.exclude_shadow)
     optimized = optimize_pokemon_search(search_strings)
 
     print("=" * 40)

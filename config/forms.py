@@ -44,7 +44,7 @@ PVPOKE_FORM_EXCEPTIONS = {
     "Dudunsparce", "Spinda", "Furfrou", "Perrserker", "Sirfetch'd", "Obstagoon",
     "Sawsbuck", "Basculin", "Polteageist", "Shellos",
     "Deerling", "Mr. Rime", "Vivillon", "Flabebe", "Unown", "Sinistcha",
-    "Scatterbug",
+    "Scatterbug", "Minior",
 }
 
 # PVPOKE_FORM_EXCEPTIONS = {
@@ -62,6 +62,7 @@ PVPOKE_NAME_EXCEPTIONS = {
     "Nidoran♀": "Nidoran Female",
     "Nidoran♂": "Nidoran Male",
     "Mime Jr.": "Mime (Jr)",
+    "Minior": "Minior (Core)",  # pogoapi lists the cosmetic core colors (Blue, Red, ...)
 }
 
 # Evolution-line overrides for cases where the naive "evolves_from" walk

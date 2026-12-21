@@ -11,10 +11,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 logger = logging.getLogger(__name__)
 
 
-def lookup_search_strings(items, pok_df, mode="PVP"):
+def lookup_search_strings(items, pok_df, mode="PVP", exclude_shadow=False):
     """
     Return a list of search strings for the given Pokémon names, matched
     against pok_df's pvpoke_name column (case-insensitive).
+
+    By default a non-shadow Pokémon also matches its shadow (it can be purified).
+    exclude_shadow=True keeps pok.csv's "&!shadow" so only non-shadow ones match.
     """
     search_strings = []
  
@@ -67,7 +70,10 @@ def lookup_search_strings(items, pok_df, mode="PVP"):
         if not search_string:
             logger.warning("No search string for %s", name)
             continue
- 
+
+        if not exclude_shadow:
+            search_string = search_string.removesuffix("&!shadow")
+
         search_strings.append(search_string)
  
     return search_strings

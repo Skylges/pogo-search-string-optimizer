@@ -19,8 +19,8 @@ POK_DF = pd.DataFrame(
 )
 
 
-def raid(name, form=float("nan")):
-    return lookup_search_strings([{"Pokemon": name, "Form": form}], POK_DF, mode="Raid")
+def raid(name, form=float("nan"), **kwargs):
+    return lookup_search_strings([{"Pokemon": name, "Form": form}], POK_DF, mode="Raid", **kwargs)
 
 
 def test_raid_empty_form_matches_non_regional_forms():
@@ -32,4 +32,10 @@ def test_raid_regional_form_matches_regional_variant_name():
 
 
 def test_raid_empty_form_falls_back_for_regional_only_species():
-    assert raid("Sirfetch'd") == ["83,865&galar&!shadow"]
+    assert raid("Sirfetch'd") == ["83,865&galar"]
+
+
+def test_non_shadow_matches_shadow_too_unless_excluded():
+    assert raid("Sirfetch'd") == ["83,865&galar"]
+    assert raid("Sirfetch'd", exclude_shadow=True) == ["83,865&galar&!shadow"]
+    assert raid("Shadow Darmanitan") == ["554,555&shadow"]  # shadow entries keep &shadow

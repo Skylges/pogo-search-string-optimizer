@@ -46,11 +46,14 @@ By using a CNF-based search string optimizer, these can be searched for and comb
 pip install -r requirements.txt
 ```
 
-Download the "overall rankings" CSV for each league from PvPoke's
-rankings pages and put them in `data/raw/` (any filename matching
-`cp500_little_overall_rankings_*.csv`, `cp1500_all_overall_rankings_*.csv`,
-`cp2500_all_overall_rankings_*.csv`, `cp10000_all_overall_rankings_*.csv`
-works — the most recently downloaded one is picked automatically).
+Download the "overall rankings" CSV for each league or cup from PvPoke's
+rankings pages and put them in `data/raw/PvPoke/` (names like
+`cp2500_all_overall_rankings_21_12_26.csv` or
+`cp1500_holiday_cup_overall_rankings_21_12_26.csv`; a date suffix is optional).
+Files are dated by modification time. The newest regular LL, GL, UL and ML
+file is always used (marked "OLDER" when it predates your latest download);
+cup files are used only when downloaded on the latest date, each as its own
+section next to the regular league.
 
 ## Usage
 
@@ -130,7 +133,7 @@ flowchart TD
 
     subgraph R["Regular use — generate_PvP_search_strings.py (every run, no network)"]
         B1["pd.read_csv()\nLoad pok.csv"] --> B4
-        B2["load_pvp_rankings()"] --> B2a["find_latest_file()\npicks newest CSV per league"]
+        B2["load_pvp_rankings()"] --> B2a["newest regular CSV per league\n+ cups from the latest date"]
         B2a --> B4
         B4["lookup_search_strings()\nmatch Pokemon → search_string\n(region/shadow aware)"] --> B5
         B5["optimize_pokemon_search()\nparse_search_term() · is_tautology()\nremove_redundant_clauses()"] --> B6["Print optimized search strings"]

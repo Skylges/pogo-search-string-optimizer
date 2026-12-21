@@ -2263,20 +2263,20 @@ dex,name,form,shadow,pvpoke_name,evo_ids,dialgadex_name,search_string
 773,Silvally,Steel,True,Silvally (Steel) (Shadow),"[772, 773]",Shadow Silvally,"772,773&shadow"
 773,Silvally,Water,False,Silvally (Water),"[772, 773]",Silvally,"772,773&!shadow"
 773,Silvally,Water,True,Silvally (Water) (Shadow),"[772, 773]",Shadow Silvally,"772,773&shadow"
-774,Minior,Blue,False,Minior (Blue),[774],Minior,774&!shadow
-774,Minior,Blue,True,Minior (Blue) (Shadow),[774],Shadow Minior,774&shadow
-774,Minior,Green,False,Minior (Green),[774],Minior,774&!shadow
-774,Minior,Green,True,Minior (Green) (Shadow),[774],Shadow Minior,774&shadow
-774,Minior,Indigo,False,Minior (Indigo),[774],Minior,774&!shadow
-774,Minior,Indigo,True,Minior (Indigo) (Shadow),[774],Shadow Minior,774&shadow
-774,Minior,Orange,False,Minior (Orange),[774],Minior,774&!shadow
-774,Minior,Orange,True,Minior (Orange) (Shadow),[774],Shadow Minior,774&shadow
-774,Minior,Red,False,Minior (Red),[774],Minior,774&!shadow
-774,Minior,Red,True,Minior (Red) (Shadow),[774],Shadow Minior,774&shadow
-774,Minior,Violet,False,Minior (Violet),[774],Minior,774&!shadow
-774,Minior,Violet,True,Minior (Violet) (Shadow),[774],Shadow Minior,774&shadow
-774,Minior,Yellow,False,Minior (Yellow),[774],Minior,774&!shadow
-774,Minior,Yellow,True,Minior (Yellow) (Shadow),[774],Shadow Minior,774&shadow
+774,Minior,Blue,False,Minior (Core),[774],Minior,774&!shadow
+774,Minior,Blue,True,Minior (Core) (Shadow),[774],Shadow Minior,774&shadow
+774,Minior,Green,False,Minior (Core),[774],Minior,774&!shadow
+774,Minior,Green,True,Minior (Core) (Shadow),[774],Shadow Minior,774&shadow
+774,Minior,Indigo,False,Minior (Core),[774],Minior,774&!shadow
+774,Minior,Indigo,True,Minior (Core) (Shadow),[774],Shadow Minior,774&shadow
+774,Minior,Orange,False,Minior (Core),[774],Minior,774&!shadow
+774,Minior,Orange,True,Minior (Core) (Shadow),[774],Shadow Minior,774&shadow
+774,Minior,Red,False,Minior (Core),[774],Minior,774&!shadow
+774,Minior,Red,True,Minior (Core) (Shadow),[774],Shadow Minior,774&shadow
+774,Minior,Violet,False,Minior (Core),[774],Minior,774&!shadow
+774,Minior,Violet,True,Minior (Core) (Shadow),[774],Shadow Minior,774&shadow
+774,Minior,Yellow,False,Minior (Core),[774],Minior,774&!shadow
+774,Minior,Yellow,True,Minior (Core) (Shadow),[774],Shadow Minior,774&shadow
 775,Komala,Normal,False,Komala,[775],Komala,775&!shadow
 775,Komala,Normal,True,Komala (Shadow),[775],Shadow Komala,775&shadow
 776,Turtonator,Normal,False,Turtonator,[776],Turtonator,776&!shadow

@@ -41,6 +41,10 @@ def parse_args():
     parser.add_argument("--data-dir", default=str(DEFAULT_DATA_DIR))
     parser.add_argument("--lookup-table", default=str(DEFAULT_LOOKUP_TABLE_PATH))
     parser.add_argument("--print-rankings", default=True, help="Print the top N attackers for each type (default: True)")
+    parser.add_argument(
+        "--exclude-shadow", action="store_true",
+        help="Add &!shadow to non-shadow Pokémon (default: their shadows match too, since they can be purified)",
+    )
     return parser.parse_args()
 
 
@@ -66,7 +70,7 @@ def main():
 
         attackers = type_df.to_dict("records")
         all_attackers.extend(attackers)
-        search_strings = lookup_search_strings(attackers, pok_df, mode="Raid")
+        search_strings = lookup_search_strings(attackers, pok_df, mode="Raid", exclude_shadow=args.exclude_shadow)
         optimized = optimize_pokemon_search(search_strings)
 
         print("=" * 40)
@@ -79,7 +83,7 @@ def main():
             print_raid_rankings(type_df, top_n=args.top)
             
     # All raid attackers combined
-    search_strings = lookup_search_strings(all_attackers, pok_df, mode="Raid")
+    search_strings = lookup_search_strings(all_attackers, pok_df, mode="Raid", exclude_shadow=args.exclude_shadow)
     optimized = optimize_pokemon_search(search_strings)
 
     print("=" * 40)

@@ -16,17 +16,11 @@ from pathlib import Path
 import pandas as pd
 import requests
 
-from config.forms import REGIONAL_FORMS
+from config.forms import FORM_RENAMES, REGIONAL_FORMS
 
 logger = logging.getLogger(__name__)
 
 POKEDEX_URL = "https://pokemon-go-api.github.io/pokemon-go-api/api/pokedex.json"
-
-# (dex, form) -> form name PvPoke uses, where the game master's differs.
-FORM_RENAMES = {
-    (678, "Normal"): "Male",      # Meowstic: base entry is the male form
-    (421, "Sunny"): "Sunshine",   # Cherrim
-}
 
 
 def fetch_pokedex():

@@ -6,6 +6,12 @@ updating for a new Pokémon GO release (new forms, new exceptions)
 never requires touching the transformation code.
 """
 
+# (dex, form) -> form name PvPoke uses, where the game master's differs.
+FORM_RENAMES = {
+    (678, "Normal"): "Male",      # Meowstic: base entry is the male form
+    (421, "Sunny"): "Sunshine",   # Cherrim
+}
+
 # Conversion from the form name the forms source uses to the form name PvPoke uses.
 FORM_SUFFIX = {
     "Alola": "Alolan",

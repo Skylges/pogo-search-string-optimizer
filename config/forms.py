@@ -6,28 +6,6 @@ updating for a new Pokémon GO release (new forms, new exceptions)
 never requires touching the transformation code.
 """
 
-# PVP-relevant forms as reported by pogoapi. Pokémon with multiple forms
-# that share identical PvP stats only need to be listed once here.
-PVP_FORMS = [
-    "Normal", "Alola", "Galarian", "Hisuian", "Paldea", "Origin", "Altered",
-    "Incarnate", "Therian", "Attack", "Defense", "Speed", "Dusk", "Midday",
-    "Midnight", "Black", "White", "Plant", "Sandy", "Trash", "East_sea",
-    "West_sea", "Fan", "Frost", "Heat", "Mow", "Wash", "Rainy", "Snowy",
-    "Sunny", "Overcast", "Standard", "Zen", "Dawn_wings", "Dusk_mane",
-    "Rapid_strike", "Single_strike", "Ice_rider", "Shadow_rider",
-    "Disguised", "Shield", "Large", "Small", "Super", "Average",
-    "Full_belly", "Female", "Male", "Family_of_four", "Amped", "Three",
-    "00", "Dandy", "Complete", "Fifty_percent", "Ten_percent",
-    "Paldea_aqua", "Paldea_blaze", "Paldea_combat", "Autumn",
-    "Blue_striped", "Sunshine", "Phony", "Land", "Sky", "Baile", "Pau",
-    "Pompom", "Sensu", "Galarian_standard", "Archipelago", "Curly",
-    "Droopy", "Stretchy",
-    "A",  # Pogoapi uses this for both Unown (A) and Mewtwo (A).
-    "Crowned_sword", "Hero", "Crowned_shield", "Resolute", "Ordinary",
-    "Aria", "Shock", "Chill", "Burn", "Douse", "Masterpiece",
-    "Unremarkable", "Confined", "Unbound"
-]
-
 # Conversion from the form name pogoapi uses to the form name PvPoke uses.
 FORM_SUFFIX = {
     "Alola": "Alolan",

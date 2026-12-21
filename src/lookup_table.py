@@ -27,18 +27,12 @@ import numpy as np
 from config.forms import (
     EVO_EXCEPTIONS,
     FORM_SUFFIX,
-    PVP_FORMS,
     PVPOKE_FORM_EXCEPTIONS,
     PVPOKE_NAME_EXCEPTIONS,
     REGIONAL_FORMS,
 )
 
 logger = logging.getLogger(__name__)
-
-
-def filter_pvp_forms(forms_df, pvp_forms=PVP_FORMS):
-    """Keep only forms that are relevant to PvP (drop cosmetic-only forms)."""
-    return forms_df[forms_df["form"].isin(pvp_forms)].copy()
 
 
 def build_base_table(forms_df):
@@ -148,20 +142,13 @@ def _make_search_string(dex, form, shadow, form_groups):
 
     if form in REGIONAL_FORMS:
         form_string = f"&{_get_form_search_name(form)}"
-    elif len(forms) <= 1:
-        form_string = ""
-    elif form == "Normal":
-        # Base form: exclude every regional variant.
-        alternatives = forms - {"Normal"}
-        form_string = "".join(
-            f"&!{_get_form_search_name(f)}"
-            for f in alternatives
-            if f in REGIONAL_FORMS
-        )
     else:
-        # Forms PvPoke distinguishes but Pokémon GO's search can't filter
-        # on (e.g. Giratina Altered vs Origin, Kyurem Black vs White).
-        form_string = ""
+        # Any non-regional form (Normal, but also Darmanitan Standard/Zen):
+        # exclude every regional variant. Other forms (Giratina Altered vs
+        # Origin) can't be filtered in Pokémon GO's search.
+        form_string = "".join(
+            f"&!{name}" for name in sorted({_get_form_search_name(f) for f in forms if f in REGIONAL_FORMS})
+        )
 
     form_string += "&shadow" if shadow else "&!shadow"
     return form_string
@@ -184,8 +171,8 @@ def build_search_strings(pok_df):
 
 def build_lookup_table(forms_df, evo_cache):
     """Run the full pipeline: raw forms_df + evo cache -> finished pok_df."""
-    pok_df = filter_pvp_forms(forms_df)
-    pok_df = build_base_table(pok_df)
+    # Every pogoapi form is kept: cosmetic forms share their species' search string and are de-duplicated at lookup.
+    pok_df = build_base_table(forms_df)
     pok_df = build_pvpoke_names(pok_df)
     pok_df = apply_evo_ids(pok_df, evo_cache)
     pok_df = build_dialgadex_names(pok_df)

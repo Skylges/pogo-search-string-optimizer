@@ -3,7 +3,7 @@ import logging
 import sys
 from pathlib import Path
 import re
-from config.forms import DIALGADEX_FORM_MAP
+from config.forms import DIALGADEX_FORM_MAP, REGIONAL_FORMS
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -29,41 +29,26 @@ def lookup_search_strings(items, pok_df, mode="PVP"):
         
         # For Raid, the form is a separate column in the Dialgadex data, so we need to match on both name and form.
         elif mode == "Raid":
-            
-            special_form = False
-            
             name = item["Pokemon"]
             form = item["Form"]
             name = re.sub(r"^Mega ", "", name)
             name = re.sub(r" [XY]$", "", name)
             name = re.sub(r"^Primal ", "", name)
-            
-            
-            if form in DIALGADEX_FORM_MAP:
-                lookup_form = DIALGADEX_FORM_MAP[form]
-            elif pd.isna(form) or not form:
-                lookup_form = "Normal"
-            else:
-                # Unique form: don't filter on form, just match based on name.
-                special_form = True
-                lookup_form = None
-            
+
             matches = pok_df.loc[
                 pok_df["dialgadex_name"].str.lower() == name.lower()
             ]
-            
-            if lookup_form is not None:
-                matches = matches.loc[
-                    matches["form"].str.lower() == lookup_form.lower()
-                ]
-            
-            if not special_form and len(matches) > 1:
-                logger.warning("Multiple matches found for %s (form: %s): %s", name, form, matches)
-                        
-                          
-            matches = matches["search_string"]
-            
-            if special_form:
+
+            # Pokémon GO search can only filter regional forms, so match on the regional keyword ("" = non-regional).
+            # An empty Dialgadex form is not always pogoapi's "Normal" (Darmanitan has Standard/Zen/Galarian_standard).
+            region = REGIONAL_FORMS.get(DIALGADEX_FORM_MAP.get(form), "")
+            same_region = matches[matches["form"].map(REGIONAL_FORMS).fillna("") == region]
+            # Regional-only species (Sirfetch'd, Mr. Rime) have no form in Dialgadex.
+            if same_region.empty and not region:
+                same_region = matches
+            matches = same_region["search_string"]
+
+            if pd.notna(form) and form and form not in DIALGADEX_FORM_MAP:
                 print(f"For Pokemon '{name}'. Use form: {form}. (Pokemon Go cannot filter by this form).")
 
         # Forms with identical PvP stats (PVPOKE_FORM_EXCEPTIONS, e.g. Jellicent Normal/Female) share one search string.
